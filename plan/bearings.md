@@ -850,6 +850,27 @@ time you encounter a recurring class of design ambiguity.)
   against existing pending rows. Runs via `--write` in
   `skills/march.lanes.md`'s survey chain and `skills/digest.md`'s
   nightly breadth check alongside their siblings.
+- **Read-time visible-text regression guard (spec 14, absorbed
+  2026-11-28):** `scripts/readtime-attribute-coverage-check.mjs`
+  cross-references `mdxComponents`
+  (`packages/content/src/mdx/components.tsx`) against
+  `computeReadTime()`'s visible-text allowlist
+  (`packages/content/src/util/readTime.ts`) via a curated
+  per-component allowlist, catching the defect shape behind five
+  independent reactive fixes: a new MDX component (or a new prop
+  on an existing one) rendering reader-visible text through a
+  JSX attribute or a data lookup that `computeReadTime`'s
+  raw-string strip can't see. Flags an unreviewed `mdxComponents`
+  key, an unreviewed string prop on an already-reviewed
+  component, or the allowlist's attribute-channel prop names
+  drifting out of sync with `readTime.ts`'s own attribute regex.
+  Wired as its own `pnpm readtime-check` leg in `pnpm verify`'s
+  chain (not folded into `pnpm test:scripts`) since the check has
+  no live-corpus unit test of its own — a direct gate invocation,
+  per commit. No `--write` survey-chain wiring: the current
+  corpus was already confirmed clean by a dedicated audit sweep
+  (pass 322) before this spec shipped, so there's no backlog to
+  drain.
 
 ## Hard rules
 
