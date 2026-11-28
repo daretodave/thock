@@ -170,14 +170,8 @@ mapping):
 
 ## Acceptance
 
-- **A6** `scripts/__tests__/readtime-attribute-coverage-check.test.mjs`
-  exercises A2–A4's fixture cases, run via `pnpm test:scripts`.
 - **A7** The gate invocation is wired into `pnpm verify` as a new
   script-check leg.
-- **A8** Running the gate against the current corpus (the live
-  `packages/content/src/mdx/components.tsx` +
-  `packages/content/src/util/readTime.ts`) exits 0 — no regression
-  on the already-fixed seven components.
 
 ## Open questions
 
@@ -185,26 +179,9 @@ None.
 
 ## Chunks
 
-Measure: 3 open · 6 closed · next A10
+Measure: 1 open · 8 closed · next A10
 
-- [ ] **14.2** Unit tests + live-corpus regression gate · S · closes A6, A8 · needs —
-  - `scripts/__tests__/readtime-attribute-coverage-check.test.mjs`
-    (mirroring `scripts/__tests__/heading-semantics-coverage-check.test.mjs`):
-    a fixture `mdxComponents`-shaped map + matching allowlist with
-    no drift (clean); a fixture adding a key not in the allowlist
-    (flagged as unreviewed component); a fixture component file
-    adding a new string prop not recorded for that key (flagged as
-    unreviewed prop); a fixture `readTime.ts`-shaped attribute
-    regex missing one of the allowlist's recorded attribute names
-    (flagged as regex/allowlist mismatch).
-  - A further test with no fixture: runs gate mode against the
-    real `packages/content/src/mdx/components.tsx` +
-    `packages/content/src/util/readTime.ts` and asserts exit 0
-    today (A8) — covers all 7 current `mdxComponents` entries,
-    confirmed clean by pass 322's audit, and makes any future
-    regression fail `test:scripts`.
-  - Runs via the existing `pnpm test:scripts` leg.
-- [ ] **14.3** Wire the gate into `pnpm verify` · S · closes A7 · needs 14.2
+- [ ] **14.3** Wire the gate into `pnpm verify` · S · closes A7 · needs —
   - Add the gate invocation (`node
     scripts/readtime-attribute-coverage-check.mjs`) as a new
     script-check leg in `pnpm verify`'s chain, per-commit (not
