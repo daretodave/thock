@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "slug": "rgb-backlit-keyboards-buying-guide",
+      "readTime": 9,
+      "frontmatter": {
+        "title": "RGB and backlighting: a buying guide",
+        "lede": "The spec sheet says 'RGB backlit' and shows a glowing render. What it doesn't say is whether that glow will reach the legend, whether a hot-swap socket actually has an LED next to it, or whether the switch inside is even clear enough to let the light out.",
+        "pillar": "guides",
+        "author": "thock"
+      }
+    },
+    {
       "slug": "paper80-whatever-studio-group-buy-wraps",
       "readTime": 5,
       "frontmatter": {
@@ -1303,6 +1313,11 @@
       "category": "misc"
     },
     {
+      "slug": "backlit",
+      "name": "Backlit",
+      "category": "misc"
+    },
+    {
       "slug": "barebones-kit",
       "name": "Barebones kit",
       "category": "misc"
@@ -1610,6 +1625,11 @@
     {
       "slug": "retrobrighting",
       "name": "Retrobrighting",
+      "category": "misc"
+    },
+    {
+      "slug": "rgb",
+      "name": "RGB",
       "category": "misc"
     },
     {
@@ -11469,5 +11489,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-11-26T14:57:38.964Z"
+  "generatedAt": "2026-11-29T22:27:26.629Z"
 }
