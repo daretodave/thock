@@ -2140,7 +2140,7 @@
 - issue: [mirror-failed: 2026-11-27]
 > Filed 2026-11-27 by newsletter-gap-survey.mjs. 7 days since issue 15. Threshold: ≥7 calendar days.
 
-### [HOT PURSUIT] [content-gap] [7] guides pillar — 1 of ≥2 articles in last 30d
+### [x] [HOT PURSUIT] [content-gap] [7] guides pillar — 1 of ≥2 articles in last 30d — addressed in 5d677da4, closes #1105
 - category: content-gaps
 - impact: 5 (Rule 1 sliding window — hot-pursuit)
 - ease: 5 (one new article per tick via /ship-content)
@@ -2152,3 +2152,25 @@
 - next: /ship-content → guides pillar article
 - issue: #1105
 > Filed 2026-11-29 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
+
+### [ ] [cross-links] [4.5] rgb-backlit-keyboards-buying-guide ↔ lubing-101 — no prose cross-link (same pillar, ≥2 shared tags: beginner, switches)
+- category: cross-links
+- filed: 2026-11-29 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: beginner, switches
+- article-a: apps/web/src/content/articles/rgb-backlit-keyboards-buying-guide.mdx
+- article-b: apps/web/src/content/articles/lubing-101.mdx
+- action: add [lubing-101](/article/lubing-101) to rgb-backlit-keyboards-buying-guide body, or vice versa
+
+### [ ] [cross-links] [4.5] rgb-backlit-keyboards-buying-guide ↔ switch-housings-compared — no prose cross-link (same pillar, ≥2 shared tags: beginner, switches)
+- category: cross-links
+- filed: 2026-11-29 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: beginner, switches
+- article-a: apps/web/src/content/articles/rgb-backlit-keyboards-buying-guide.mdx
+- article-b: apps/web/src/content/articles/switch-housings-compared.mdx
+- action: add [switch-housings-compared](/article/switch-housings-compared) to rgb-backlit-keyboards-buying-guide body, or vice versa
