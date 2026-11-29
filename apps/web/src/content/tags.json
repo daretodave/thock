@@ -99,6 +99,8 @@
     { "slug": "wooting", "name": "Wooting", "category": "brand" },
     { "slug": "artisan", "name": "Artisan", "category": "misc" },
     { "slug": "stem-geometry", "name": "Stem geometry", "category": "switch" },
-    { "slug": "restock", "name": "Restock", "category": "misc" }
+    { "slug": "restock", "name": "Restock", "category": "misc" },
+    { "slug": "rgb", "name": "RGB", "category": "misc" },
+    { "slug": "backlit", "name": "Backlit", "category": "misc" }
   ]
 }

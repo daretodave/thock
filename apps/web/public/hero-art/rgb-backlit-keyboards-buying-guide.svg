@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>A top-down keyboard silhouette drawn in warm-grey stroke, with two adjacent keys near the center picked out in a single dusty-rose splash to suggest per-key backlighting, a faint rose underglow strip along the case's lower edge, and a dashed leader labeling one key's lighter legend window as a shine-through legend.</title>
+
+  <text x="600" y="66" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="oklch(0.78 0.005 90)" fill-opacity="0.4" stroke="none" text-anchor="middle" letter-spacing="0.08em">RGB AND BACKLIGHTING: WHAT THE LIGHT ACTUALLY DOES</text>
+
+  <!-- Single splash wash behind the lit key cluster -->
+  <ellipse cx="477" cy="349" rx="150" ry="95" fill="oklch(0.66 0.085 17 / 0.08)" stroke="none"/>
+
+  <!-- ===================== Top-down keyboard silhouette ===================== -->
+  <g stroke-opacity="0.75">
+    <rect x="150" y="210" width="700" height="320" rx="20"/>
+  </g>
+
+  <!-- Underglow strip along the case's lower edge, single splash color, low opacity -->
+  <rect x="170" y="518" width="660" height="6" rx="3" fill="oklch(0.66 0.085 17 / 0.18)" stroke="none"/>
+
+  <!-- Key grid, 5 rows x 11 cols, sparse -->
+  <g stroke-opacity="0.35">
+    <!-- row 1 -->
+    <rect x="250" y="250" width="40" height="30" rx="5"/>
+    <rect x="296" y="250" width="40" height="30" rx="5"/>
+    <rect x="342" y="250" width="40" height="30" rx="5"/>
+    <rect x="388" y="250" width="40" height="30" rx="5"/>
+    <rect x="434" y="250" width="40" height="30" rx="5"/>
+    <rect x="480" y="250" width="40" height="30" rx="5"/>
+    <rect x="526" y="250" width="40" height="30" rx="5"/>
+    <rect x="572" y="250" width="40" height="30" rx="5"/>
+    <rect x="618" y="250" width="40" height="30" rx="5"/>
+    <rect x="664" y="250" width="40" height="30" rx="5"/>
+    <rect x="710" y="250" width="40" height="30" rx="5"/>
+    <!-- row 2 -->
+    <rect x="250" y="292" width="40" height="30" rx="5"/>
+    <rect x="296" y="292" width="40" height="30" rx="5"/>
+    <rect x="342" y="292" width="40" height="30" rx="5"/>
+    <rect x="388" y="292" width="40" height="30" rx="5"/>
+    <rect x="434" y="292" width="40" height="30" rx="5"/>
+    <rect x="480" y="292" width="40" height="30" rx="5"/>
+    <rect x="526" y="292" width="40" height="30" rx="5"/>
+    <rect x="572" y="292" width="40" height="30" rx="5"/>
+    <rect x="618" y="292" width="40" height="30" rx="5"/>
+    <rect x="664" y="292" width="40" height="30" rx="5"/>
+    <rect x="710" y="292" width="40" height="30" rx="5"/>
+    <!-- row 3 (holds the lit cluster, drawn as base keys here then overlaid below) -->
+    <rect x="250" y="334" width="40" height="30" rx="5"/>
+    <rect x="296" y="334" width="40" height="30" rx="5"/>
+    <rect x="342" y="334" width="40" height="30" rx="5"/>
+    <rect x="388" y="334" width="40" height="30" rx="5"/>
+    <rect x="526" y="334" width="40" height="30" rx="5"/>
+    <rect x="572" y="334" width="40" height="30" rx="5"/>
+    <rect x="618" y="334" width="40" height="30" rx="5"/>
+    <rect x="664" y="334" width="40" height="30" rx="5"/>
+    <rect x="710" y="334" width="40" height="30" rx="5"/>
+    <!-- row 4 -->
+    <rect x="250" y="376" width="40" height="30" rx="5"/>
+    <rect x="296" y="376" width="40" height="30" rx="5"/>
+    <rect x="342" y="376" width="40" height="30" rx="5"/>
+    <rect x="388" y="376" width="40" height="30" rx="5"/>
+    <rect x="434" y="376" width="40" height="30" rx="5"/>
+    <rect x="480" y="376" width="40" height="30" rx="5"/>
+    <rect x="526" y="376" width="40" height="30" rx="5"/>
+    <rect x="572" y="376" width="40" height="30" rx="5"/>
+    <rect x="618" y="376" width="40" height="30" rx="5"/>
+    <rect x="664" y="376" width="40" height="30" rx="5"/>
+    <rect x="710" y="376" width="40" height="30" rx="5"/>
+    <!-- row 5 -->
+    <rect x="250" y="418" width="40" height="30" rx="5"/>
+    <rect x="296" y="418" width="40" height="30" rx="5"/>
+    <rect x="342" y="418" width="40" height="30" rx="5"/>
+    <rect x="388" y="418" width="40" height="30" rx="5"/>
+    <rect x="434" y="418" width="40" height="30" rx="5"/>
+    <rect x="480" y="418" width="40" height="30" rx="5"/>
+    <rect x="526" y="418" width="40" height="30" rx="5"/>
+    <rect x="572" y="418" width="40" height="30" rx="5"/>
+    <rect x="618" y="418" width="40" height="30" rx="5"/>
+    <rect x="664" y="418" width="40" height="30" rx="5"/>
+    <rect x="710" y="418" width="40" height="30" rx="5"/>
+    <!-- bottom row: ctrl / alt / space / alt / ctrl -->
+    <rect x="250" y="466" width="60" height="30" rx="5"/>
+    <rect x="320" y="466" width="50" height="30" rx="5"/>
+    <rect x="380" y="466" width="240" height="30" rx="5"/>
+    <rect x="630" y="466" width="50" height="30" rx="5"/>
+    <rect x="690" y="466" width="60" height="30" rx="5"/>
+  </g>
+
+  <!-- Lit key cluster: two adjacent keys picked out in the single splash, each with a lighter shine-through legend window -->
+  <g>
+    <rect x="434" y="334" width="40" height="30" rx="5" fill="oklch(0.66 0.085 17 / 0.4)" stroke="oklch(0.66 0.085 17)"/>
+    <rect x="480" y="334" width="40" height="30" rx="5" fill="oklch(0.66 0.085 17 / 0.28)" stroke="oklch(0.66 0.085 17)" stroke-opacity="0.8"/>
+    <rect x="447" y="343" width="14" height="12" rx="2" fill="oklch(0.965 0.005 90 / 0.6)" stroke="oklch(0.66 0.085 17)" stroke-opacity="0.7"/>
+    <rect x="493" y="343" width="14" height="12" rx="2" fill="oklch(0.965 0.005 90 / 0.6)" stroke="oklch(0.66 0.085 17)" stroke-opacity="0.7"/>
+  </g>
+
+  <!-- Annotation: dashed leader to the legend window, labeled "shine-through legend" -->
+  <path d="M 700 296 Q 630 296 507 341" stroke-opacity="0.35" stroke-dasharray="4 6"/>
+  <text x="712" y="300" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="start" opacity="0.65">shine-through legend</text>
+
+  <!-- Bottom caption -->
+  <text x="60" y="700" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="oklch(0.78 0.005 90)" fill-opacity="0.35" stroke="none" letter-spacing="0.03em">ONE LIT KEY TELLS THE STORY — NOT A FULL SPECTRUM</text>
+
+  <!-- Bronze theme dot -->
+  <circle cx="1150" cy="48" r="4" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

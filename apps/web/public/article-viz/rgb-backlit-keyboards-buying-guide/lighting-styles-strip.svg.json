@@ -1,0 +1,22 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-11-29T00:00:00.000Z",
+  "commit": "HEAD",
+  "kind": "inline-viz",
+  "article_slug": "rgb-backlit-keyboards-buying-guide",
+  "article_pillar": "guides",
+  "section_anchor": "per-key-rgb-underglow-and-edge-lit-three-different-jobs",
+  "brief_summary": "A strip of three small keyboard sketches: a top-down keyboard with individually colored keys for per-key RGB, a side-profile case glowing along its underside for underglow, and a top-down keyboard with a single light bar along the front edge for edge-lit. Each card carries a one-line 'good for' label taken directly from the article's description of what each style is actually useful for.",
+  "target": "apps/web/public/article-viz/rgb-backlit-keyboards-buying-guide/lighting-styles-strip.svg",
+  "splash_color": { "name": "amber", "oklch": "oklch(0.78 0.10 80)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader", "JetBrains Mono"],
+  "data_sources": [
+    "rgb-backlit-keyboards-buying-guide.mdx § 'Per-key RGB, underglow, and edge-lit: three different jobs' — 'Per-key RGB puts an individually addressable LED under every switch... worth paying for if the goal is functional — highlighting an active layer, flagging a macro key... Underglow is a small bank of LEDs facing down and outward... It does nothing for legend visibility and nothing for layer signaling — it's pure ambiance... Edge-lit is the budget version of the same idea: a single light bar along one edge of the case'"
+  ],
+  "outputs": ["apps/web/public/article-viz/rgb-backlit-keyboards-buying-guide/lighting-styles-strip.svg"],
+  "warnings": []
+}

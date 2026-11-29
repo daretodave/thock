@@ -1,0 +1,23 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-11-29T00:00:00.000Z",
+  "commit": "HEAD",
+  "kind": "inline-viz",
+  "article_slug": "rgb-backlit-keyboards-buying-guide",
+  "article_pillar": "guides",
+  "section_anchor": "buying-this-without-getting-burned",
+  "brief_summary": "Three-panel numbered process strip: panel one, check the listing for a south-facing or RGB-friendly switch call-out; panel two, confirm the PCB has populated LED footprints separately from confirming hot-swap support; panel three, budget for a doubleshot PBT keycap set (pricier, shine-through) versus a pad-printed ABS set (cheaper, opaque legend). Every claim is lifted directly from the article's own buying-checklist paragraph.",
+  "target": "apps/web/public/article-viz/rgb-backlit-keyboards-buying-guide/buying-checklist.svg",
+  "splash_color": { "name": "amber", "oklch": "oklch(0.78 0.10 80)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader", "JetBrains Mono"],
+  "data_sources": [
+    "rgb-backlit-keyboards-buying-guide.mdx § 'Buying this without getting burned' — 'look for an explicit south-facing or \"RGB-friendly\" call-out... treat hot-swap and RGB-capable as two separate specs that happen to live on the same PCB; confirm both, not one... a stock pad-printed ABS set is the cheapest way to get a board that lights up around the edges of dark, dead legends, while a doubleshot PBT set with clear legends costs meaningfully more'",
+    "rgb-backlit-keyboards-buying-guide.mdx Callout 'Hot-swap does not imply RGB-capable' — 'A hot-swap socket is a mechanical and electrical connector for the switch's two legs. It says nothing about whether the PCB next to that socket has an LED footprint populated at all.'"
+  ],
+  "outputs": ["apps/web/public/article-viz/rgb-backlit-keyboards-buying-guide/buying-checklist.svg"],
+  "warnings": []
+}

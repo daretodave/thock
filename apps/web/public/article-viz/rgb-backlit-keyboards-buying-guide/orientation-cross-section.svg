@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Side-by-side cross-section of a north-facing switch and a south-facing switch, showing LED position, light path, and keycap wall clearance</title>
+
+  <text x="600" y="48" font-family="Newsreader, serif" font-size="20" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">same switch, light pointed two ways</text>
+
+  <!-- Center divider -->
+  <line x1="600" y1="90" x2="600" y2="460" stroke-opacity="0.18" stroke-dasharray="4 6"/>
+
+  <!-- ===================== LEFT: NORTH-FACING ===================== -->
+  <g stroke-opacity="0.8">
+    <!-- PCB baseline -->
+    <line x1="150" y1="400" x2="510" y2="400" stroke-opacity="0.3"/>
+    <!-- Switch housing -->
+    <rect x="270" y="300" width="120" height="100" rx="8"/>
+    <!-- Stem travel column -->
+    <line x1="330" y1="300" x2="330" y2="252" stroke-opacity="0.3" stroke-dasharray="3 4"/>
+    <!-- Keycap -->
+    <path d="M 278 252 L 382 252 L 368 206 L 292 206 Z"/>
+  </g>
+
+  <!-- LED, north side (left edge of housing footprint) -->
+  <rect x="272" y="384" width="18" height="16" rx="4" fill="oklch(0.78 0.10 80 / 0.25)" stroke="oklch(0.78 0.10 80)"/>
+
+  <!-- Light path to legend window, top-left of keycap -->
+  <line x1="281" y1="384" x2="300" y2="222" stroke="oklch(0.78 0.10 80)" stroke-opacity="0.6" stroke-dasharray="3 5"/>
+  <rect x="296" y="212" width="26" height="14" rx="3" fill="oklch(0.78 0.10 80 / 0.35)" stroke="oklch(0.78 0.10 80)"/>
+  <text x="326" y="223" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.10 80)" stroke="none">legend: brighter</text>
+
+  <!-- Wall contact marker, caution color -->
+  <circle cx="278" cy="300" r="5" fill="oklch(0.62 0.13 25 / 0.5)" stroke="oklch(0.62 0.13 25)"/>
+  <text x="150" y="296" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.62 0.13 25)" stroke="none" text-anchor="start">wall contact risk</text>
+  <line x1="220" y1="298" x2="272" y2="300" stroke="oklch(0.62 0.13 25)" stroke-opacity="0.5" stroke-dasharray="2 4"/>
+
+  <text x="330" y="444" font-family="IBM Plex Sans, sans-serif" font-size="17" font-weight="600" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.9">north-facing</text>
+  <text x="330" y="464" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.45">Cherry-compatible default</text>
+
+  <!-- ===================== RIGHT: SOUTH-FACING ===================== -->
+  <g stroke-opacity="0.8">
+    <line x1="690" y1="400" x2="1050" y2="400" stroke-opacity="0.3"/>
+    <rect x="810" y="300" width="120" height="100" rx="8"/>
+    <line x1="870" y1="300" x2="870" y2="252" stroke-opacity="0.3" stroke-dasharray="3 4"/>
+    <path d="M 818 252 L 922 252 L 908 206 L 832 206 Z"/>
+  </g>
+
+  <!-- LED, south side (right edge of housing footprint) -->
+  <rect x="910" y="384" width="18" height="16" rx="4" fill="oklch(0.78 0.10 80 / 0.25)" stroke="oklch(0.78 0.10 80)"/>
+
+  <!-- Light path to legend window, top-right of keycap -->
+  <line x1="919" y1="384" x2="900" y2="222" stroke="oklch(0.78 0.10 80)" stroke-opacity="0.35" stroke-dasharray="3 5"/>
+  <rect x="878" y="212" width="26" height="14" rx="3" fill="oklch(0.78 0.10 80 / 0.14)" stroke="oklch(0.78 0.10 80)" stroke-opacity="0.5"/>
+  <text x="794" y="223" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="end" opacity="0.7">legend: dimmer</text>
+
+  <!-- Wall clearance marker -->
+  <circle cx="922" cy="300" r="5" fill="oklch(0.78 0.10 80 / 0.3)" stroke="oklch(0.78 0.10 80)"/>
+  <text x="1050" y="296" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.10 80)" stroke="none" text-anchor="end">clears the wall</text>
+  <line x1="980" y1="298" x2="928" y2="300" stroke="oklch(0.78 0.10 80)" stroke-opacity="0.5" stroke-dasharray="2 4"/>
+
+  <text x="870" y="444" font-family="IBM Plex Sans, sans-serif" font-size="17" font-weight="600" fill="oklch(0.78 0.10 80)" stroke="none" text-anchor="middle" opacity="0.95">south-facing</text>
+  <text x="870" y="464" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="oklch(0.78 0.10 80)" stroke="none" text-anchor="middle" opacity="0.7">keycap-clearance default</text>
+
+  <!-- Bottom caption -->
+  <text x="40" y="500" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="oklch(0.78 0.005 90)" fill-opacity="0.35" stroke="none" letter-spacing="0.03em">LED POSITION TRADES LEGEND BRIGHTNESS AGAINST KEYCAP CLEARANCE</text>
+
+  <!-- Bronze theme dot -->
+  <circle cx="1160" cy="42" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

@@ -1,0 +1,23 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-11-29T00:00:00.000Z",
+  "commit": "HEAD",
+  "kind": "inline-viz",
+  "article_slug": "rgb-backlit-keyboards-buying-guide",
+  "article_pillar": "guides",
+  "section_anchor": "where-the-light-actually-sits-south-facing-vs-north-facing",
+  "brief_summary": "Side-by-side cross-section of two switch housings on a PCB, one north-facing and one south-facing, each with its LED, light path, and keycap outline. The north-facing side marks a wall-contact point near the housing in a caution color and labels the legend brighter; the south-facing side shows the same keycap wall clearing the housing and labels the legend dimmer. Makes the article's orientation trade-off (brightness vs. keycap clearance) visually literal.",
+  "target": "apps/web/public/article-viz/rgb-backlit-keyboards-buying-guide/orientation-cross-section.svg",
+  "splash_color": { "name": "amber", "oklch": "oklch(0.78 0.10 80)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader", "JetBrains Mono"],
+  "data_sources": [
+    "rgb-backlit-keyboards-buying-guide.mdx § 'Where the light actually sits: south-facing vs. north-facing' — 'North-facing orientation sits the LED closer to where legends are conventionally positioned on a keycap, so shine-through tends to read brighter and more direct... South-facing orientation rotates the LED out of that wall's path, which is the main reason Keychron standardized on it... at the cost of legends that can look a shade dimmer'",
+    "Keychron, 'Keychron Q1 comes with south-facing RGB, screw-in stabilizers and sound-absorbing foams' (https://www.keychron.com/blogs/news/keychron-q1-comes-with-south-facing-rgb-screw-in-stabilizers-and-sound-absorbing-foams) — south-facing LEDs reduce keycap/switch-housing interference with Cherry-profile sets at a slight cost to shine-through legend brightness versus north-facing"
+  ],
+  "outputs": ["apps/web/public/article-viz/rgb-backlit-keyboards-buying-guide/orientation-cross-section.svg"],
+  "warnings": []
+}

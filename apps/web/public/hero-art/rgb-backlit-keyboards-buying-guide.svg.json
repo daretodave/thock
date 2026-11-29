@@ -1,0 +1,42 @@
+{
+  "generated_by": "brander",
+  "engine": "hand-authored-svg",
+  "at": "2026-11-29T00:00:00Z",
+  "commit": "a1d20136604bfb3fa40f63f62372009e0b82bc39",
+  "kind": "hero-art",
+  "article_slug": "rgb-backlit-keyboards-buying-guide",
+  "article_pillar": "guides",
+  "brief_summary": "Hero art for the guides-pillar buying guide on RGB and backlighting. Replaces the content-curator hand-authored stand-in with a brander render that follows the brief's explicit simplification: a plain top-down keyboard silhouette in warm-grey stroke, with exactly two adjacent keys near the board's center picked out in a single dusty-rose splash to read as per-key RGB, each carrying a lighter shine-through legend window called out by a dashed leader label, plus a thin low-opacity rose strip along the case's lower edge standing in for underglow/edge-lit. No rainbow, no multi-color gradient — one splash color plus the bronze theme dot only.",
+  "target": "apps/web/public/hero-art/rgb-backlit-keyboards-buying-guide.svg",
+  "source": null,
+  "template": "directive: plan/bearings.md § Article hero art (guide-pillar default: annotated keycap row / how-to motif), reinterpreted per explicit brief instruction as a simple keyboard silhouette with one splash of color picking out a key or two — never a multi-color RGB rainbow effect",
+  "size": [1200, 750],
+  "subject": "A compact top-down keyboard outline (5 sparse key rows plus a bottom row with ctrl/alt/space/alt/ctrl) in warm-grey line stroke. Two adjacent keys near the horizontal center of row 3 are filled with a single dusty-rose splash wash and stroke, each holding a small lighter rectangle standing in for a shine-through legend window. A dashed leader runs from the label 'shine-through legend' to one of those windows. A thin dusty-rose strip sits just inside the case's lower edge to suggest underglow/edge-lit without introducing a second color. Bronze theme dot at the upper-right margin.",
+  "splash_color": {
+    "name": "dusty rose",
+    "oklch": "oklch(0.66 0.085 17)",
+    "rotation_note": "Chosen from the brief's allowed set {coral, dusty rose, ochre, muted terracotta}. The most recently rendered hero-art pieces at render time (paper80-whatever-studio-group-buy-wraps, shortened-travel-switches-deep-dive, switch-break-in-myth: ochre; mode-lull-breaks-crown-mounting-encore, gateron-magnetic-jade-sensing-backfill, aurora-glow-theme-build, hall-effect-score-dips-wooting-ship-slips: coral) were dominated by ochre and coral with no dusty-rose piece since alice-layout-recovery (2026-10-22), so dusty rose keeps this piece distinct from its nearest neighbors. Value (0.66 0.085 17) sits clear of the other dusty-rose values already in the corpus (0.68 0.09 16, 0.63 0.095 9, 0.64 0.07 23)."
+  },
+  "accent_color": {
+    "name": "warm-bronze (theme accent)",
+    "oklch": "oklch(0.80 0.135 75)"
+  },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "stroke_weight": "2px",
+  "canvas": "1200x750",
+  "background": "transparent (light-mode and dark-mode safe per house style)",
+  "tokens_snapshot": "design/tokens.css",
+  "tokens_sha256": "2fc8f9a4d018f5163f5c24cfec035ccd29f23cef214f6caa36c77ab69985c15b",
+  "fonts": ["JetBrains Mono", "IBM Plex Sans"],
+  "alt": "A top-down keyboard silhouette drawn in warm-grey stroke, with two adjacent keys near the center picked out in a single dusty-rose splash to suggest per-key backlighting, a faint rose underglow strip along the case's lower edge, and a dashed leader labeling one key's lighter legend window as a shine-through legend.",
+  "data_sources": [
+    "rgb-backlit-keyboards-buying-guide.mdx § 'Shine-through legends: doubleshot vs. pad-printed' — shine-through legend window motif",
+    "rgb-backlit-keyboards-buying-guide.mdx § 'Per-key RGB, underglow, and edge-lit: three different jobs' — two lit keys (per-key) plus the case-edge strip (underglow/edge-lit)"
+  ],
+  "outputs": [
+    "apps/web/public/hero-art/rgb-backlit-keyboards-buying-guide.svg"
+  ],
+  "warnings": [
+    "This render's motif (simple keyboard silhouette, two lit keys, single dusty-rose splash) is simpler than the prior stand-in and no longer matches the article's current frontmatter heroImageAlt (which still describes the stand-in's cross-section-inset composition). Frontmatter heroImageAlt update is content-curator/ship-asset scope, not brander's — brander does not edit MDX."
+  ]
+}

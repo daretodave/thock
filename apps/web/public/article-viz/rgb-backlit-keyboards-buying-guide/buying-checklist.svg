@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three-panel numbered process strip for buying an RGB or backlit keyboard: check for south-facing or RGB-friendly call-outs, confirm the PCB has LEDs separate from hot-swap support, and budget for doubleshot versus pad-printed keycaps</title>
+
+  <text x="600" y="46" font-family="Newsreader, serif" font-size="20" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">three checks before the cart</text>
+
+  <!-- Panel dividers -->
+  <line x1="420" y1="86" x2="420" y2="400" stroke-opacity="0.15" stroke-dasharray="3 5"/>
+  <line x1="800" y1="86" x2="800" y2="400" stroke-opacity="0.15" stroke-dasharray="3 5"/>
+
+  <!-- ============ PANEL 1 ============ -->
+  <g>
+    <circle cx="150" cy="120" r="18" fill="oklch(0.78 0.10 80 / 0.18)" stroke="oklch(0.78 0.10 80)"/>
+    <text x="150" y="126" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="16" fill="oklch(0.78 0.10 80)" stroke="none" text-anchor="middle">1</text>
+    <!-- Switch icon with window highlighted -->
+    <rect x="178" y="98" width="54" height="46" rx="6" stroke-opacity="0.75"/>
+    <rect x="186" y="128" width="14" height="12" rx="3" fill="oklch(0.78 0.10 80 / 0.35)" stroke="oklch(0.78 0.10 80)"/>
+    <text x="210" y="178" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.85">Look for a "south-facing" or</text>
+    <text x="210" y="198" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.85">"RGB-friendly" call-out</text>
+    <text x="210" y="226" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">Its absence is informative too.</text>
+  </g>
+
+  <!-- ============ PANEL 2 ============ -->
+  <g>
+    <circle cx="530" cy="120" r="18" fill="oklch(0.78 0.10 80 / 0.18)" stroke="oklch(0.78 0.10 80)"/>
+    <text x="530" y="126" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="16" fill="oklch(0.78 0.10 80)" stroke="none" text-anchor="middle">2</text>
+    <!-- Hot-swap socket icon -->
+    <rect x="558" y="98" width="44" height="44" rx="6" stroke-opacity="0.75"/>
+    <circle cx="570" cy="112" r="4" stroke-opacity="0.6"/>
+    <circle cx="590" cy="112" r="4" stroke-opacity="0.6"/>
+    <!-- Separate LED icon with a question mark -->
+    <rect x="612" y="108" width="20" height="18" rx="3" fill="oklch(0.78 0.10 80 / 0.15)" stroke="oklch(0.78 0.10 80)" stroke-opacity="0.6"/>
+    <text x="622" y="121" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" fill="oklch(0.78 0.10 80)" stroke="none" text-anchor="middle">?</text>
+    <text x="590" y="178" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.85">Confirm the PCB has LEDs</text>
+    <text x="590" y="198" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.85">separately from hot-swap</text>
+    <text x="590" y="226" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">Neither spec implies the other.</text>
+  </g>
+
+  <!-- ============ PANEL 3 ============ -->
+  <g>
+    <circle cx="910" cy="120" r="18" fill="oklch(0.78 0.10 80 / 0.18)" stroke="oklch(0.78 0.10 80)"/>
+    <text x="910" y="126" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="16" fill="oklch(0.78 0.10 80)" stroke="none" text-anchor="middle">3</text>
+    <!-- ABS pad-printed keycap, opaque, cheap -->
+    <path d="M 942 98 L 986 98 L 980 142 L 948 142 Z" stroke-opacity="0.6"/>
+    <text x="964" y="124" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.5">A</text>
+    <text x="964" y="156" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.45">$</text>
+    <!-- PBT doubleshot keycap, clear legend, pricier -->
+    <path d="M 1000 98 L 1044 98 L 1038 142 L 1006 142 Z" stroke="oklch(0.78 0.10 80)" stroke-opacity="0.85"/>
+    <rect x="1014" y="112" width="16" height="14" rx="3" fill="oklch(0.78 0.10 80 / 0.4)" stroke="oklch(0.78 0.10 80)"/>
+    <text x="1022" y="156" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="oklch(0.78 0.10 80)" stroke="none" text-anchor="middle">$$$</text>
+    <text x="993" y="190" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.85">Budget for doubleshot vs.</text>
+    <text x="993" y="210" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.85">pad-printed keycaps</text>
+    <text x="993" y="238" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">The legend set is where cost lands.</text>
+  </g>
+
+  <!-- Bottom caption -->
+  <text x="40" y="440" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="oklch(0.78 0.005 90)" fill-opacity="0.35" stroke="none" letter-spacing="0.03em">NONE OF THESE THREE ARE ANSWERED BY THE WORD "RGB" ALONE</text>
+
+  <!-- Bronze theme dot -->
+  <circle cx="1160" cy="42" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>
