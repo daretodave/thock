@@ -1,7 +1,8 @@
 # Critique log
 
-> Last pass: 2026-11-28T09:49:41Z at commit 49fc6fae
-> Pass count: 24
+> Last pass: 2026-11-29T15:04:04Z at commit 778d0c56
+> Pass count: 25
+> Pass 24 last pass: 2026-11-28T09:49:41Z at commit 49fc6fae
 > Pass 23 last pass: 2026-11-27T17:16:18Z at commit 32425c04
 > Pass 22 last pass: 2026-11-25T14:30:33Z at commit 76b1b65e
 > Pass 21 last pass: 2026-11-22T07:49:30Z at commit 91d546f4
@@ -13,6 +14,24 @@
 > drained by `/iterate`. See `skills/critique.md` for the contract.
 
 ## Pending
+
+### [MED] / and /news — the homepage and News-pillar hero is pinned by pure publish-date recency, so a self-aware "we're covering this seven months late" catch-up piece became the site's top story
+- pass: 25 (commit 778d0c56)
+- viewport: desktop
+- category: voice
+- observation: `pickHero()` (`apps/web/src/app/page.tsx:41-46`) sorts all articles by `publishedAt` descending and takes the newest, with no `featured` override consulted. The newest article as of this pass is `paper80-whatever-studio-group-buy-wraps.mdx` (published 2026-11-23), whose title is "The Paper80 x Whatever Studio group buy wrapped in April. Nobody wrote about it." and whose lede opens "thock is catching up — seven months late, in keeping with how quietly the buy itself wrapped." The self-aware, catch-up-coverage framing is a deliberate and consistent editorial voice choice for that specific piece, but a first-time visitor's very first impression of the site — the hero headline on both `/` and `/news` — is a story about the site's own lateness, which undercuts the "what's current" signal a news hub's lead slot is supposed to send.
+- evidence: `url--desktop--home.png` (hero, y≈140-630) and `url--desktop--news.png` (first card below the pillar header) in `.nexus/walk/2026-11-29T15-00-52-515Z/`, not committed; byline "thock · Nov 23, 2026 · 5 min read"; `apps/web/src/content/articles/paper80-whatever-studio-group-buy-wraps.mdx` frontmatter `title`/`lede`.
+- suggested fix: have `pickHero()` prefer a `featured: true` article when one exists within a recent window, falling back to pure recency only when nothing is marked featured — so a deliberately self-deprecating catch-up piece can still publish without claiming the hero slot by date alone.
+- source: walk
+
+### [LOW] /group-buys — two closed group-buy card illustrations render a color palette that contradicts the product's own name
+- pass: 25 (commit 778d0c56)
+- viewport: desktop and mobile
+- category: visual
+- observation: the static card art for "GMK Just Beachy" (`apps/web/public/group-buy-art/divinikey-gmk-cyl-just-beachy.svg`) — a name implying pastel/teal/sandy beach tones — renders as dark maroon/wine-red keycap squares on black. "GMK CYL Orange Alert"'s card art renders white/gray keys plus one dark red/maroon key, with no orange visible anywhere in the thumbnail. Both pre-rendered SVGs appear to share the same maroon accent regardless of the colorway named in the product title.
+- evidence: `url--desktop--group-buys.png` ("GMK Just Beachy" card thumbnail ~x40-180,y532-630 maroon/red squares; "GMK CYL Orange Alert" card thumbnail ~x40-180,y712-772 white/gray + dark red, no orange) in `.nexus/walk/2026-11-29T15-00-52-515Z/`, not committed.
+- suggested fix: regenerate the two mismatched `group-buy-art/*.svg` assets (via the `brander` agent) with an accent color pulled from the product's named colorway, rather than a shared default.
+- source: walk
 
 ### [MED] / and /news and /group-buys — an orphaned dot artifact recurs across unrelated card illustrations with no apparent purpose
 - pass: 23 (commit 32425c04); re-observed pass 23 (commit 32425c04), severity bumped LOW → MED (now confirmed on a third, unrelated page — a shared-component defect, not an isolated hero quirk)
