@@ -21,6 +21,14 @@
 - next: /triage routes it (a bug goes to /bug); reference #1092 in the commit body.
 - generator: issue-age · filed 2026-11-22
 
+### [user-issue #1103] [HIGH] "Cloud march failed: 2026-11-28 — commits missing required Cloud-Run trailer" open past the 24h SLA
+- category: external-issue
+- impact: 8
+- ease: 5
+- evidence: issue #1103 opened 2026-11-29, open 38h with no row in the queue; the SLA is 24h (sla_hours in plan/bearings.md).
+- next: /triage routes it (a bug goes to /bug); reference #1103 in the commit body.
+- generator: issue-age · filed 2026-11-30
+
 ## Drained findings (kept for audit-trail; do not re-open)
 
 ### [x] [external-issue] [user-issue #1084] [HIGH] "Cloud march failed: 2026-11-17 — verify gate blocked by Next.js agent-upgrade security nudge" open past the 24h SLA — closed this tick, already fixed by 03f0cf4e
