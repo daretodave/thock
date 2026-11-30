@@ -10956,6 +10956,350 @@
         }
       ],
       "updatedAt": "2026-11-23T23:24:17.000Z"
+    },
+    {
+      "isoWeek": "2026-W49",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "rows": [
+        {
+          "name": "Hall Effect/Rapid Trigger",
+          "category": "switch",
+          "direction": "flat",
+          "score": 92,
+          "spark": [
+            100,
+            100,
+            95,
+            90,
+            93,
+            93,
+            92,
+            92
+          ],
+          "articleSlug": "hall-effect-score-dips-wooting-ship-slips",
+          "note": "Wooting's \"where did the 80HE go\" post - end-of-October ABS/Module ETA, mid-December zinc ETA - remains the newest dated word; no shipped-unit confirmation has surfaced since."
+        },
+        {
+          "name": "Cherry MX2A",
+          "category": "switch",
+          "direction": "flat",
+          "score": -15,
+          "spark": [
+            -10,
+            -10,
+            -12,
+            -14,
+            -15,
+            -15,
+            -15,
+            -15
+          ],
+          "articleSlug": "cherry-mx2a-revision",
+          "note": "No new MX2A colorways, bundles, or scratchiness fixes from Cherry surfaced this week; XTRFY K5V2 reviews remain the only switch coverage, with no dated follow-up found."
+        },
+        {
+          "name": "TMR (Tunnel Magnetoresistance) switches",
+          "category": "switch",
+          "direction": "flat",
+          "score": 98,
+          "spark": [
+            90,
+            90,
+            92,
+            95,
+            97,
+            97,
+            98,
+            98
+          ],
+          "articleSlug": "keychron-q16-he-8k-ceramic-tmr",
+          "note": "Keychron's storefront still lists the V6 Ultra Hybrid 8K's \"Estimated shipping: December 2026\" line unchanged, with BFCM discounts live but no shipment confirmation yet."
+        },
+        {
+          "name": "Gateron Magnetic Jade Delta",
+          "category": "switch",
+          "direction": "flat",
+          "score": 72,
+          "spark": [
+            75,
+            75,
+            74,
+            73,
+            72,
+            72,
+            72,
+            72
+          ],
+          "articleSlug": "gateron-magnetic-jade-deep-dive",
+          "note": "No restock, colorway, or SKU news surfaced again; Divinikey and KBDfans listings for Jade Delta are unchanged for a fifth straight week."
+        },
+        {
+          "name": "Gateron Oil King",
+          "category": "switch",
+          "direction": "down",
+          "score": 55,
+          "spark": [
+            60,
+            60,
+            60,
+            59,
+            58,
+            58,
+            58,
+            55
+          ],
+          "articleSlug": "gateron-oil-king-deep-dive",
+          "note": "Keychron's US and Canada storefronts now list the Oil King 110-pack as backordered with a notify-me option, and Kinetic Labs shows it out of stock, tighter than recent weeks' supply."
+        },
+        {
+          "name": "Durock T1",
+          "category": "switch",
+          "direction": "up",
+          "score": 35,
+          "spark": [
+            35,
+            35,
+            35,
+            34,
+            33,
+            33,
+            32,
+            35
+          ],
+          "articleSlug": "durock-t1-deep-dive",
+          "note": "Keeb-finder's catalog now lists a Durock Black Lotus T1 tactile switch with a 2026 release year, the first new colorway entry since the fade began, though no vendor confirms a drop date."
+        },
+        {
+          "name": "GMK CYL Red Devils R2",
+          "category": "keycap",
+          "direction": "down",
+          "score": 9,
+          "spark": [
+            40,
+            32,
+            28,
+            22,
+            18,
+            16,
+            12,
+            9
+          ],
+          "articleSlug": "gmk-cyl-red-devils-r2-comeback",
+          "note": "Eight weeks since close with no restock, teardown, or shipping update from any vendor; attention has drained from the set with nothing left to revive it."
+        },
+        {
+          "name": "GMK CYL Zombie",
+          "category": "keycap",
+          "direction": "up",
+          "score": 55,
+          "spark": [
+            70,
+            45,
+            40,
+            33,
+            48,
+            48,
+            48,
+            55
+          ],
+          "articleSlug": "gmk-cyl-zombie-group-buy",
+          "note": "KBDfans now lists Zombie as \"In Production\" with an ETA of Q1 2027, and all four kit configs show sold out, the first dated production status since the October close."
+        },
+        {
+          "name": "DCS Dolch / Molch",
+          "category": "keycap",
+          "direction": "down",
+          "score": 39,
+          "spark": [
+            45,
+            50,
+            50,
+            47,
+            48,
+            44,
+            41,
+            39
+          ],
+          "articleSlug": "divinikey-dcs-dolch-group-buy",
+          "note": "No shipping or delay update appeared again this week for Divinikey's Dolch preorder or the linked Seal80 Dolch Edition; both estimates remain as last reported."
+        },
+        {
+          "name": "Split/Ergo layout",
+          "category": "layout",
+          "direction": "flat",
+          "score": 94,
+          "spark": [
+            100,
+            100,
+            96,
+            93,
+            94,
+            94,
+            94,
+            94
+          ],
+          "articleSlug": "split-ergo-cohort",
+          "note": "No new SKU sync or restock emerged from MoErgo this week; Glove80's MoErgo-exclusive Golden Kiwi silent tactile switch option remains the category's most recent dated addition."
+        },
+        {
+          "name": "Alice layout",
+          "category": "layout",
+          "direction": "flat",
+          "score": 8,
+          "spark": [
+            0,
+            5,
+            5,
+            7,
+            8,
+            8,
+            8,
+            8
+          ],
+          "articleSlug": "alice-layout-decline",
+          "note": "No new Alice-layout board surfaced; Divinikey's QK Alice Duo listing still reads made-to-order while Epomaker's Tide Alice remains the category's active in-stock option."
+        },
+        {
+          "name": "75% Layout",
+          "category": "layout",
+          "direction": "flat",
+          "score": 78,
+          "spark": [
+            82,
+            82,
+            80,
+            79,
+            78,
+            78,
+            78,
+            78
+          ],
+          "articleSlug": "75-percent-default",
+          "note": "75% boards continue anchoring Black Friday/Cyber Monday keyboard roundups as the default enthusiast-adjacent form factor, with no rival layout gaining ground this week."
+        },
+        {
+          "name": "CannonKeys",
+          "category": "vendor",
+          "direction": "down",
+          "score": 37,
+          "spark": [
+            55,
+            55,
+            50,
+            46,
+            42,
+            40,
+            39,
+            37
+          ],
+          "articleSlug": "cannonkeys-blaine-v2-se-group-buy",
+          "note": "CannonKeys' own Blaine V2: SE add-ons page still shows a Q4 2026 ETA while a reseller quotes Q1 2027; the unreconciled gap keeps vendor attention fading."
+        },
+        {
+          "name": "Mode Designs",
+          "category": "vendor",
+          "direction": "up",
+          "score": 77,
+          "spark": [
+            72,
+            72,
+            70,
+            69,
+            68,
+            71,
+            75,
+            77
+          ],
+          "articleSlug": "mode-lull-breaks-crown-mounting-encore",
+          "note": "Mode's storefront now also lists a top-mount CMS variant compatible with the 2026 Encore, extending last week's Crown Mounting System SKU into a second config."
+        },
+        {
+          "name": "Prototypist",
+          "category": "vendor",
+          "direction": "up",
+          "score": 78,
+          "spark": [
+            58,
+            65,
+            66,
+            69,
+            71,
+            71,
+            72,
+            78
+          ],
+          "articleSlug": "prototypist-vendor-spotlight",
+          "note": "GMK CYL MONO's Nov 30 close landed on schedule; Prototypist's own Base and HHKB kits are now sold out alongside Geonworks' group-buy page, confirming last week's demand signal."
+        },
+        {
+          "name": "Keychron",
+          "category": "brand",
+          "direction": "flat",
+          "score": 97,
+          "spark": [
+            100,
+            100,
+            97,
+            94,
+            96,
+            96,
+            97,
+            97
+          ],
+          "articleSlug": "keychron-quiet-takeover",
+          "note": "Keychron's storefront still carries the V6 Ultra Hybrid 8K's \"Estimated shipping: December 2026\" line alongside live Cyber Monday discounts; no shipment confirmation yet."
+        },
+        {
+          "name": "Wooting",
+          "category": "brand",
+          "direction": "down",
+          "score": 93,
+          "spark": [
+            92,
+            92,
+            90,
+            87,
+            94,
+            94,
+            94,
+            93
+          ],
+          "articleSlug": "wooting-80he-plus-shipping-update",
+          "note": "No further batch-update post followed September's \"80HE go\" explainer; 80HE+ ABS/Module units' end-of-October estimate remains unconfirmed as shipped heading into December."
+        },
+        {
+          "name": "ZMK firmware",
+          "category": "brand",
+          "direction": "flat",
+          "score": 67,
+          "spark": [
+            68,
+            68,
+            67,
+            66,
+            67,
+            67,
+            67,
+            67
+          ],
+          "articleSlug": "zmk-mainstream-shift",
+          "note": "Claims of a ZMK v0.4.0 release remain unconfirmed; a downstream firmware fork's release notes again state upstream ZMK has no v0.4 tag, with v0.3.0 (Aug 2025) still latest."
+        },
+        {
+          "name": "Epomaker",
+          "category": "brand",
+          "direction": "up",
+          "score": 44,
+          "spark": [
+            34,
+            39,
+            44
+          ],
+          "articleSlug": null,
+          "note": "Epomaker's own BFCM sale runs Nov 16 to Dec 3, now in its Nov 30-Dec 3 store-credit phase, with the HE75 V2 TMR and TH99 Pro flagged as included models."
+        }
+      ],
+      "updatedAt": "2026-11-30T04:20:00.000Z"
     }
   ],
   "articles": [
@@ -16757,5 +17101,5 @@
       "category": "misc"
     }
   ],
-  "generatedAt": "2026-11-29T22:27:26.629Z"
+  "generatedAt": "2026-11-30T04:35:06.316Z"
 }
