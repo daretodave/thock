@@ -2182,3 +2182,14 @@
 - article-a: apps/web/src/content/articles/rgb-backlit-keyboards-buying-guide.mdx
 - article-b: apps/web/src/content/articles/switch-housings-compared.mdx
 - action: add [switch-housings-compared](/article/switch-housings-compared) to rgb-backlit-keyboards-buying-guide body, or vice versa
+
+### [ ] [seo] [5.4] rgb-backlit-keyboards-buying-guide frontmatter updatedAt is stale
+- category: seo
+- filed: 2026-11-30 by stale-updated-at-check.mjs — rgb-backlit-keyboards-buying-guide
+- impact: 6 (dateModified JSON-LD and article:modified_time OG meta both source solely from updatedAt — crawlers are told nothing changed since 2026-11-26 even though the content last changed 2026-11-29)
+- ease: 9 (single frontmatter date bump, no code or schema change)
+- score: 5.4 (impact × ease / 10)
+- article: apps/web/src/content/articles/rgb-backlit-keyboards-buying-guide.mdx
+- updatedAt: 2026-11-26
+- lastContentCommitAt: 2026-11-29
+- action: bump updatedAt in rgb-backlit-keyboards-buying-guide.mdx's frontmatter to 2026-11-29 (or later)
