@@ -1,19 +1,37 @@
 # Critique log
 
-> Last pass: 2026-11-29T15:04:04Z at commit 778d0c56
-> Pass count: 25
+> Last pass: 2026-12-01T05:33:52Z at commit e20da212
+> Pass count: 26
+> Pass 25 last pass: 2026-11-29T15:04:04Z at commit 778d0c56
 > Pass 24 last pass: 2026-11-28T09:49:41Z at commit 49fc6fae
 > Pass 23 last pass: 2026-11-27T17:16:18Z at commit 32425c04
 > Pass 22 last pass: 2026-11-25T14:30:33Z at commit 76b1b65e
 > Pass 21 last pass: 2026-11-22T07:49:30Z at commit 91d546f4
 > Pass 20 last pass: 2026-11-20T08:27:23Z at commit ed0de5df
 > Pass 19 last pass: 2026-11-10T09:45:00Z at commit b056da79
-> Pass 17 last pass: 2026-11-05T16:09:48Z at commit 5ec23cdd
 
 > External-observer feedback for thock. Populated by `/critique`,
 > drained by `/iterate`. See `skills/critique.md` for the contract.
 
 ## Pending
+
+### [MED] / — current hero SVG's "shine-through legend" annotation overlaps a key-grid cell instead of sitting beside it
+- pass: 26 (commit e20da212)
+- viewport: desktop
+- category: visual
+- observation: `apps/web/public/hero-art/rgb-backlit-keyboards-buying-guide.svg:96` places the label `shine-through legend` at `x="712" y="300"` with `text-anchor="start"`. The key grid's row 2 rightmost cell is drawn at `x="710" y="292" width="40" height="30"` (lines ~45), so the label's bounding box (roughly `x=712-800, y=287-300` at `font-size="13"`) sits directly on top of that cell's region rather than in clear space beside the grid, even though the dashed leader (`M 700 296 Q 630 296 507 341`) is clearly meant to run from clear space down to the lit-key cluster. `rgb-backlit-keyboards-buying-guide` is the site's current hero article (`/` and `/news`), so this is the first illustration a visitor sees.
+- evidence: `apps/web/public/hero-art/rgb-backlit-keyboards-buying-guide.svg:20-45` (row 1/2 grid cell coordinates) vs. line 96 (`text x="712" y="300"`); walk screenshot `url--desktop--home.png` (`.nexus/walk/2026-12-01T05-30-24-362Z/`, not committed — cite this line for re-verification) shows the label text sitting over the grid line at roughly the same position.
+- suggested fix: move the label's `x`/`y` further right or up, clear of the row-1/row-2 grid cells (e.g. `x="760" y="280"`), and adjust the leader path's start point to match — the leader itself already points at the right target, only the label's resting position needs to clear the grid.
+- source: walk
+
+### [LOW] /tools and /quiz/switch — the quiz's own description promises an extra step the Tools card doesn't mention
+- pass: 26 (commit e20da212)
+- viewport: desktop
+- category: voice
+- observation: `/tools`'s "Find your switch" card copy (`apps/web/src/app/tools/page.tsx:35`) reads "Answer 4 questions about sound, feel, spring weight, and use — get your top switch matches from the thock catalog." `/quiz/switch`'s own intro (`apps/web/src/app/quiz/switch/page.tsx:52-53`) uses the identical sentence but appends ", then explore the full spec on its page." The two shared the exact wording as of the prior fix (closes #1059), but the quiz page's trailing clause about exploring the full spec isn't mentioned on the card that sends readers there — a reader who stops at the `/tools` card doesn't learn the quiz also links out to switch spec pages.
+- evidence: `apps/web/src/app/tools/page.tsx:35`; `apps/web/src/app/quiz/switch/page.tsx:52-53`.
+- suggested fix: append the same trailing clause to the `/tools` card description (or extract both into one shared string) so the promised outcome matches in both places.
+- source: walk
 
 ### [MED] / and /news — the homepage and News-pillar hero is pinned by pure publish-date recency, so a self-aware "we're covering this seven months late" catch-up piece became the site's top story
 - pass: 25 (commit 778d0c56)
