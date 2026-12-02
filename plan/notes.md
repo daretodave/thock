@@ -34,3 +34,26 @@ these two components get their title text wrapped in a heading
 clean) rather than the full live tree. Neither is a scanner
 defect — both hits are correct per the heuristic and per manual
 reading of the code.
+
+Verified all 9 remaining board records (`bakeneko65`, `class80`,
+`drop-ctrl`, `ikki68-aurora`, `kbd75v3`, `keychron-q1-he`,
+`mammoth75`, `qk75`, `wooting-60he`) against a primary vendor
+source (or, where the vendor's own page was unreachable,
+corroborating independent sources at the same evidentiary bar
+already set by chunk 12.1/this chunk's `kbd75v3` correction) for
+layout/angle/mount.
+
+Only `kbd75v3` had drift: `mountStyle` was `gasket`, corrected to
+`top-mount` (three independent reseller listings agree; kbdfans.com
+itself 429'd on every fetch this pass). Two published articles
+repeating the old claim were fixed in the same commit
+(`mounting-styles-compared.mdx`, `pcb-flex-cuts-explained.mdx`).
+
+`drop-ctrl`'s own vendor page (drop.com) is currently delisted
+site-wide (redirects to an unrelated collaboration landing page).
+The lead verified it independently via corroborating reviews
+(rtings.com, techpowerup.com search summary) confirming the
+record's existing `layout: tkl` / `mountStyle: top-mount` — no
+drift found, no correction needed.
+
+No `plan/AUDIT.md` rows filed — no finding needed deferral.

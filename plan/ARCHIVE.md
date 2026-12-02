@@ -109,3 +109,4 @@
 - 2026-11-28 · 14.3 · pnpm verify now gates readtime-attribute-coverage-check per commit · d847d81a..b68f316a
 - 2026-11-28 · 14 · spec complete: Read-time visible-text regression guard · absorbed into plan/bearings.md · deleted in this commit
 - 2026-12-02 · 12.1 · 7 switch records corrected against primary vendor sources · 69600733..69600733
+- 2026-12-02 · 12.2 · 9 board records verified against vendor sources; kbd75v3 mount corrected · f69c0e68..f69c0e68

@@ -125,11 +125,6 @@ None.
 
 Measure: 4 open · 0 closed · next A5
 
-- [ ] **12.2** verify the 9 unverified board records (10 total
-  minus `mode-sonnet`, already corrected) against one primary
-  vendor source each for layout/angle/mount; correct any drift
-  via `ship-data`; same prose/asset follow-up as 12.1 · M ·
-  partial A1, A2, A3 · needs —
 - [ ] **12.3** verify all 10 keycap-set records against one
   primary vendor source each for material/profile (including
   completing the already-filed `mt3-devtty`
@@ -137,4 +132,4 @@ Measure: 4 open · 0 closed · next A5
   any drift via `ship-data`; same prose/asset follow-up as
   12.1; confirm `node scripts/plan-check.mjs --since HEAD`
   green across the whole phase · M · closes A1, A2, A3, A4 ·
-  needs 12.2
+  needs —
