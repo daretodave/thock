@@ -1,7 +1,8 @@
 # Critique log
 
-> Last pass: 2026-12-01T05:33:52Z at commit e20da212
-> Pass count: 26
+> Last pass: 2026-12-02T23:55:33Z at commit a1b67c90
+> Pass count: 27
+> Pass 26 last pass: 2026-12-01T05:33:52Z at commit e20da212
 > Pass 25 last pass: 2026-11-29T15:04:04Z at commit 778d0c56
 > Pass 24 last pass: 2026-11-28T09:49:41Z at commit 49fc6fae
 > Pass 23 last pass: 2026-11-27T17:16:18Z at commit 32425c04
@@ -198,7 +199,7 @@
 - source: walk
 
 ### [LOW] /group-buys — hero stat segment and "Just closed" section kicker both say "recently ended" within ~150px
-- pass: 13 (commit a03ead8e)
+- pass: 13 (commit a03ead8e); re-observed pass 27 (commit a1b67c90), unaddressed across 14 passes; no new occurrence, severity unchanged
 - viewport: both
 - category: voice
 - observation: the page's hero stat line renders `"${ended.length} recently ended"` and, a short scroll below, the "Just closed" section's `HomeSectionHeading` kicker is the literal string "Recently ended" — the same phrase repeated verbatim in close proximity reads as a copy-paste artifact rather than deliberate hierarchy.
