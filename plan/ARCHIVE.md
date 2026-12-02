@@ -110,3 +110,5 @@
 - 2026-11-28 · 14 · spec complete: Read-time visible-text regression guard · absorbed into plan/bearings.md · deleted in this commit
 - 2026-12-02 · 12.1 · 7 switch records corrected against primary vendor sources · 69600733..69600733
 - 2026-12-02 · 12.2 · 9 board records verified against vendor sources; kbd75v3 mount corrected · f69c0e68..f69c0e68
+- 2026-12-02 · 12.3 · 9 keycap-set records verified against vendor sources; 7 corrections, 3 follow-ups filed · 29b068fb..29b068fb
+- 2026-12-02 · 12 · spec complete: Catalog primary-source verification pass · absorbed into identity/footguns.md · deleted in this commit

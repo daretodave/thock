@@ -57,3 +57,51 @@ record's existing `layout: tkl` / `mountStyle: top-mount` — no
 drift found, no correction needed.
 
 No `plan/AUDIT.md` rows filed — no finding needed deferral.
+
+Verified all 9 remaining keycap-set records (`domikey-wob`,
+`gmk-bento-r2`, `gmk-cyl-ramune`, `gmk-cyl-selene`, `gmk-laser`,
+`gmk-olivia`, `kat-drifter`, `mt3-dasher`, `sa-godspeed`) against
+a primary vendor source each for material/profile/legendType and
+the specific factual claims (designer, release date, vendor,
+counts) in their description prose; `mt3-devtty`'s already-filed
+doubleshot-vs-dye-sub row was confirmed internally consistent
+with no further change needed (closes A1).
+
+7 had drift: `domikey-wob` (material pbt -> abs — it's a
+doubleshot ABS set, not PBT, which also invalidated a downstream
+material-mismatch narrative — see follow-ups below), `gmk-bento-r2`
+(releasedAt), `gmk-cyl-ramune` (vendorSlug kbdfans -> divinikey,
+nine storefronts not ten, GB close date), `gmk-laser` (designer
+LASER -> MiTo), `kat-drifter` (releasedAt + a misattributed
+500-unit-cap claim), `mt3-dasher` (designer MiTo -> zslane), and
+`sa-godspeed` (designer nickhimself -> MiTo). `gmk-cyl-selene`
+and `gmk-olivia` were checked but left uncorrected — Selene's
+vendor sources 429'd on every fetch (unverified-but-uncontested);
+Olivia's vendorSlug has no confirming or contradicting source
+(closes A2).
+
+4 published articles repeated corrected facts and were fixed in
+the same commit: `gmk-cyl-ramune-group-buy.mdx` (vendor
+count/host/close-date throughout), `how-to-evaluate-a-group-buy.mdx`
+(its Ramune vendor-fan-out example), `aurora-glow-theme-build.mdx`
+(GB close date), and `keycap-profiles-compared.mdx` (its
+domikey-wob PBT-durability mention) (closes A3).
+
+3 follow-up AUDIT rows filed for work past this chunk's
+data/content-text-only scope: `mixing-keycap-profiles.mdx`'s
+entire material-mismatch section (paragraph + 4-row risk table +
+`profile-risk-ladder.svg`) assumed Domikey WOB was PBT and now
+needs its risk ordering re-derived around the corrected ABS
+material; 3 SVGs (`gmk-cyl-ramune-group-buy.mdx`'s
+`vendor-structure-comparison.svg`/`ramune-buy-timeline.svg` and
+`how-to-evaluate-a-group-buy.mdx`'s `vendor-kitting-map.svg`)
+still draw a "KBDfans host" node and say "ten"/"10" in their own
+rendered SVG text, now mismatched against the corrected
+nine-vendor prose beside them — the lead found this third SVG
+independently; the builder had only flagged the first two; and
+`gmk-olivia`/`mt3-dasher`/`sa-godspeed` carry low-confidence
+drift signals that need one more sourcing pass.
+
+`pnpm verify` green: typecheck, lint, test:run, test:scripts,
+readtime-check, data:validate (98 records, cross-refs resolve),
+build, size, 1798/1798 e2e (closes A4).
