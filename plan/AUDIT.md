@@ -2229,3 +2229,30 @@
 - score: 2.5 (impact × ease / 10)
 - evidence: `data/switches/gazzew-boba-u4.json` springGrams.actuation; `data/switches/c3-tangerine-r2.json` springGrams.bottomOut (left at 72, unchanged this tick)
 - action: scout a primary source with an explicit Boba U4 actuation spec and a source resolving the Tangerine "R2" SKU, then correct via `ship-data`
+
+### [ ] [content] [2.1] mixing-keycap-profiles.mdx's entire material-mismatch framing now contradicts the corrected domikey-wob material
+- category: content
+- filed: 2026-12-02 by /next 12.3 (spec 12, catalog primary-source verification pass)
+- impact: 7 (chunk 12.3 corrected `data/keycap-sets/domikey-wob.json` material from pbt to abs — Drop's own listing title and Mechkeys' collection listing both independently describe it as doubleshot ABS, not PBT. `mixing-keycap-profiles.mdx`'s opening claim about the material-mismatch failure mode ("Domikey WOB is a PBT set specifically because PBT resists the glossy shine...") is now false, and its 4-row risk table has two rows whose risk framing inverts: the Domikey-WOB/KAT-Drifter row (filed "Low — matched material") is now a material mismatch, and both Domikey-WOB/SA-Godspeed rows (filed "material will drift apart over time") are now actually material-matched (ABS/ABS). The `profile-risk-ladder.svg` chart's low-risk rung also cites the now-false matched-material framing)
+- ease: 3 (not a text swap — the risk ordering across all 4 rows needs re-deriving around the corrected ABS material, the opening paragraph's whole thesis needs rewriting, and the SVG risk-ladder chart needs a brander redraw to match)
+- score: 2.1 (impact × ease / 10)
+- evidence: `data/keycap-sets/domikey-wob.json` (corrected this tick, chunk 12.3); `apps/web/src/content/articles/mixing-keycap-profiles.mdx` line 55 (opening material-mismatch paragraph), lines 70-75 (risk table), lines 78-81 (InlineViz); `apps/web/public/article-viz/mixing-keycap-profiles/profile-risk-ladder.svg(.json)`
+- action: rewrite the material-mismatch paragraph and re-derive the 4-row risk table around domikey-wob's corrected ABS material, have `brander` redraw `profile-risk-ladder.svg` to match
+
+### [ ] [content] [4.2] 3 SVG assets across 2 group-buy articles still visually bake in the old ten-vendor/KBDfans figures corrected this tick
+- category: content
+- filed: 2026-12-02 by /next 12.3 (spec 12, catalog primary-source verification pass)
+- impact: 6 (chunk 12.3 corrected `data/keycap-sets/gmk-cyl-ramune.json`'s vendor count from ten to nine storefronts, dropped KBDfans as a listed vendor in favor of divinikey, and moved the group-buy close date from 2026-06-20 to 2026-06-05; all prose in `gmk-cyl-ramune-group-buy.mdx` and `how-to-evaluate-a-group-buy.mdx` was corrected in the same commit, but the hand-authored SVG diagrams were left as-is: `gmk-cyl-ramune-group-buy.mdx`'s `vendor-structure-comparison.svg` and `ramune-buy-timeline.svg`, and `how-to-evaluate-a-group-buy.mdx`'s `vendor-kitting-map.svg`, all still draw a "KBDfans host" node box and label the total "ten"/"10" storefronts in their rendered SVG text (not just alt text, which was updated) — a live mismatch between the corrected prose and the chart sitting right next to it)
+- ease: 7 (each is a small node-diagram with discrete text/count labels and one node box to relabel or drop, not a full redesign — mechanical relabel-and-redraw, suited to `brander`/`ship-asset`)
+- score: 4.2 (impact × ease / 10)
+- evidence: `data/keycap-sets/gmk-cyl-ramune.json` (corrected this tick, chunk 12.3); `apps/web/public/article-viz/gmk-cyl-ramune-group-buy/vendor-structure-comparison.svg(.json)`, `.../ramune-buy-timeline.svg(.json)`; `apps/web/public/article-viz/how-to-evaluate-a-group-buy/vendor-kitting-map.svg(.json)` (title/text nodes at lines 3, 5, 42, 46, 59 still say "ten"/"KBDfans")
+- action: have `brander` redraw all 3 SVGs: relabel "ten" → "nine" counts, replace or drop the "KBDfans host" node with "Divinikey" (or a generic 9th-storefront placeholder) consistent with the corrected record
+
+### [ ] [data] [1.8] 3 keycap-set fields have low-confidence or unconfirmed values the spec 12 verification pass couldn't resolve
+- category: data
+- filed: 2026-12-02 by /next 12.3 (spec 12, catalog primary-source verification pass)
+- impact: 3 (gmk-olivia's `vendorSlug` (cannonkeys) has no source tying the original group buy to any specific vendor, though nothing contradicts it either; mt3-dasher's `releasedAt` (2021-03-01) and sa-godspeed's `releasedAt` (2020-07-01) each have single-source hints of possible drift — a zslane SA-original Dasher timeline suggesting ~Feb 2020, and Godspeed's R1/R2 round history suggesting the 2020-07-01 date may belong to a different round than the one described — but neither source disambiguates which specific run/round the record represents well enough to confidently replace the value)
+- ease: 6 (each needs one more targeted sourcing pass to either confirm the existing value or find a citable replacement, not a schema or judgment call)
+- score: 1.8 (impact × ease / 10)
+- evidence: `data/keycap-sets/gmk-olivia.json` vendorSlug; `data/keycap-sets/mt3-dasher.json` releasedAt; `data/keycap-sets/sa-godspeed.json` releasedAt (all three left unchanged this tick)
+- action: scout a primary source confirming gmk-olivia's original GB vendor and resolving which Dasher/Godspeed round each record represents, then correct via `ship-data` if drift is confirmed
