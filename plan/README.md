@@ -23,7 +23,7 @@ condition> · max_age: 14d`, an optional `· fallback: release`):
 | # | Initiative | Spec | Status | Progress |
 |---|---|---|---|---|
 | 11 | Cloud prompt dispatch-summary lane gap | [11-march-yml-dispatch-summary-lane-gap.md](11-march-yml-dispatch-summary-lane-gap.md) |  | 1 left |
-| 12 | Catalog primary-source verification pass | [12-catalog-primary-source-verification.md](12-catalog-primary-source-verification.md) |  | 3 left |
+| 12 | Catalog primary-source verification pass | [12-catalog-primary-source-verification.md](12-catalog-primary-source-verification.md) |  | 2 left |
 
 ## Layout
 

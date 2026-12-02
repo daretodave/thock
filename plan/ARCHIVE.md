@@ -108,3 +108,4 @@
 - 2026-11-28 · 14.2 · Unit + live-corpus tests gate readtime-attribute-coverage-check.mjs · 504609aa..504609aa
 - 2026-11-28 · 14.3 · pnpm verify now gates readtime-attribute-coverage-check per commit · d847d81a..b68f316a
 - 2026-11-28 · 14 · spec complete: Read-time visible-text regression guard · absorbed into plan/bearings.md · deleted in this commit
+- 2026-12-02 · 12.1 · 7 switch records corrected against primary vendor sources · 69600733..69600733
