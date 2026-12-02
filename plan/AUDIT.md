@@ -2193,3 +2193,39 @@
 - updatedAt: 2026-11-26
 - lastContentCommitAt: 2026-11-29
 - action: bump updatedAt in rgb-backlit-keyboards-buying-guide.mdx's frontmatter to 2026-11-29 (or later)
+
+### [ ] [content] [2.1] cherry-mx2a-revision + switch-actuation-weight-buying-guide now contradict the corrected cherry-mx2a-red bottom-out weight
+- category: content
+- filed: 2026-12-02 by /next 12.1 (spec 12, catalog primary-source verification pass)
+- impact: 7 (chunk 12.1 corrected `data/switches/cherry-mx2a-red.json` springGrams.bottomOut from 75g to 100g — Cherry's own product page and datasheet state "Final force: 100 cN", not 75 — but `cherry-mx2a-revision.mdx`'s entire "How the spec sheet reads against the field" section, its `spec-comparison.svg` chart (y-axis capped at 75g), and its "narrow differentiation... not first on any axis" comparative conclusion are all built on the old 75g figure; `switch-actuation-weight-buying-guide.mdx`'s prose, chart (`two-numbers.svg`, axis capped at 80g — 100g no longer fits), and alt text repeat the same stale number. Left alone this is exactly the live catalog-vs-article self-contradiction spec 12 exists to prevent)
+- ease: 3 (not a number swap: at 100g the MX2A is no longer "narrow differentiation" against HMX Cloud's 50g / Pro 3.0's 67g, it's the clear outlier — the comparative narrative needs re-deriving, not just editing; both SVG bar charts need an axis rescale and a pixel-level redraw, which is `brander`/ship-asset work, not a text edit)
+- score: 2.1 (impact × ease / 10)
+- evidence: `data/switches/cherry-mx2a-red.json` (corrected this tick); `apps/web/src/content/articles/cherry-mx2a-revision.mdx` §"How the spec sheet reads against the field" and its `Callout` at line 70-72; `apps/web/src/content/articles/switch-actuation-weight-buying-guide.mdx` §"Two numbers, not one"; `apps/web/public/article-viz/cherry-mx2a-revision/spec-comparison.svg(.json)`; `apps/web/public/article-viz/switch-actuation-weight-buying-guide/two-numbers.svg(.json)`
+- action: rewrite both articles' prose + alt text around the 100g figure, re-derive the comparative conclusion, and have `brander` redraw both SVG bar charts on a rescaled axis
+
+### [ ] [content] [1.4] gateron-oil-king-deep-dive + gateron-ink-housings-deep-dive now contradict the corrected gateron-oil-king housing and gateron-ink-v2-yellow spring data
+- category: content
+- filed: 2026-12-02 by /next 12.1 (spec 12, catalog primary-source verification pass)
+- impact: 7 (chunk 12.1 corrected `data/switches/gateron-oil-king.json` housingTop from `pc` to `nylon` — four independent vendor listings (Keychron, kbd.news, Newegg, CannonKeys) agree on a nylon PA66 top with zero sources supporting polycarbonate — and corrected `data/switches/gateron-ink-v2-yellow.json`'s springGrams from 35g/45g to 60g/67g. `gateron-oil-king-deep-dive.mdx`'s entire "housing, in two halves" acoustic thesis — and its `two-resin-housing.svg` + `two-events.svg` diagrams — is built on a PC-top/nylon-bottom "seam" that no longer exists in the record; `gateron-ink-housings-deep-dive.mdx`'s "light actuation spring"/"lower-friction, faster-feeling" framing of the Ink V2 Yellow and its `tolerance-ladder.svg` chart (which cites both switches' now-stale data in its own data_sources) are also contradicted)
+- ease: 2 (two articles, three hand-authored SVGs; the fix isn't a number swap but re-deriving a causal acoustic explanation around the real materials/weights — genuine content judgment, plus SVG redraws)
+- score: 1.4 (impact × ease / 10)
+- evidence: `data/switches/gateron-oil-king.json`, `data/switches/gateron-ink-v2-yellow.json` (both corrected this tick); `apps/web/src/content/articles/gateron-oil-king-deep-dive.mdx` §"The housing, in two halves"; `apps/web/src/content/articles/gateron-ink-housings-deep-dive.mdx` §"The V2 revision: where the feel actually changed" and line 74; `apps/web/public/article-viz/gateron-oil-king-deep-dive/two-resin-housing.svg(.json)`, `.../two-events.svg(.json)`; `apps/web/public/article-viz/gateron-ink-housings-deep-dive/tolerance-ladder.svg(.json)`. A broader grep sweep (`grep -rl "Oil King" apps/web/src/content/articles/`) turned up ~19 more articles naming the Oil King in passing — most are name-drops, but worth a quick re-check for material claims during the rewrite
+- action: rewrite both articles' acoustic narrative around nylon-top Oil King and 60g/67g Ink V2 Yellow, have `brander` redraw the three affected SVGs
+
+### [ ] [data] [3.0] Housing/stem material enums can't represent 4 primary-source-confirmed materials found by the spec 12 verification pass
+- category: data
+- filed: 2026-12-02 by /next 12.1 (spec 12, catalog primary-source verification pass)
+- impact: 5 (`packages/data/src/schemas/shared.ts`'s `HousingMaterialSchema` (pc/pom/nylon/pa66/lcp/mixed/unknown) and `StemMaterialSchema` (pom/pc/lcp/mixed/unknown) have no value for: c3-tangerine-r2's housing, which Milktooth's primary listing states is UHMWPE top and bottom, not the recorded pc/nylon; gateron-oil-king's bottom housing, which CannonKeys/Gateron describe as a proprietary "Ink" blend, not plain nylon; hmx-cloud's stem, which Milktooth states is a single "LY" material, not "mixed"; and tecsee-sapphire-v2's stem, where Divinikey/Lume Keebs say UHMWPE but KeebsForAll says POM (sourcing conflict on top of the enum gap). Chunk 12.1 left all four fields uncorrected rather than force a bad-fit enum value)
+- ease: 6 (additive-only enum values, no migration; each record then gets a one-field update)
+- score: 3.0 (impact × ease / 10)
+- evidence: `packages/data/src/schemas/shared.ts` lines 27-37; `data/switches/c3-tangerine-r2.json` housingTop/housingBottom; `data/switches/gateron-oil-king.json` housingBottom; `data/switches/hmx-cloud.json` stem; `data/switches/tecsee-sapphire-v2.json` stem
+- action: propose a small spec adding `uhmwpe`, `ink`, and `ly` (or similar) to the two material enums, then re-run `ship-data` corrections on the four affected records
+
+### [ ] [data] [2.5] Two switch records have likely-wrong spring-weight fields with no primary source confirming the correct value yet
+- category: data
+- filed: 2026-12-02 by /next 12.1 (spec 12, catalog primary-source verification pass)
+- impact: 5 (gazzew-boba-u4's recorded springGrams.actuation of 62g is very likely the same bottom-out-labeled-as-actuation error already corrected on sibling records gazzew-boba-lt and gazzew-boba-u4t — Pantheon Keys' own listing only publishes 62g/68g as bottom-out weight options and states no actuation figure at all; secondary sources (RTINGS, kbd.news) suggest ~44-45g but disagree with each other. c3-tangerine-r2's recorded springGrams.bottomOut of 72g has zero vendor support found anywhere — every source that publishes a number for either Tangerine colorway states 62g or 67g — and the "R2" designation itself doesn't appear on any current retail listing, only a 2020 community thread, so which SKU the record even represents is unconfirmed)
+- ease: 5 (needs one more targeted sourcing pass per switch rather than a schema or judgment call: a primary listing with an explicit actuation figure for the Boba U4, and a source that resolves what "R2" refers to for the Tangerine)
+- score: 2.5 (impact × ease / 10)
+- evidence: `data/switches/gazzew-boba-u4.json` springGrams.actuation; `data/switches/c3-tangerine-r2.json` springGrams.bottomOut (left at 72, unchanged this tick)
+- action: scout a primary source with an explicit Boba U4 actuation spec and a source resolving the Tangerine "R2" SKU, then correct via `ship-data`
