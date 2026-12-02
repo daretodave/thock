@@ -4,11 +4,11 @@
   "vendorSlug": "kbdfans",
   "layout": "75",
   "caseMaterial": "aluminum",
-  "mountStyle": "gasket",
+  "mountStyle": "top-mount",
   "hotswap": true,
   "wireless": false,
   "releasedAt": "2022-04-01",
   "status": "in-stock",
-  "description": "75-percent gasket-mounted aluminum board from KBDfans with a hotswap PCB and QMK/VIA support. The V3 revision switches from a top-mount to a gasket mount for a softer, more forgiving typing feel; one of the most-recommended 75% entry points for builders who want a function row without moving to a TKL.",
-  "updatedAt": "2026-05-21T00:00:00.000Z"
+  "description": "75-percent top-mount aluminum board from KBDfans with a hotswap PCB, QMK/VIA support, and a 7-degree typing angle. One of the most-recommended 75% entry points for builders who want a function row without moving to a TKL; the acrylic RGB mid-layer sits between the top case and the PCB.",
+  "updatedAt": "2026-12-02T00:00:00.000Z"
 }
