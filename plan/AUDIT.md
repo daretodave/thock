@@ -2256,3 +2256,124 @@
 - score: 1.8 (impact × ease / 10)
 - evidence: `data/keycap-sets/gmk-olivia.json` vendorSlug; `data/keycap-sets/mt3-dasher.json` releasedAt; `data/keycap-sets/sa-godspeed.json` releasedAt (all three left unchanged this tick)
 - action: scout a primary source confirming gmk-olivia's original GB vendor and resolving which Dasher/Godspeed round each record represents, then correct via `ship-data` if drift is confirmed
+
+### [ ] [content] [3.6] cherry-mx2a-revision — Cherry MX2A Red spring-weight citation disagrees with data/switches/cherry-mx2a-red.json
+- category: content
+- filed: 2026-12-02 by content-fact-audit.mjs — cherry-mx2a-revision:cherry-mx2a-red:bottomOut:75
+- impact: 4 (factual-accuracy mismatch on published content)
+- ease: 9 (one-line prose correction once the mismatch is found)
+- score: 3.6 (impact × ease / 10)
+- file: apps/web/src/content/articles/cherry-mx2a-revision.mdx
+- claim: Cherry MX2A Red bottomOut cited at 75g, but data/switches/cherry-mx2a-red.json's springGrams.bottomOut is 100g
+- action: correct the prose citation to match data/switches/cherry-mx2a-red.json's springGrams (or correct the data record if the data is the one that's wrong)
+
+### [ ] [content] [3.6] durock-t1-deep-dive — Gateron Lanes spring-weight citation disagrees with data/switches/gateron-lanes.json
+- category: content
+- filed: 2026-12-02 by content-fact-audit.mjs — durock-t1-deep-dive:gateron-lanes:unspecified:55
+- impact: 4 (factual-accuracy mismatch on published content)
+- ease: 9 (one-line prose correction once the mismatch is found)
+- score: 3.6 (impact × ease / 10)
+- file: apps/web/src/content/articles/durock-t1-deep-dive.mdx
+- claim: Gateron Lanes cited at 55g, but data/switches/gateron-lanes.json has neither actuation (60g) nor bottomOut (62g) at that value
+- action: correct the prose citation to match data/switches/gateron-lanes.json's springGrams (or correct the data record if the data is the one that's wrong)
+
+### [ ] [content] [3.6] gateron-magnetic-jade-deep-dive — Gateron Ink V2 Yellow spring-weight citation disagrees with data/switches/gateron-ink-v2-yellow.json
+- category: content
+- filed: 2026-12-02 by content-fact-audit.mjs — gateron-magnetic-jade-deep-dive:gateron-ink-v2-yellow:unspecified:35
+- impact: 4 (factual-accuracy mismatch on published content)
+- ease: 9 (one-line prose correction once the mismatch is found)
+- score: 3.6 (impact × ease / 10)
+- file: apps/web/src/content/articles/gateron-magnetic-jade-deep-dive.mdx
+- claim: Gateron Ink V2 Yellow cited at 35g, but data/switches/gateron-ink-v2-yellow.json has neither actuation (60g) nor bottomOut (67g) at that value
+- action: correct the prose citation to match data/switches/gateron-ink-v2-yellow.json's springGrams (or correct the data record if the data is the one that's wrong)
+
+### [ ] [content] [3.6] gateron-oil-king-deep-dive — Gateron Ink V2 Yellow spring-weight citation disagrees with data/switches/gateron-ink-v2-yellow.json
+- category: content
+- filed: 2026-12-02 by content-fact-audit.mjs — gateron-oil-king-deep-dive:gateron-ink-v2-yellow:unspecified:35
+- impact: 4 (factual-accuracy mismatch on published content)
+- ease: 9 (one-line prose correction once the mismatch is found)
+- score: 3.6 (impact × ease / 10)
+- file: apps/web/src/content/articles/gateron-oil-king-deep-dive.mdx
+- claim: Gateron Ink V2 Yellow cited at 35g, but data/switches/gateron-ink-v2-yellow.json has neither actuation (60g) nor bottomOut (67g) at that value
+- action: correct the prose citation to match data/switches/gateron-ink-v2-yellow.json's springGrams (or correct the data record if the data is the one that's wrong)
+
+### [ ] [content] [3.6] mission-control-theme-build — Kailh Box White spring-weight citation disagrees with data/switches/kailh-box-white.json
+- category: content
+- filed: 2026-12-02 by content-fact-audit.mjs — mission-control-theme-build:kailh-box-white:bottomOut:60
+- impact: 4 (factual-accuracy mismatch on published content)
+- ease: 9 (one-line prose correction once the mismatch is found)
+- score: 3.6 (impact × ease / 10)
+- file: apps/web/src/content/articles/mission-control-theme-build.mdx
+- claim: Kailh Box White bottomOut cited at 60g, but data/switches/kailh-box-white.json's springGrams.bottomOut is 55g
+- action: correct the prose citation to match data/switches/kailh-box-white.json's springGrams (or correct the data record if the data is the one that's wrong)
+
+### [ ] [content] [3.6] shortened-travel-switches-deep-dive — Cherry MX2A Red spring-weight citation disagrees with data/switches/cherry-mx2a-red.json
+- category: content
+- filed: 2026-12-02 by content-fact-audit.mjs — shortened-travel-switches-deep-dive:cherry-mx2a-red:bottomOut:75
+- impact: 4 (factual-accuracy mismatch on published content)
+- ease: 9 (one-line prose correction once the mismatch is found)
+- score: 3.6 (impact × ease / 10)
+- file: apps/web/src/content/articles/shortened-travel-switches-deep-dive.mdx
+- claim: Cherry MX2A Red bottomOut cited at 75g, but data/switches/cherry-mx2a-red.json's springGrams.bottomOut is 100g
+- action: correct the prose citation to match data/switches/cherry-mx2a-red.json's springGrams (or correct the data record if the data is the one that's wrong)
+
+### [ ] [content] [3.6] shortened-travel-switches-deep-dive — Cherry MX2A Red spring-weight citation disagrees with data/switches/cherry-mx2a-red.json
+- category: content
+- filed: 2026-12-02 by content-fact-audit.mjs — shortened-travel-switches-deep-dive:cherry-mx2a-red:unspecified:75
+- impact: 4 (factual-accuracy mismatch on published content)
+- ease: 9 (one-line prose correction once the mismatch is found)
+- score: 3.6 (impact × ease / 10)
+- file: apps/web/src/content/articles/shortened-travel-switches-deep-dive.mdx
+- claim: Cherry MX2A Red cited at 75g, but data/switches/cherry-mx2a-red.json has neither actuation (45g) nor bottomOut (100g) at that value
+- action: correct the prose citation to match data/switches/cherry-mx2a-red.json's springGrams (or correct the data record if the data is the one that's wrong)
+
+### [ ] [content] [3.6] switch-actuation-weight-buying-guide — Kailh Box Jade spring-weight citation disagrees with data/switches/kailh-box-jade.json
+- category: content
+- filed: 2026-12-02 by content-fact-audit.mjs — switch-actuation-weight-buying-guide:kailh-box-jade:unspecified:70
+- impact: 4 (factual-accuracy mismatch on published content)
+- ease: 9 (one-line prose correction once the mismatch is found)
+- score: 3.6 (impact × ease / 10)
+- file: apps/web/src/content/articles/switch-actuation-weight-buying-guide.mdx
+- claim: Kailh Box Jade cited at 70g, but data/switches/kailh-box-jade.json has neither actuation (50g) nor bottomOut (60g) at that value
+- action: correct the prose citation to match data/switches/kailh-box-jade.json's springGrams (or correct the data record if the data is the one that's wrong)
+
+### [ ] [content] [3.6] synthwave-tkl-theme-build — Gateron Ink V2 Yellow spring-weight citation disagrees with data/switches/gateron-ink-v2-yellow.json
+- category: content
+- filed: 2026-12-02 by content-fact-audit.mjs — synthwave-tkl-theme-build:gateron-ink-v2-yellow:actuation:35
+- impact: 4 (factual-accuracy mismatch on published content)
+- ease: 9 (one-line prose correction once the mismatch is found)
+- score: 3.6 (impact × ease / 10)
+- file: apps/web/src/content/articles/synthwave-tkl-theme-build.mdx
+- claim: Gateron Ink V2 Yellow actuation cited at 35g, but data/switches/gateron-ink-v2-yellow.json's springGrams.actuation is 60g
+- action: correct the prose citation to match data/switches/gateron-ink-v2-yellow.json's springGrams (or correct the data record if the data is the one that's wrong)
+
+### [ ] [content] [3.6] synthwave-tkl-theme-build — Gateron Ink V2 Yellow spring-weight citation disagrees with data/switches/gateron-ink-v2-yellow.json
+- category: content
+- filed: 2026-12-02 by content-fact-audit.mjs — synthwave-tkl-theme-build:gateron-ink-v2-yellow:bottomOut:45
+- impact: 4 (factual-accuracy mismatch on published content)
+- ease: 9 (one-line prose correction once the mismatch is found)
+- score: 3.6 (impact × ease / 10)
+- file: apps/web/src/content/articles/synthwave-tkl-theme-build.mdx
+- claim: Gateron Ink V2 Yellow bottomOut cited at 45g, but data/switches/gateron-ink-v2-yellow.json's springGrams.bottomOut is 67g
+- action: correct the prose citation to match data/switches/gateron-ink-v2-yellow.json's springGrams (or correct the data record if the data is the one that's wrong)
+
+### [ ] [content] [3.6] tactile-stem-geometry-deep-dive — Gateron Lanes spring-weight citation disagrees with data/switches/gateron-lanes.json
+- category: content
+- filed: 2026-12-02 by content-fact-audit.mjs — tactile-stem-geometry-deep-dive:gateron-lanes:actuation:55
+- impact: 4 (factual-accuracy mismatch on published content)
+- ease: 9 (one-line prose correction once the mismatch is found)
+- score: 3.6 (impact × ease / 10)
+- file: apps/web/src/content/articles/tactile-stem-geometry-deep-dive.mdx
+- claim: Gateron Lanes actuation cited at 55g, but data/switches/gateron-lanes.json's springGrams.actuation is 60g
+- action: correct the prose citation to match data/switches/gateron-lanes.json's springGrams (or correct the data record if the data is the one that's wrong)
+
+### [ ] [seo] [5.4] pcb-flex-cuts-explained frontmatter updatedAt is stale
+- category: seo
+- filed: 2026-12-02 by stale-updated-at-check.mjs — pcb-flex-cuts-explained
+- impact: 6 (dateModified JSON-LD and article:modified_time OG meta both source solely from updatedAt — crawlers are told nothing changed since 2026-09-27 even though the content last changed 2026-12-02)
+- ease: 9 (single frontmatter date bump, no code or schema change)
+- score: 5.4 (impact × ease / 10)
+- article: apps/web/src/content/articles/pcb-flex-cuts-explained.mdx
+- updatedAt: 2026-09-27
+- lastContentCommitAt: 2026-12-02
+- action: bump updatedAt in pcb-flex-cuts-explained.mdx's frontmatter to 2026-12-02 (or later)
