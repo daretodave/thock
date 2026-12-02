@@ -125,4 +125,24 @@ None.
 
 Measure: 4 open · 0 closed · next A5
 
-Not chunked yet.
+- [ ] **12.1** verify the 14 unverified switch records (18
+  total minus the 4 already corrected: `gazzew-boba-lt`,
+  `gateron-magnetic-jade`, `cherry-mx2a-silent-black`,
+  `gazzew-boba-u4t`) against one primary vendor source each for
+  force/travel/weight; correct any drift via `ship-data`; grep
+  published MDX under `apps/web` for copy repeating a corrected
+  field and fix or file a follow-up `plan/AUDIT.md` row · L ·
+  partial A1, A2, A3 · needs —
+- [ ] **12.2** verify the 9 unverified board records (10 total
+  minus `mode-sonnet`, already corrected) against one primary
+  vendor source each for layout/angle/mount; correct any drift
+  via `ship-data`; same prose/asset follow-up as 12.1 · M ·
+  partial A1, A2, A3 · needs —
+- [ ] **12.3** verify all 10 keycap-set records against one
+  primary vendor source each for material/profile (including
+  completing the already-filed `mt3-devtty`
+  doubleshot-vs-dye-sub row, `plan/AUDIT.md` `[4.0]`); correct
+  any drift via `ship-data`; same prose/asset follow-up as
+  12.1; confirm `node scripts/plan-check.mjs --since HEAD`
+  green across the whole phase · M · closes A1, A2, A3, A4 ·
+  needs 12.1, 12.2
