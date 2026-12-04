@@ -1,7 +1,8 @@
 # Critique log
 
-> Last pass: 2026-12-02T23:55:33Z at commit a1b67c90
-> Pass count: 27
+> Last pass: 2026-12-04T13:07:29Z at commit 1490ce68
+> Pass count: 28
+> Pass 27 last pass: 2026-12-02T23:55:33Z at commit a1b67c90
 > Pass 26 last pass: 2026-12-01T05:33:52Z at commit e20da212
 > Pass 25 last pass: 2026-11-29T15:04:04Z at commit 778d0c56
 > Pass 24 last pass: 2026-11-28T09:49:41Z at commit 49fc6fae
@@ -15,6 +16,15 @@
 > drained by `/iterate`. See `skills/critique.md` for the contract.
 
 ## Pending
+
+### [MED] / — the home "Trending" strip's category dot gives `vendor` and `brand` rows the identical color, defeating its own at-a-glance purpose
+- pass: 28 (commit 1490ce68)
+- viewport: desktop
+- category: visual
+- observation: `TrendingTile.tsx`'s `CATEGORY_DOT` map (the small leading dot before each trending-row's category label, documented in its own prop comment as existing to "keep trend-tile rows scannable by category at a glance") assigns `vendor: 'bg-tag-brand'` and `brand: 'bg-tag-brand'` — the same class. A "VENDOR" row and a "BRAND" row render the identical green dot, so a reader scanning the strip by color cannot tell those two categories apart, the opposite of the feature's stated intent. (Scripted walk screenshot of `/` also showed the two "KEYCAP"-labeled rows appearing in different dot colors, but that isn't reproducible from the component's static per-category lookup — the ship-time fix below should also confirm the actual rendered output isn't drifting from the source map.)
+- evidence: `apps/web/src/components/home/TrendingTile.tsx:37-43` — `const CATEGORY_DOT: Record<TrendingTileCategory, string> = { switch: 'bg-tag-switch', keycap: 'bg-tag-material', layout: 'bg-tag-layout', vendor: 'bg-tag-brand', brand: 'bg-tag-brand' }`
+- suggested fix: give `vendor` its own distinct token (a new `bg-tag-vendor` design-token color, or reuse an otherwise-unused existing tag token) instead of collapsing onto `bg-tag-brand`; keep `keycap`/`brand`/`switch`/`layout` as is.
+- source: walk
 
 ### [MED] / — current hero SVG's "shine-through legend" annotation overlaps a key-grid cell instead of sitting beside it
 - pass: 26 (commit e20da212)
