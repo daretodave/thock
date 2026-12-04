@@ -3,7 +3,7 @@
 > Last pass: 2026-11-26 at commit 166fbed4
 > Pass count: 447
 > Posture: bold
-> Last field research: 2026-11-24
+> Last field research: 2026-12-03
 
 ## Pending
 
@@ -85,6 +85,7 @@
 - generator: research · filed 2026-11-12
 - re-evidence:
   - 2026-11-24 · field · +0 · community trackers log group-buy delay typically as a close-to-delivery window of six to nine months, longer for complex multi-material designs, which a structured lifecycle status view could show pe…
+  - 2026-12-03 · field · +0 · vendor guides now describe the group-buy process as a fixed three-stage pipeline (interest check, group-buy window of one to four weeks, then production) with a minimum-order-quantity shortfall and f…
 
 ### [ ] [score 6.0] Recurring reader-questions column
 - proposed: 2026-11-12 (research)
@@ -97,6 +98,7 @@
 - re-evidence:
   - 2026-11-18 · field · +0 · Community buyer questions repeatedly stack the same narrow constraints together (noise level, a budget band, and a compatibility requirement) rather than asking about one spec in isolation.
   - 2026-11-24 · field · +0 · forum buyer questions cluster on a few recurring themes: hot-swap support as a near-default expectation, long-term firmware and replacement-part support, and matching a switch or layout to a stated u…
+  - 2026-12-03 · field · +0 · guides answering first-time buyer questions now treat hot-swappable sockets and open firmware remapping support as baseline expectations rather than selling points, reflecting a shift in what a recur…
 
 ### [ ] [score 3.2] `pulse.mjs`'s held-line counter only matches the bold human-authored format — tonight's auto-promoted Held line for spec 09 reads "0 held" against a real 1
 - kind: guard
@@ -134,6 +136,7 @@
 - generator: research · filed 2026-11-18
 - re-evidence:
   - 2026-11-24 · field · +0 · switch-comparison tools now foreground interactable force-curve graphs and side-by-side spec tables as the default comparison surface, with preference-quiz style finders layered on top rather than re…
+  - 2026-12-03 · field · +0 · independent switch-comparison tools and quiz-style finders now treat an interactive force-versus-travel curve, not a static table, as the default comparison view, often layering a short preference qu…
 
 ### [ ] [score 4.2] `SMOKE_SAMPLE` nightly-breadth split was never wired — per-commit `pnpm e2e` already runs the full 1770-canonical-URL set every tick
 - kind: guard
