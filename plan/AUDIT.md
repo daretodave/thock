@@ -2378,7 +2378,7 @@
 - lastContentCommitAt: 2026-12-02
 - action: bump updatedAt in pcb-flex-cuts-explained.mdx's frontmatter to 2026-12-02 (or later)
 
-### [HOT PURSUIT] [content-gap] [7] trends pillar — 1 of ≥2 articles in last 30d
+### [x] [HOT PURSUIT] [content-gap] [7] trends pillar — 1 of ≥2 articles in last 30d — addressed in 89566404, closes #1111
 - category: content-gaps
 - impact: 8 (Rule 1 sliding window — hot-pursuit)
 - ease: 5 (one new article per tick via /ship-content)
@@ -2389,4 +2389,82 @@
 - score: 7
 - next: /ship-content → trends pillar article
 - issue: #1111
+> Filed 2026-12-05 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
+
+### [ ] [cross-links] [4.5] gmk-cyl-zombie-production-status ↔ dcs-grass-valley-decline — no prose cross-link (same pillar, ≥2 shared tags: keycaps, group-buy, trends-2026)
+- category: cross-links
+- filed: 2026-12-05 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: keycaps, group-buy, trends-2026
+- article-a: apps/web/src/content/articles/gmk-cyl-zombie-production-status.mdx
+- article-b: apps/web/src/content/articles/dcs-grass-valley-decline.mdx
+- action: add [dcs-grass-valley-decline](/article/dcs-grass-valley-decline) to gmk-cyl-zombie-production-status body, or vice versa
+
+### [ ] [cross-links] [4.5] gmk-cyl-zombie-production-status ↔ dcs-olivetti-comeback — no prose cross-link (same pillar, ≥2 shared tags: keycaps, trends-2026)
+- category: cross-links
+- filed: 2026-12-05 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: keycaps, trends-2026
+- article-a: apps/web/src/content/articles/gmk-cyl-zombie-production-status.mdx
+- article-b: apps/web/src/content/articles/dcs-olivetti-comeback.mdx
+- action: add [dcs-olivetti-comeback](/article/dcs-olivetti-comeback) to gmk-cyl-zombie-production-status body, or vice versa
+
+### [ ] [cross-links] [4.5] gmk-cyl-zombie-production-status ↔ gmk-cyl-og-extensions-interest-check — no prose cross-link (same pillar, ≥2 shared tags: gmk, keycaps, trends-2026)
+- category: cross-links
+- filed: 2026-12-05 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: gmk, keycaps, trends-2026
+- article-a: apps/web/src/content/articles/gmk-cyl-zombie-production-status.mdx
+- article-b: apps/web/src/content/articles/gmk-cyl-og-extensions-interest-check.mdx
+- action: add [gmk-cyl-og-extensions-interest-check](/article/gmk-cyl-og-extensions-interest-check) to gmk-cyl-zombie-production-status body, or vice versa
+
+### [ ] [cross-links] [4.5] gmk-cyl-zombie-production-status ↔ gmk-cyl-red-devils-r2-comeback — no prose cross-link (same pillar, ≥2 shared tags: gmk, keycaps, group-buy, trends-2026)
+- category: cross-links
+- filed: 2026-12-05 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: gmk, keycaps, group-buy, trends-2026
+- article-a: apps/web/src/content/articles/gmk-cyl-zombie-production-status.mdx
+- article-b: apps/web/src/content/articles/gmk-cyl-red-devils-r2-comeback.mdx
+- action: add [gmk-cyl-red-devils-r2-comeback](/article/gmk-cyl-red-devils-r2-comeback) to gmk-cyl-zombie-production-status body, or vice versa
+
+### [ ] [cross-links] [4.5] gmk-cyl-zombie-production-status ↔ gmk-cyl-ta-neo-production-tracking — no prose cross-link (same pillar, ≥2 shared tags: gmk, keycaps, group-buy, trends-2026)
+- category: cross-links
+- filed: 2026-12-05 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: gmk, keycaps, group-buy, trends-2026
+- article-a: apps/web/src/content/articles/gmk-cyl-zombie-production-status.mdx
+- article-b: apps/web/src/content/articles/gmk-cyl-ta-neo-production-tracking.mdx
+- action: add [gmk-cyl-ta-neo-production-tracking](/article/gmk-cyl-ta-neo-production-tracking) to gmk-cyl-zombie-production-status body, or vice versa
+
+### [ ] [cross-links] [4.5] gmk-cyl-zombie-production-status ↔ prototypist-vendor-spotlight — no prose cross-link (same pillar, ≥2 shared tags: group-buy, trends-2026)
+- category: cross-links
+- filed: 2026-12-05 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: group-buy, trends-2026
+- article-a: apps/web/src/content/articles/gmk-cyl-zombie-production-status.mdx
+- article-b: apps/web/src/content/articles/prototypist-vendor-spotlight.mdx
+- action: add [prototypist-vendor-spotlight](/article/prototypist-vendor-spotlight) to gmk-cyl-zombie-production-status body, or vice versa
+
+### [HOT PURSUIT] [content-gap] [7] guides pillar — 1 of ≥2 articles in last 30d
+- category: content-gaps
+- impact: 5 (Rule 1 sliding window — hot-pursuit)
+- ease: 5 (one new article per tick via /ship-content)
+- rule: Rule 1 — sliding-window freshness
+- pillar: guides
+- window-count: 1
+- window-start: 2026-11-05
+- score: 7
+- next: /ship-content → guides pillar article
 > Filed 2026-12-05 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
