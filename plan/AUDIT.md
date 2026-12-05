@@ -2468,3 +2468,14 @@
 - score: 7
 - next: /ship-content → guides pillar article
 > Filed 2026-12-05 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
+
+### [ ] [seo] [5.4] gmk-cyl-zombie-production-status frontmatter updatedAt is stale
+- category: seo
+- filed: 2026-12-05 by stale-updated-at-check.mjs — gmk-cyl-zombie-production-status
+- impact: 6 (dateModified JSON-LD and article:modified_time OG meta both source solely from updatedAt — crawlers are told nothing changed since 2026-11-30 even though the content last changed 2026-12-05)
+- ease: 9 (single frontmatter date bump, no code or schema change)
+- score: 5.4 (impact × ease / 10)
+- article: apps/web/src/content/articles/gmk-cyl-zombie-production-status.mdx
+- updatedAt: 2026-11-30
+- lastContentCommitAt: 2026-12-05
+- action: bump updatedAt in gmk-cyl-zombie-production-status.mdx's frontmatter to 2026-12-05 (or later)
