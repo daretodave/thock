@@ -2145,7 +2145,7 @@
 - next: /ship-content → newsletter type (weekly round-up, 5 pillar picks, tracker insight)
 - last-issue: 2026-11-20 (thock-weekly-015)
 - days-since: 7
-- issue: [mirror-failed: 2026-11-27]
+- issue: #1110
 > Filed 2026-11-27 by newsletter-gap-survey.mjs. 7 days since issue 15. Threshold: ≥7 calendar days.
 
 ### [x] [HOT PURSUIT] [content-gap] [7] guides pillar — 1 of ≥2 articles in last 30d — addressed in 5d677da4, closes #1105
