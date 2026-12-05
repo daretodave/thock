@@ -2136,7 +2136,7 @@
 - lastContentCommitAt: 2026-11-26
 - action: bump updatedAt in paper80-whatever-studio-group-buy-wraps.mdx's frontmatter to 2026-11-26 (or later)
 
-### [ ] [newsletter] [4.0] Weekly digest — issue 016 due (7 days since issue 15)
+### [x] [newsletter] [4.0] Weekly digest — issue 016 due (7 days since issue 15) — addressed in 4f408393, closes #1110
 - category: content-gaps
 - filed: 2026-11-27 by newsletter-gap-survey.mjs
 - impact: 5 (newsletter archive going stale reduces /newsletter value and reader trust in cadence)
@@ -2377,3 +2377,15 @@
 - updatedAt: 2026-09-27
 - lastContentCommitAt: 2026-12-02
 - action: bump updatedAt in pcb-flex-cuts-explained.mdx's frontmatter to 2026-12-02 (or later)
+
+### [HOT PURSUIT] [content-gap] [7] trends pillar — 1 of ≥2 articles in last 30d
+- category: content-gaps
+- impact: 8 (Rule 1 sliding window — hot-pursuit)
+- ease: 5 (one new article per tick via /ship-content)
+- rule: Rule 1 — sliding-window freshness
+- pillar: trends
+- window-count: 1
+- window-start: 2026-11-05
+- score: 7
+- next: /ship-content → trends pillar article
+> Filed 2026-12-05 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
