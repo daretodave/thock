@@ -1,7 +1,8 @@
 # Critique log
 
-> Last pass: 2026-12-04T13:07:29Z at commit 1490ce68
-> Pass count: 28
+> Last pass: 2026-12-05T21:07:18Z at commit 9fa573ad
+> Pass count: 29
+> Pass 28 last pass: 2026-12-04T13:07:29Z at commit 1490ce68
 > Pass 27 last pass: 2026-12-02T23:55:33Z at commit a1b67c90
 > Pass 26 last pass: 2026-12-01T05:33:52Z at commit e20da212
 > Pass 25 last pass: 2026-11-29T15:04:04Z at commit 778d0c56
@@ -10,12 +11,29 @@
 > Pass 22 last pass: 2026-11-25T14:30:33Z at commit 76b1b65e
 > Pass 21 last pass: 2026-11-22T07:49:30Z at commit 91d546f4
 > Pass 20 last pass: 2026-11-20T08:27:23Z at commit ed0de5df
-> Pass 19 last pass: 2026-11-10T09:45:00Z at commit b056da79
 
 > External-observer feedback for thock. Populated by `/critique`,
 > drained by `/iterate`. See `skills/critique.md` for the contract.
 
 ## Pending
+
+### [MED] /group-buys — "GMK Just Beachy" card body claims a 5-vendor simultaneous buy but the attribution line credits only one
+- pass: 29 (commit 9fa573ad)
+- viewport: desktop
+- category: comprehension
+- observation: the record's `description` field spells out five vendors running the buy simultaneously across five regions, but the card's byline (driven by the single `vendorSlug` field) reads only "VIA DIVINIKEY" — the group-buys index page's own stated promise is to tell readers "which vendor is running each one," and for this record that promise is only a fifth true.
+- evidence: `data/group-buys/divinikey-gmk-cyl-just-beachy.json` — `"vendorSlug": "divinikey"`, `"description": "...opening simultaneously across five vendors on five regions: Keebz N Cables (Oceania), Divinikey (US), Prototypist (UK), KBDfans (China), and Unikeys (Canada)..."`; the card component (`apps/web/src/app/group-buys/page.tsx`) resolves only `vendorBySlug.get(gb.vendorSlug)`, so the UI has no path to surface the other four.
+- suggested fix: either trim the description to name only the vendor the record actually tracks (defer the multi-vendor framing to the companion article), or extend the card to list the other four vendors named in the description text alongside the primary byline.
+- source: walk
+
+### [LOW] /tools — the keycap-set finder card breaks the "Answer N questions about…" pattern its two sibling cards use
+- pass: 29 (commit 9fa573ad)
+- viewport: desktop
+- category: voice
+- observation: the switch and board finder cards both open with "Answer N questions about <list> — get your top matches," naming the exact question count; the keycap-set card instead opens with "Tell us your profile, material, legends, and availability preferences," dropping the question count and breaking the parallel structure a reader would expect scanning all three cards together.
+- evidence: `apps/web/src/app/tools/page.tsx:35,43,51` — switch: "Answer 4 questions about sound, feel, spring weight, and use…"; board: "Answer 5 questions about layout, mount style, case material, hotswap, and wireless…"; keycap-set: "Tell us your profile, material, legends, and availability preferences…" (no "Answer N questions" framing). The keycap-set quiz itself is confirmed 4 questions (`apps/web/src/app/quiz/keycap-set/page.tsx:52`, "Answer four quick questions...").
+- suggested fix: reword the keycap-set card to "Answer 4 questions about profile, material, legends, and availability — get your top keycap-set matches." to match the sibling pattern.
+- source: walk
 
 ### [MED] / — the home "Trending" strip's category dot gives `vendor` and `brand` rows the identical color, defeating its own at-a-glance purpose
 - pass: 28 (commit 1490ce68)
