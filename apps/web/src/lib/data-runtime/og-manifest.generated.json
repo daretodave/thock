@@ -2009,6 +2009,13 @@
   ],
   "newsletters": [
     {
+      "slug": "thock-weekly-016",
+      "title": "thock weekly — issue 16",
+      "lede": "An RGB buying guide tracking the light from LED to legend, a seven-months-late writeup of the Paper80 x Whatever Studio buy, a shortened-travel switches deep dive on the spring-weight confusion it invites, a look at what break-in actually moves inside a switch, and Hall-effect's first tracker dip — plus a check-in on Prototypist, Mode, and CannonKeys.",
+      "issue": 16,
+      "readTime": 4
+    },
+    {
       "slug": "thock-weekly-015",
       "title": "thock weekly — issue 15",
       "lede": "A low-profile buying guide honest about the catalog trade-off, Frankenswitching's parts-mixing history, Mode's tracker score breaking a six-week lull on someone else's mounting news, the Gateron Magnetic Jade's catalog catching up to its own spec sheet, and a matrix-ghosting deep dive — plus a tracker check-in on Mode, Hall-effect, and CannonKeys.",
@@ -11814,5 +11821,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-02T03:01:42.397Z"
+  "generatedAt": "2026-12-05T03:27:48.145Z"
 }

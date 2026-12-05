@@ -163516,6 +163516,13 @@
       "href": "/vendor/wuque-studio"
     },
     {
+      "id": "thock-weekly-016",
+      "slug": "thock-weekly-016",
+      "kind": "newsletter",
+      "name": "thock weekly — issue 16",
+      "href": "/newsletter/thock-weekly-016"
+    },
+    {
       "id": "thock-weekly-015",
       "slug": "thock-weekly-015",
       "kind": "newsletter",
@@ -163964,6 +163971,6 @@
       "href": "/trends/tracker"
     }
   ],
-  "generatedAt": "2026-12-02T03:01:43.634Z",
+  "generatedAt": "2026-12-05T03:27:49.413Z",
   "count": 127
 }
