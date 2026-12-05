@@ -1,0 +1,25 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-11-30T14:00:00.000Z",
+  "commit": "01437bb1e74ea5c713ee39bc106027e4337d508e",
+  "kind": "inline-viz",
+  "article_slug": "gmk-cyl-zombie-production-status",
+  "article_pillar": "trends",
+  "section_anchor": "A stall that outlasted its own group buy",
+  "brief_summary": "Nine-point line chart of GMK CYL Zombie's trends tracker score from 2026-W41 through 2026-W49, plotted in coral against a warm-grey baseline grid. Dashed bracket annotations mark the three-week decline (W43-W45) and the two-week plateau at 48 (W46-W48); the final point is enlarged and labeled 55 / In Production.",
+  "target": "apps/web/public/article-viz/gmk-cyl-zombie-production-status/nine-week-arc.svg",
+  "splash_color": { "name": "coral", "oklch": "oklch(0.68 0.165 28)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader", "JetBrains Mono"],
+  "data_sources": [
+    "data/trends/2026-W41.json through data/trends/2026-W49.json — GMK CYL Zombie row, category keycap, scores 55, 70, 45, 40, 33, 48, 48, 48, 55 with directions up, up, down, down, down, up, flat, flat, up",
+    "gmk-cyl-zombie-production-status.mdx § 'A stall that outlasted its own group buy' — 'three consecutive down weeks, the mirror image of the unbroken climb'",
+    "gmk-cyl-zombie-production-status.mdx § 'Five weeks late, then two weeks of nothing' — 'Two flat reads at 48, back to back, is its own kind of signal'",
+    "data/trends/2026-W49.json — GMK CYL Zombie note: 'KBDfans now lists Zombie as \"In Production\" with an ETA of Q1 2027 ... the first dated production status since the October close'"
+  ],
+  "outputs": ["apps/web/public/article-viz/gmk-cyl-zombie-production-status/nine-week-arc.svg"],
+  "warnings": []
+}

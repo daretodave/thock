@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>A checklist diagram split into two groups. The top group, in coral, is labeled what would confirm real momentum and lists three checked items: a narrower dated ETA than Q1 2027, a vendor shipping-wave announcement, and a teardown or unboxing post. The bottom group, in warm red, is labeled what a repeat plateau would look like and lists one item: no further update for two straight weeks, mirroring W47 to W48.</title>
+
+  <!-- Header -->
+  <text x="600" y="44" font-family="Newsreader, serif" font-size="20" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">What the next read needs to show</text>
+
+  <!-- Coral group label -->
+  <text x="130" y="100" font-family="IBM Plex Sans, sans-serif" font-size="15" font-weight="600" fill="oklch(0.68 0.165 28)" stroke="none">what would confirm real momentum</text>
+
+  <!-- Checklist item 1 -->
+  <rect x="130" y="130" width="22" height="22" rx="4" stroke="oklch(0.68 0.165 28)" stroke-width="2"/>
+  <path d="M136 141 L141 147 L149 134" stroke="oklch(0.68 0.165 28)" stroke-width="2.5" fill="none"/>
+  <text x="168" y="147" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none">a narrower dated ETA than Q1 2027</text>
+
+  <!-- Checklist item 2 -->
+  <rect x="130" y="172" width="22" height="22" rx="4" stroke="oklch(0.68 0.165 28)" stroke-width="2"/>
+  <path d="M136 183 L141 189 L149 176" stroke="oklch(0.68 0.165 28)" stroke-width="2.5" fill="none"/>
+  <text x="168" y="189" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none">a vendor shipping-wave announcement</text>
+
+  <!-- Checklist item 3 -->
+  <rect x="130" y="214" width="22" height="22" rx="4" stroke="oklch(0.68 0.165 28)" stroke-width="2"/>
+  <path d="M136 225 L141 231 L149 218" stroke="oklch(0.68 0.165 28)" stroke-width="2.5" fill="none"/>
+  <text x="168" y="231" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none">a teardown or unboxing post from an early buyer</text>
+
+  <!-- Divider -->
+  <line x1="100" y1="280" x2="1100" y2="280" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.3" stroke-dasharray="4 6" stroke-width="1.5"/>
+
+  <!-- Caution group label -->
+  <text x="130" y="330" font-family="IBM Plex Sans, sans-serif" font-size="15" font-weight="600" fill="oklch(0.62 0.13 25)" stroke="none">what a repeat plateau would look like</text>
+
+  <!-- Caution item -->
+  <path d="M141 362 L152 384 L130 384 Z" stroke="oklch(0.62 0.13 25)" stroke-width="2"/>
+  <line x1="141" y1="368" x2="141" y2="376" stroke="oklch(0.62 0.13 25)" stroke-width="2"/>
+  <circle cx="141" cy="380" r="1.2" fill="oklch(0.62 0.13 25)" stroke="none"/>
+  <text x="168" y="380" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none">no further update for two straight weeks, mirroring W47 – W48</text>
+
+  <!-- Bronze theme dot -->
+  <circle cx="1170" cy="20" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

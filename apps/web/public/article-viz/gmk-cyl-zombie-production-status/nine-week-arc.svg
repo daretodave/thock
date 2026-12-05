@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>A nine-point line chart of GMK CYL Zombie's trends tracker score from 2026-W41 through 2026-W49, plotted in coral: 55, 70, 45, 40, 33, 48, 48, 48, 55. A bracket under W43-W45 marks a three-week decline; a bracket under W46-W48 marks a two-week plateau at 48; the final point at W49 is marked larger and labeled 55, In Production.</title>
+
+  <!-- Title -->
+  <text x="600" y="42" font-family="Newsreader, serif" font-size="20" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">GMK CYL Zombie — trends tracker score, W41 through W49</text>
+  <text x="600" y="66" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.6">latest read: 2026-W49</text>
+
+  <!-- Gridlines + y-axis labels (score) -->
+  <line x1="100" y1="380" x2="1100" y2="380" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.35" stroke-width="1.5"/>
+  <line x1="100" y1="305" x2="1100" y2="305" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.15" stroke-dasharray="4 6" stroke-width="1"/>
+  <line x1="100" y1="230" x2="1100" y2="230" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.15" stroke-dasharray="4 6" stroke-width="1"/>
+  <line x1="100" y1="155" x2="1100" y2="155" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.15" stroke-dasharray="4 6" stroke-width="1"/>
+  <line x1="100" y1="80" x2="1100" y2="80" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.15" stroke-dasharray="4 6" stroke-width="1"/>
+
+  <text x="82" y="384" font-family="JetBrains Mono, monospace" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="end" opacity="0.5">0</text>
+  <text x="82" y="309" font-family="JetBrains Mono, monospace" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="end" opacity="0.5">20</text>
+  <text x="82" y="234" font-family="JetBrains Mono, monospace" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="end" opacity="0.5">40</text>
+  <text x="82" y="159" font-family="JetBrains Mono, monospace" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="end" opacity="0.5">60</text>
+  <text x="82" y="84" font-family="JetBrains Mono, monospace" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="end" opacity="0.5">80</text>
+
+  <!-- Data line: spark [55, 70, 45, 40, 33, 48, 48, 48, 55] -->
+  <polyline points="100,173.75 225,117.5 350,211.25 475,230 600,256.25 725,200 850,200 975,200 1100,173.75"
+            stroke="oklch(0.68 0.165 28)" stroke-opacity="0.95" stroke-width="3" fill="none"/>
+
+  <circle cx="100" cy="173.75" r="5" fill="oklch(0.68 0.165 28)" fill-opacity="0.75" stroke="none"/>
+  <circle cx="225" cy="117.5" r="5" fill="oklch(0.68 0.165 28)" fill-opacity="0.85" stroke="none"/>
+  <circle cx="350" cy="211.25" r="5" fill="oklch(0.68 0.165 28)" fill-opacity="0.75" stroke="none"/>
+  <circle cx="475" cy="230" r="5" fill="oklch(0.68 0.165 28)" fill-opacity="0.75" stroke="none"/>
+  <circle cx="600" cy="256.25" r="5" fill="oklch(0.68 0.165 28)" fill-opacity="0.75" stroke="none"/>
+  <circle cx="725" cy="200" r="5" fill="oklch(0.68 0.165 28)" fill-opacity="0.75" stroke="none"/>
+  <circle cx="850" cy="200" r="5" fill="oklch(0.68 0.165 28)" fill-opacity="0.75" stroke="none"/>
+  <circle cx="975" cy="200" r="5" fill="oklch(0.68 0.165 28)" fill-opacity="0.75" stroke="none"/>
+  <circle cx="1100" cy="173.75" r="9" fill="oklch(0.68 0.165 28)" stroke="none"/>
+
+  <!-- Week labels -->
+  <text x="100" y="408" font-family="JetBrains Mono, monospace" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">W41</text>
+  <text x="225" y="408" font-family="JetBrains Mono, monospace" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">W42</text>
+  <text x="350" y="408" font-family="JetBrains Mono, monospace" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">W43</text>
+  <text x="475" y="408" font-family="JetBrains Mono, monospace" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">W44</text>
+  <text x="600" y="408" font-family="JetBrains Mono, monospace" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">W45</text>
+  <text x="725" y="408" font-family="JetBrains Mono, monospace" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">W46</text>
+  <text x="850" y="408" font-family="JetBrains Mono, monospace" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">W47</text>
+  <text x="975" y="408" font-family="JetBrains Mono, monospace" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">W48</text>
+  <text x="1100" y="408" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle">W49</text>
+
+  <!-- Decline bracket: W43-W45 -->
+  <line x1="350" y1="438" x2="600" y2="438" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.6" stroke-width="1.5"/>
+  <line x1="350" y1="432" x2="350" y2="438" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.6" stroke-width="1.5"/>
+  <line x1="600" y1="432" x2="600" y2="438" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="475" y="458" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.75">three-week decline: 45 → 40 → 33</text>
+
+  <!-- Plateau bracket: W46-W48 -->
+  <line x1="725" y1="232" x2="975" y2="232" stroke="oklch(0.68 0.165 28)" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="3 5"/>
+  <text x="850" y="255" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.85">flat at 48 — two weeks, no follow-up</text>
+
+  <!-- Final point label -->
+  <text x="1100" y="101" font-family="JetBrains Mono, monospace" font-size="20" font-weight="700" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle">55</text>
+  <text x="1020" y="119" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="600" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="end" opacity="0.95">In Production</text>
+
+  <!-- Caption -->
+  <text x="600" y="476" font-family="Newsreader, serif" font-size="14" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.7">two stalls, then a dated status — not a straight line</text>
+
+  <!-- Bronze theme dot -->
+  <circle cx="1170" cy="20" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "slug": "gmk-cyl-zombie-production-status",
+      "readTime": 6,
+      "frontmatter": {
+        "title": "GMK CYL Zombie's tracker score breaks two months of stall with a dated production status",
+        "lede": "After a missed window, a five-week-late open, and two flat weeks with zero follow-up, GMK CYL Zombie's tracker row finally reads something concrete: In Production, Q1 2027 ETA, every kit sold out.",
+        "pillar": "trends",
+        "author": "thock"
+      }
+    },
+    {
       "slug": "rgb-backlit-keyboards-buying-guide",
       "readTime": 9,
       "frontmatter": {
@@ -11821,5 +11831,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-05T03:27:48.145Z"
+  "generatedAt": "2026-12-05T13:06:51.848Z"
 }

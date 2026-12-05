@@ -1,0 +1,26 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-11-30T14:00:00.000Z",
+  "commit": "01437bb1e74ea5c713ee39bc106027e4337d508e",
+  "kind": "inline-viz",
+  "article_slug": "gmk-cyl-zombie-production-status",
+  "article_pillar": "trends",
+  "section_anchor": "Five weeks late, then two weeks of nothing",
+  "brief_summary": "Horizontal milestone timeline from October 2 to November 30, 2026, marking GMK CYL Zombie's fulfillment events: teased window opens, window closes with no buy, the buy finally opens five weeks late, a grey bracketed two-week plateau with no follow-up, and the final coral marker for the In Production / Q1 2027 / sold-out status.",
+  "target": "apps/web/public/article-viz/gmk-cyl-zombie-production-status/milestone-strip.svg",
+  "splash_color": { "name": "coral", "oklch": "oklch(0.68 0.165 28)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader", "JetBrains Mono"],
+  "data_sources": [
+    "data/trends/2026-W41.json — GMK CYL Zombie note: 'New GMK CYL Zombie Halloween-themed set opened group buy Oct 2-31, 2026 across KBDfans and KeyAtlas listings'",
+    "data/trends/2026-W44.json — GMK CYL Zombie note: group buy hadn't opened even as the expected Oct 2-31 window closed without one",
+    "data/trends/2026-W46.json — GMK CYL Zombie note: 'Zombie's group buy opened this week on the original vendor's storefront, roughly five weeks behind its initially teased Oct 2-31 window'",
+    "data/trends/2026-W47.json and 2026-W48.json — GMK CYL Zombie notes: no order confirmations or shipping timeline have surfaced; 'the storefront-opening momentum hasn't carried forward'",
+    "data/trends/2026-W49.json — GMK CYL Zombie note: 'KBDfans now lists Zombie as \"In Production\" with an ETA of Q1 2027, and all four kit configs show sold out'"
+  ],
+  "outputs": ["apps/web/public/article-viz/gmk-cyl-zombie-production-status/milestone-strip.svg"],
+  "warnings": []
+}

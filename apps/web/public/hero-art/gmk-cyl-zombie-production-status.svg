@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1200 750"
+     preserveAspectRatio="xMidYMid meet"
+     fill="none"
+     stroke="oklch(0.78 0.005 90)"
+     stroke-width="2"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     role="img"
+     aria-label="Line-drawing silhouette of a jagged jack-o'-lantern-carved keycap cluster rendered in warm-grey stroke, with a coral tracker sparkline running across the base of the caps that dips twice before climbing again at the right edge, and a small warm-bronze theme dot in the upper-right margin.">
+  <title>thock hero, GMK CYL Zombie production status, jagged jack-o'-lantern-carved keycap cluster with a coral tracker sparkline dipping twice then climbing at the right edge</title>
+
+  <!--
+    Article hero for the GMK CYL Zombie production-status piece (Trends
+    pillar). Per bearings.md "Article hero art", a trends piece maps to
+    a sparkline silhouette; this piece is also a direct sequel to the
+    set's own group-buy hero (gmk-cyl-zombie-group-buy.svg), so the
+    jack-o'-lantern-carved keycap motif from that sibling returns here,
+    now as a tighter five-cap cluster (overlapping, uneven heights)
+    rather than an evenly spaced row, per the locked article frontmatter
+    wording ("keycap cluster").
+
+    The sparkline plots the real 2026-W41 through 2026-W49 spark trail
+    quoted in the article body and in data/trends/2026-W49.json's note
+    on this row: 55, 70, 45, 40, 33, 48, 48, 48, 55. Shape in order:
+    a climb (W41 to W42), a sharp three-week fall (W42 to W45), a
+    two-week flat stall (W46 to W48), then a final uptick (W49, the
+    row's new "In Production" read) at the right edge. That is the
+    "dips twice before climbing again" read in the frontmatter's
+    heroImageAlt: once in the sharp fall, once again across the stall,
+    both still below the W42 peak, before the small W49 recovery.
+
+    Palette:
+      coral splash       oklch(0.68 0.165 28)   sparkline, area wash
+      warm-grey stroke    oklch(0.78 0.005 90)   keycap cluster, ticks
+      bronze theme dot    oklch(0.80 0.135 75)   fixed family ornamental
+                                                  anchor, upper-right
+
+    No green anywhere in this file, matching the sibling's palette
+    note: the set's real zombie-green accent/modifier row falls
+    outside thock's warm-only hero-art band (coral / dusty rose /
+    ochre / muted terracotta plus the bronze accent).
+  -->
+
+  <!-- ============================================================
+       SPARKLINE AREA WASH, coral, low alpha, traces the same nine
+       points as the sparkline down to the baseline band. Doubles as
+       the file's single splash wash per family convention.
+  ============================================================ -->
+  <path
+    d="
+      M 90 540.54
+      L 217.5 500
+      L 345 567.57
+      L 472.5 581.08
+      L 600 600
+      L 727.5 559.46
+      L 855 559.46
+      L 982.5 559.46
+      L 1110 540.54
+      L 1110 612
+      L 90 612
+      Z"
+    fill="oklch(0.68 0.165 28 / 0.14)" stroke="none"/>
+
+  <!-- ============================================================
+       KEYCAP CLUSTER, five jack-o'-lantern-carved caps, overlapping
+       and uneven in height and base line to read as a tight cluster
+       rather than an even row. Each crown carries the same jagged
+       two-tooth zigzag as the sibling group-buy piece.
+  ============================================================ -->
+  <g stroke-opacity="0.85">
+    <!-- cap cx=360 -->
+    <path d="M 285 605 L 301.5 460 L 331.5 425 L 360 460 L 388.5 425 L 418.5 460 L 435 605 Z"/>
+    <path d="M 301.5 472 L 318 443 L 347.7 472 L 377.7 443 L 402.3 472" stroke-opacity="0.40"/>
+    <!-- cap cx=470, tallest of the cluster -->
+    <path d="M 385 615 L 403.7 455 L 437.7 410 L 470 455 L 502.3 410 L 536.3 455 L 555 615 Z"/>
+    <path d="M 403.7 467 L 422.4 428 L 456.1 467 L 490.1 428 L 517.9 467" stroke-opacity="0.40"/>
+    <!-- cap cx=600, cluster center -->
+    <path d="M 530 600 L 545.4 465 L 573.4 435 L 600 465 L 626.6 435 L 654.6 465 L 670 600 Z"/>
+    <path d="M 545.4 477 L 560.8 453 L 588.5 477 L 616.5 453 L 639.5 477" stroke-opacity="0.40"/>
+    <!-- cap cx=730 -->
+    <path d="M 650 612 L 667.6 450 L 699.6 415 L 730 450 L 760.4 415 L 792.4 450 L 810 612 Z"/>
+    <path d="M 667.6 462 L 685.2 433 L 716.9 462 L 748.9 433 L 775.1 462" stroke-opacity="0.40"/>
+    <!-- cap cx=850, shortest of the cluster -->
+    <path d="M 785 608 L 799.3 468 L 825.3 440 L 850 468 L 874.7 440 L 900.7 468 L 915 608 Z"/>
+    <path d="M 799.3 480 L 813.6 458 L 839.3 480 L 865.3 458 L 886.7 480" stroke-opacity="0.40"/>
+  </g>
+
+  <!-- ============================================================
+       BASELINE + TICKS, family rhythm anchor, aligned to the
+       sparkline's nine x positions, sitting across the keycap
+       cluster's base band.
+  ============================================================ -->
+  <line x1="70" y1="608" x2="1130" y2="608" stroke-opacity="0.30"/>
+  <g stroke-opacity="0.30">
+    <line x1="90" y1="603" x2="90" y2="613"/>
+    <line x1="217.5" y1="603" x2="217.5" y2="613"/>
+    <line x1="345" y1="603" x2="345" y2="613"/>
+    <line x1="472.5" y1="603" x2="472.5" y2="613"/>
+    <line x1="600" y1="603" x2="600" y2="613"/>
+    <line x1="727.5" y1="603" x2="727.5" y2="613"/>
+    <line x1="855" y1="603" x2="855" y2="613"/>
+    <line x1="982.5" y1="603" x2="982.5" y2="613"/>
+    <line x1="1110" y1="603" x2="1110" y2="613"/>
+  </g>
+
+  <!-- ============================================================
+       SPARKLINE, coral, nine points mapped from the article's real
+       2026-W41 through 2026-W49 spark trail (55, 70, 45, 40, 33,
+       48, 48, 48, 55), running across the base of the keycap
+       cluster.
+  ============================================================ -->
+  <polyline
+    stroke="oklch(0.68 0.165 28)"
+    stroke-width="2.5"
+    points="
+      90,540.54
+      217.5,500
+      345,567.57
+      472.5,581.08
+      600,600
+      727.5,559.46
+      855,559.46
+      982.5,559.46
+      1110,540.54" />
+
+  <!-- Open circle markers at interior points, W41 through W48 -->
+  <g stroke="oklch(0.68 0.165 28)">
+    <circle cx="90" cy="540.54" r="4"/>
+    <circle cx="217.5" cy="500" r="4"/>
+    <circle cx="345" cy="567.57" r="4"/>
+    <circle cx="472.5" cy="581.08" r="4"/>
+    <circle cx="600" cy="600" r="4"/>
+    <circle cx="727.5" cy="559.46" r="4"/>
+    <circle cx="855" cy="559.46" r="4"/>
+    <circle cx="982.5" cy="559.46" r="4"/>
+  </g>
+
+  <!-- Focal cursor, latest point, W49 score 55, coral splash filled -->
+  <circle cx="1110" cy="540.54" r="9"
+          fill="oklch(0.68 0.165 28 / 0.95)"
+          stroke="oklch(0.68 0.165 28)"/>
+  <circle cx="1110" cy="540.54" r="16"
+          stroke="oklch(0.68 0.165 28)"
+          stroke-opacity="0.40"
+          fill="none"/>
+
+  <!-- ============================================================
+       BRONZE THEME DOT, upper-right margin, family ornamental
+       anchor, fixed per convention, distinct from the coral splash.
+  ============================================================ -->
+  <circle cx="1148" cy="86" r="5"
+          fill="oklch(0.80 0.135 75 / 0.90)"
+          stroke="oklch(0.80 0.135 75)"/>
+  <circle cx="1148" cy="86" r="13"
+          stroke="oklch(0.80 0.135 75)"
+          stroke-opacity="0.38"
+          fill="none"/>
+</svg>

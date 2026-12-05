@@ -1,0 +1,24 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-11-30T14:00:00.000Z",
+  "commit": "01437bb1e74ea5c713ee39bc106027e4337d508e",
+  "kind": "inline-viz",
+  "article_slug": "gmk-cyl-zombie-production-status",
+  "article_pillar": "trends",
+  "section_anchor": "What to watch",
+  "brief_summary": "Two-group checklist diagram. The coral group, 'what would confirm real momentum,' lists three checked items drawn directly from the article's forecast paragraph: a narrower dated ETA than Q1 2027, a vendor shipping-wave announcement, a teardown or unboxing post. The warm-red caution group, 'what a repeat plateau would look like,' lists one item: no further update for two straight weeks, mirroring the article's own W47-W48 plateau.",
+  "target": "apps/web/public/article-viz/gmk-cyl-zombie-production-status/confirm-or-plateau.svg",
+  "splash_color": { "name": "coral", "oklch": "oklch(0.68 0.165 28)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader"],
+  "data_sources": [
+    "gmk-cyl-zombie-production-status.mdx § 'What to watch' — 'A narrower ETA ... A vendor shipping-wave post ... A teardown or unboxing post from an early buyer would do more still'",
+    "gmk-cyl-zombie-production-status.mdx § 'What to watch' — 'two more flat weeks at or near 55 would mean this week's update was itself the plateau'",
+    "data/trends/2026-W47.json and 2026-W48.json — GMK CYL Zombie notes citing no order confirmations or shipping timeline for two consecutive weeks"
+  ],
+  "outputs": ["apps/web/public/article-viz/gmk-cyl-zombie-production-status/confirm-or-plateau.svg"],
+  "warnings": []
+}

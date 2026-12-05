@@ -1,0 +1,32 @@
+{
+  "generated_by": "brander",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-05T00:00:00.000Z",
+  "commit": "01437bb1e74ea5c713ee39bc106027e4337d508e",
+  "kind": "hero-art",
+  "source": null,
+  "template": "directive: plan/bearings.md section Article hero art, colorful keyboard SVGs (locked 2026-05-09 via /oversight); subject mapped jointly as trends piece -> sparkline silhouette, paired with the set's own jack-o'-lantern-carved keycap motif from the sibling gmk-cyl-zombie-group-buy.svg so the image reads as this specific set's tracker story rather than a generic sparkline.",
+  "tokens_snapshot": "2fc8f9a4d018f5163f5c24cfec035ccd29f23cef214f6caa36c77ab69985c15b",
+  "fonts": [],
+  "size": [1200, 750],
+  "article_slug": "gmk-cyl-zombie-production-status",
+  "article_pillar": "trends",
+  "subject": "Five jack-o'-lantern-carved Cherry-profile keycap silhouettes, overlapping and uneven in height to read as a tight cluster rather than an even row, each crown carved into the family's jagged two-tooth zigzag. A coral sparkline of nine points threads across the base of the cluster, mapped from the article's real 2026-W41 through 2026-W49 spark trail (55, 70, 45, 40, 33, 48, 48, 48, 55): a climb, a sharp three-week fall, a two-week flat stall, then a final uptick at the right edge marking the new 'In Production' read. Bronze theme dot at upper-right margin.",
+  "splash_color": {
+    "name": "coral",
+    "oklch": "oklch(0.68 0.165 28)"
+  },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "bronze_theme_dot": "oklch(0.80 0.135 75)",
+  "spark_trail_mapped": [55, 70, 45, 40, 33, 48, 48, 48, 55],
+  "spark_trail_source": "data/trends/2026-W49.json row for gmk-cyl-zombie-production-status (name 'GMK CYL Zombie', score 55, direction up, spark [70,45,40,33,48,48,48,55], note 'KBDfans now lists Zombie as \"In Production\" with an ETA of Q1 2027, and all four kit configs show sold out, the first dated production status since the October close.'); full nine-point arc also quoted in the article body's InlineViz alt text for /article-viz/gmk-cyl-zombie-production-status/nine-week-arc.svg",
+  "palette_safety_note": "No green used anywhere in this file. As with the sibling gmk-cyl-zombie-group-buy.svg, the real set's zombie-green accent/modifier row falls outside thock's warm-only hero-art palette band (coral / dusty rose / ochre / muted terracotta + bronze accent) and was dropped rather than worked around. The jagged carved-crown motif carries the Halloween cue instead, in warm-grey stroke only.",
+  "heroImageAlt_match": "aria-label and MDX frontmatter heroImageAlt are kept identical by design: \"Line-drawing silhouette of a jagged jack-o'-lantern-carved keycap cluster rendered in warm-grey stroke, with a coral tracker sparkline running across the base of the caps that dips twice before climbing again at the right edge, and a small warm-bronze theme dot in the upper-right margin.\"",
+  "related_content": "apps/web/src/content/articles/gmk-cyl-zombie-production-status.mdx",
+  "related_data_record": "data/trends/2026-W49.json",
+  "related_hero_art": "apps/web/public/hero-art/gmk-cyl-zombie-group-buy.svg (sibling piece, same keycap-crown motif family)",
+  "outputs": [
+    "apps/web/public/hero-art/gmk-cyl-zombie-production-status.svg"
+  ],
+  "warnings": []
+}

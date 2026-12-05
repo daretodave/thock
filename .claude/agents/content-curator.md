@@ -62,7 +62,6 @@ tags: [low-profile, choc, kailh, trends-2026]
 mentionedParts:
   - { id: "kailh-choc-v2", kind: "switch" }
   - { id: "lofree-flow", kind: "board" }
-readTimeMinutes: 5         # set explicitly; loader will not override
 featured: false            # only the editor sets to true
 popularityScore: 0         # iterate may bump this later
 ---
