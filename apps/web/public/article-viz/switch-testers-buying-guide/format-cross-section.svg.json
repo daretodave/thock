@@ -1,0 +1,22 @@
+{
+  "generated_by": "content-curator-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-06T00:00:00.000Z",
+  "commit": "HEAD",
+  "kind": "inline-viz",
+  "article_slug": "switch-testers-buying-guide",
+  "article_pillar": "guides",
+  "section_anchor": "acrylic-block-vs-a-hot-swappable-tester-you-can-actually-type-on",
+  "brief_summary": "Side-by-side cross-section of the two physical tester formats. Left: an acrylic block with switch housings friction-fit into drilled holes, no PCB, no keycaps, no plate, labeled press-only. Right: a hot-swap PCB tester with switches seated in real sockets, keycaps mounted on top, and a USB-C connector at the edge, labeled can be typed on. Makes the article's core format distinction visually literal.",
+  "target": "apps/web/public/article-viz/switch-testers-buying-guide/format-cross-section.svg",
+  "splash_color": { "name": "amber", "oklch": "oklch(0.78 0.10 80)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader", "JetBrains Mono"],
+  "data_sources": [
+    "switch-testers-buying-guide.mdx § 'Acrylic block vs. a hot-swappable tester you can actually type on' — 'a solid acrylic or plastic block with a row of holes drilled through it... There is no PCB, no wiring, and nothing underneath the switch... It cannot be typed on... The less common, more useful format is a small hot-swappable PCB with real sockets... This kind can be typed on — the switches register keystrokes over USB'"
+  ],
+  "outputs": ["apps/web/public/article-viz/switch-testers-buying-guide/format-cross-section.svg"],
+  "warnings": []
+}

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Side-by-side cross-section of an acrylic block switch tester and a hot-swappable PCB switch tester</title>
+
+  <text x="600" y="48" font-family="Newsreader, serif" font-size="20" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">two formats, two different questions</text>
+
+  <!-- Center divider -->
+  <line x1="600" y1="90" x2="600" y2="470" stroke-opacity="0.18" stroke-dasharray="4 6"/>
+
+  <!-- ===================== LEFT: ACRYLIC BLOCK ===================== -->
+  <g stroke-opacity="0.8">
+    <!-- Acrylic block body -->
+    <rect x="160" y="300" width="340" height="110" rx="10"/>
+    <!-- Four switch housings friction-fit into drilled holes -->
+    <rect x="195" y="248" width="50" height="70" rx="6"/>
+    <rect x="265" y="248" width="50" height="70" rx="6"/>
+    <rect x="335" y="248" width="50" height="70" rx="6"/>
+    <rect x="405" y="248" width="50" height="70" rx="6"/>
+    <!-- Drilled-hole markers where housing meets block -->
+    <circle cx="220" cy="302" r="4" fill="oklch(0.78 0.005 90 / 0.4)" stroke-opacity="0.5"/>
+    <circle cx="290" cy="302" r="4" fill="oklch(0.78 0.005 90 / 0.4)" stroke-opacity="0.5"/>
+    <circle cx="360" cy="302" r="4" fill="oklch(0.78 0.005 90 / 0.4)" stroke-opacity="0.5"/>
+    <circle cx="430" cy="302" r="4" fill="oklch(0.78 0.005 90 / 0.4)" stroke-opacity="0.5"/>
+  </g>
+  <!-- No PCB, no keycap: call that out explicitly -->
+  <text x="330" y="440" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.62 0.13 25)" stroke="none" text-anchor="middle">no PCB &#183; no keycaps &#183; no plate</text>
+  <text x="330" y="222" font-family="IBM Plex Sans, sans-serif" font-size="17" font-weight="600" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.9">acrylic block</text>
+  <text x="330" y="464" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.45">press-only, cannot be typed on</text>
+
+  <!-- ===================== RIGHT: HOT-SWAP PCB TESTER ===================== -->
+  <g stroke-opacity="0.8">
+    <!-- PCB strip -->
+    <rect x="710" y="330" width="340" height="40" rx="6" fill="oklch(0.78 0.10 80 / 0.12)" stroke="oklch(0.78 0.10 80)"/>
+    <!-- Hot-swap sockets -->
+    <circle cx="745" cy="330" r="6" fill="oklch(0.78 0.10 80 / 0.4)" stroke="oklch(0.78 0.10 80)"/>
+    <circle cx="815" cy="330" r="6" fill="oklch(0.78 0.10 80 / 0.4)" stroke="oklch(0.78 0.10 80)"/>
+    <circle cx="885" cy="330" r="6" fill="oklch(0.78 0.10 80 / 0.4)" stroke="oklch(0.78 0.10 80)"/>
+    <circle cx="955" cy="330" r="6" fill="oklch(0.78 0.10 80 / 0.4)" stroke="oklch(0.78 0.10 80)"/>
+    <circle cx="1015" cy="330" r="6" fill="oklch(0.78 0.10 80 / 0.4)" stroke="oklch(0.78 0.10 80)"/>
+    <!-- Switch housings seated in sockets -->
+    <rect x="720" y="260" width="50" height="70" rx="6"/>
+    <rect x="790" y="260" width="50" height="70" rx="6"/>
+    <rect x="860" y="260" width="50" height="70" rx="6"/>
+    <rect x="930" y="260" width="50" height="70" rx="6"/>
+    <!-- Keycaps on top -->
+    <path d="M 712 260 L 778 260 L 770 232 L 720 232 Z"/>
+    <path d="M 782 260 L 848 260 L 840 232 L 790 232 Z"/>
+    <path d="M 852 260 L 918 260 L 910 232 L 860 232 Z"/>
+    <path d="M 922 260 L 988 260 L 980 232 L 930 232 Z"/>
+  </g>
+  <!-- USB-C connector off the right edge -->
+  <rect x="1055" y="342" width="28" height="16" rx="3" fill="oklch(0.78 0.10 80 / 0.3)" stroke="oklch(0.78 0.10 80)"/>
+  <line x1="1050" y1="350" x2="1055" y2="350" stroke="oklch(0.78 0.10 80)"/>
+  <text x="1069" y="382" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="oklch(0.78 0.10 80)" stroke="none" text-anchor="middle" opacity="0.8">USB-C</text>
+
+  <text x="875" y="440" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.10 80)" stroke="none" text-anchor="middle">keycaps &#183; PCB &#183; sockets wired live</text>
+  <text x="875" y="222" font-family="IBM Plex Sans, sans-serif" font-size="17" font-weight="600" fill="oklch(0.78 0.10 80)" stroke="none" text-anchor="middle" opacity="0.95">hot-swap PCB tester</text>
+  <text x="875" y="464" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="oklch(0.78 0.10 80)" stroke="none" text-anchor="middle" opacity="0.7">can be typed on, closer to in-case sound</text>
+
+  <!-- Bottom caption -->
+  <text x="40" y="500" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="oklch(0.78 0.005 90)" fill-opacity="0.35" stroke="none" letter-spacing="0.03em">FORMAT DECIDES WHAT THE TESTER CAN ACTUALLY TELL YOU</text>
+
+  <!-- Bronze theme dot -->
+  <circle cx="1160" cy="42" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

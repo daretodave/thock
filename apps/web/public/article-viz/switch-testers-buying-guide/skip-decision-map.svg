@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>A do/don't map of when it is reasonable to skip buying a switch tester, and the one case where it is not</title>
+
+  <!-- Center divider -->
+  <line x1="600" y1="60" x2="600" y2="390" stroke-opacity="0.18" stroke-dasharray="4 6"/>
+
+  <!-- ===================== LEFT: SKIPPING IS FINE (amber) ===================== -->
+  <rect x="80" y="70" width="440" height="300" rx="14" fill="oklch(0.78 0.10 80 / 0.06)" stroke="oklch(0.78 0.10 80)" stroke-opacity="0.6"/>
+  <text x="300" y="112" font-family="IBM Plex Sans, sans-serif" font-size="17" font-weight="600" fill="oklch(0.78 0.10 80)" stroke="none" text-anchor="middle">skipping is fine</text>
+
+  <circle cx="115" cy="160" r="5" fill="oklch(0.78 0.10 80)" stroke="none"/>
+  <text x="135" y="155" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none">reordering a switch already</text>
+  <text x="135" y="175" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none">used on a previous build</text>
+
+  <circle cx="115" cy="225" r="5" fill="oklch(0.78 0.10 80)" stroke="none"/>
+  <text x="135" y="220" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none">trusting detailed reviews that</text>
+  <text x="135" y="240" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none">compare it to a switch already felt</text>
+
+  <circle cx="115" cy="290" r="5" fill="oklch(0.78 0.10 80)" stroke="none"/>
+  <text x="135" y="285" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none">a budget that cannot absorb a</text>
+  <text x="135" y="305" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none">tester on top of the switch order</text>
+
+  <!-- ===================== RIGHT: DON'T SKIP (caution red) ===================== -->
+  <rect x="680" y="70" width="440" height="300" rx="14" fill="oklch(0.62 0.13 25 / 0.07)" stroke="oklch(0.62 0.13 25)" stroke-opacity="0.65"/>
+  <text x="900" y="112" font-family="IBM Plex Sans, sans-serif" font-size="17" font-weight="600" fill="oklch(0.62 0.13 25)" stroke="none" text-anchor="middle">don't skip</text>
+
+  <!-- Caution glyph: triangle -->
+  <path d="M 900 160 L 912 184 L 888 184 Z" stroke="oklch(0.62 0.13 25)" stroke-opacity="0.85"/>
+  <line x1="900" y1="168" x2="900" y2="176" stroke="oklch(0.62 0.13 25)"/>
+  <circle cx="900" cy="180" r="1.2" fill="oklch(0.62 0.13 25)" stroke="none"/>
+
+  <text x="900" y="230" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">assuming a preference with</text>
+  <text x="900" y="250" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">no prior switch experience</text>
+  <text x="900" y="270" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">to base it on</text>
+
+  <text x="900" y="330" font-family="Newsreader, serif" font-size="16" font-style="italic" fill="oklch(0.62 0.13 25)" stroke="none" text-anchor="middle" opacity="0.85">that's the one a tester exists to check</text>
+
+  <!-- Bronze theme dot -->
+  <circle cx="1170" cy="40" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>A strip of three switch tester sizes — keychain, standard desk, and catalog-spanning — each with a different best use</title>
+
+  <!-- Divider lines between the three panels -->
+  <line x1="400" y1="70" x2="400" y2="420" stroke-opacity="0.15" stroke-dasharray="4 6"/>
+  <line x1="800" y1="70" x2="800" y2="420" stroke-opacity="0.15" stroke-dasharray="4 6"/>
+
+  <!-- ===================== PANEL 1: KEYCHAIN (4-9) ===================== -->
+  <g fill="oklch(0.78 0.10 80)" stroke="oklch(0.78 0.10 80)" stroke-width="1.5">
+    <circle cx="165" cy="190" r="7" fill-opacity="0.85"/>
+    <circle cx="200" cy="190" r="7" fill-opacity="0.65"/>
+    <circle cx="235" cy="190" r="7" fill-opacity="0.85"/>
+    <circle cx="165" cy="220" r="7" fill-opacity="0.65"/>
+    <circle cx="200" cy="220" r="7" fill-opacity="0.95"/>
+    <circle cx="235" cy="220" r="7" fill-opacity="0.65"/>
+  </g>
+  <text x="200" y="120" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.10 80)" stroke="none" text-anchor="middle" opacity="0.95">4&#8211;9 switches</text>
+  <text x="200" y="146" font-family="Newsreader, serif" font-size="20" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">keychain / pocket</text>
+  <text x="200" y="290" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.7">quick family check</text>
+  <text x="200" y="310" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">linear, tactile, or clicky</text>
+
+  <!-- ===================== PANEL 2: STANDARD DESK (12-18) ===================== -->
+  <g fill="oklch(0.78 0.10 80)" stroke="oklch(0.78 0.10 80)" stroke-width="1.5">
+    <circle cx="540" cy="175" r="6" fill-opacity="0.85"/>
+    <circle cx="570" cy="175" r="6" fill-opacity="0.65"/>
+    <circle cx="600" cy="175" r="6" fill-opacity="0.85"/>
+    <circle cx="630" cy="175" r="6" fill-opacity="0.65"/>
+    <circle cx="540" cy="200" r="6" fill-opacity="0.65"/>
+    <circle cx="570" cy="200" r="6" fill-opacity="0.95"/>
+    <circle cx="600" cy="200" r="6" fill-opacity="0.65"/>
+    <circle cx="630" cy="200" r="6" fill-opacity="0.85"/>
+    <circle cx="540" cy="225" r="6" fill-opacity="0.85"/>
+    <circle cx="570" cy="225" r="6" fill-opacity="0.65"/>
+    <circle cx="600" cy="225" r="6" fill-opacity="0.95"/>
+    <circle cx="630" cy="225" r="6" fill-opacity="0.65"/>
+  </g>
+  <text x="600" y="120" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.10 80)" stroke="none" text-anchor="middle" opacity="0.95">12&#8211;18 switches</text>
+  <text x="600" y="146" font-family="Newsreader, serif" font-size="20" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">standard desk tester</text>
+  <text x="600" y="290" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.7">most common vendor-house size</text>
+  <text x="600" y="310" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">narrow within a family</text>
+
+  <!-- ===================== PANEL 3: CATALOG-SPANNING (36+) ===================== -->
+  <g fill="oklch(0.78 0.10 80)" stroke="oklch(0.78 0.10 80)" stroke-width="1.2">
+    <!-- dense 6x6 grid -->
+    <circle cx="940" cy="155" r="4.5" fill-opacity="0.8"/><circle cx="960" cy="155" r="4.5" fill-opacity="0.6"/><circle cx="980" cy="155" r="4.5" fill-opacity="0.8"/><circle cx="1000" cy="155" r="4.5" fill-opacity="0.6"/><circle cx="1020" cy="155" r="4.5" fill-opacity="0.8"/><circle cx="1040" cy="155" r="4.5" fill-opacity="0.6"/>
+    <circle cx="940" cy="175" r="4.5" fill-opacity="0.6"/><circle cx="960" cy="175" r="4.5" fill-opacity="0.9"/><circle cx="980" cy="175" r="4.5" fill-opacity="0.6"/><circle cx="1000" cy="175" r="4.5" fill-opacity="0.8"/><circle cx="1020" cy="175" r="4.5" fill-opacity="0.6"/><circle cx="1040" cy="175" r="4.5" fill-opacity="0.9"/>
+    <circle cx="940" cy="195" r="4.5" fill-opacity="0.8"/><circle cx="960" cy="195" r="4.5" fill-opacity="0.6"/><circle cx="980" cy="195" r="4.5" fill-opacity="0.9"/><circle cx="1000" cy="195" r="4.5" fill-opacity="0.6"/><circle cx="1020" cy="195" r="4.5" fill-opacity="0.8"/><circle cx="1040" cy="195" r="4.5" fill-opacity="0.6"/>
+    <circle cx="940" cy="215" r="4.5" fill-opacity="0.6"/><circle cx="960" cy="215" r="4.5" fill-opacity="0.8"/><circle cx="980" cy="215" r="4.5" fill-opacity="0.6"/><circle cx="1000" cy="215" r="4.5" fill-opacity="0.9"/><circle cx="1020" cy="215" r="4.5" fill-opacity="0.6"/><circle cx="1040" cy="215" r="4.5" fill-opacity="0.8"/>
+    <circle cx="940" cy="235" r="4.5" fill-opacity="0.8"/><circle cx="960" cy="235" r="4.5" fill-opacity="0.6"/><circle cx="980" cy="235" r="4.5" fill-opacity="0.8"/><circle cx="1000" cy="235" r="4.5" fill-opacity="0.6"/><circle cx="1020" cy="235" r="4.5" fill-opacity="0.9"/><circle cx="1040" cy="235" r="4.5" fill-opacity="0.6"/>
+    <circle cx="940" cy="255" r="4.5" fill-opacity="0.6"/><circle cx="960" cy="255" r="4.5" fill-opacity="0.9"/><circle cx="980" cy="255" r="4.5" fill-opacity="0.6"/><circle cx="1000" cy="255" r="4.5" fill-opacity="0.8"/><circle cx="1020" cy="255" r="4.5" fill-opacity="0.6"/><circle cx="1040" cy="255" r="4.5" fill-opacity="0.8"/>
+  </g>
+  <text x="990" y="120" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.10 80)" stroke="none" text-anchor="middle" opacity="0.95">36+ switches</text>
+  <text x="990" y="146" font-family="Newsreader, serif" font-size="20" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">catalog-spanning</text>
+  <text x="990" y="290" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.7">compares named switches</text>
+  <text x="990" y="310" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">before a bulk order, not for discovery</text>
+
+  <!-- Caption -->
+  <text x="600" y="400" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.75">tester size should match the question being asked</text>
+
+  <!-- Bronze theme dot -->
+  <circle cx="1170" cy="42" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

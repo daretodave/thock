@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>A six-switch tester tray drawn in warm-grey line stroke, five switches neutral and one near the center picked out in a single muted-terracotta splash with a focal dot at its actuation point and a downward press-motion chevron above it, captioned "the one you're testing."</title>
+
+  <text x="600" y="66" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="oklch(0.78 0.005 90)" fill-opacity="0.4" stroke="none" text-anchor="middle" letter-spacing="0.08em">SWITCH TESTERS: TRY BEFORE YOU BUY</text>
+
+  <!-- Single splash wash behind the switch under test -->
+  <ellipse cx="670" cy="340" rx="150" ry="190" fill="oklch(0.63 0.11 45 / 0.08)" stroke="none"/>
+
+  <!-- ===================== Tester tray ===================== -->
+  <rect x="150" y="380" width="900" height="230" rx="24" stroke-opacity="0.75"/>
+  <text x="600" y="564" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" fill-opacity="0.22" stroke="none" text-anchor="middle" letter-spacing="0.12em">SWITCH TESTER</text>
+
+  <!-- Socket holes along the tray surface -->
+  <g stroke-opacity="0.3">
+    <ellipse cx="220" cy="380" rx="48" ry="10"/>
+    <ellipse cx="370" cy="380" rx="48" ry="10"/>
+    <ellipse cx="520" cy="380" rx="48" ry="10"/>
+    <ellipse cx="670" cy="380" rx="48" ry="10"/>
+    <ellipse cx="820" cy="380" rx="48" ry="10"/>
+    <ellipse cx="970" cy="380" rx="48" ry="10"/>
+  </g>
+
+  <!-- ===================== Neutral switches (not under test) ===================== -->
+  <g stroke-opacity="0.65">
+    <!-- switch 1 -->
+    <rect x="178" y="272" width="84" height="108" rx="14"/>
+    <rect x="207" y="230" width="26" height="44" rx="4"/>
+    <line x1="220" y1="202" x2="220" y2="232"/>
+    <line x1="207" y1="215" x2="233" y2="215"/>
+    <!-- switch 2 -->
+    <rect x="328" y="272" width="84" height="108" rx="14"/>
+    <rect x="357" y="230" width="26" height="44" rx="4"/>
+    <line x1="370" y1="202" x2="370" y2="232"/>
+    <line x1="357" y1="215" x2="383" y2="215"/>
+    <!-- switch 3 -->
+    <rect x="478" y="272" width="84" height="108" rx="14"/>
+    <rect x="507" y="230" width="26" height="44" rx="4"/>
+    <line x1="520" y1="202" x2="520" y2="232"/>
+    <line x1="507" y1="215" x2="533" y2="215"/>
+    <!-- switch 5 -->
+    <rect x="778" y="272" width="84" height="108" rx="14"/>
+    <rect x="807" y="230" width="26" height="44" rx="4"/>
+    <line x1="820" y1="202" x2="820" y2="232"/>
+    <line x1="807" y1="215" x2="833" y2="215"/>
+    <!-- switch 6 -->
+    <rect x="928" y="272" width="84" height="108" rx="14"/>
+    <rect x="957" y="230" width="26" height="44" rx="4"/>
+    <line x1="970" y1="202" x2="970" y2="232"/>
+    <line x1="957" y1="215" x2="983" y2="215"/>
+  </g>
+
+  <!-- ===================== Switch under test — single splash ===================== -->
+  <g>
+    <rect x="628" y="272" width="84" height="108" rx="14" fill="oklch(0.63 0.11 45 / 0.22)" stroke="oklch(0.63 0.11 45)"/>
+    <rect x="657" y="230" width="26" height="44" rx="4" fill="oklch(0.63 0.11 45 / 0.3)" stroke="oklch(0.63 0.11 45)"/>
+    <line x1="670" y1="202" x2="670" y2="232" stroke="oklch(0.63 0.11 45)" stroke-width="2.5"/>
+    <line x1="657" y1="215" x2="683" y2="215" stroke="oklch(0.63 0.11 45)" stroke-width="2.5"/>
+    <circle cx="670" cy="326" r="6" fill="oklch(0.63 0.11 45)" stroke="oklch(0.63 0.11 45)"/>
+  </g>
+
+  <!-- Press-motion indicator: a finger press testing this switch -->
+  <path d="M 655 150 L 670 174 L 685 150" stroke="oklch(0.63 0.11 45)" stroke-width="2.5"/>
+  <line x1="628" y1="138" x2="645" y2="150" stroke-opacity="0.35" stroke-dasharray="3 5"/>
+  <line x1="712" y1="138" x2="695" y2="150" stroke-opacity="0.35" stroke-dasharray="3 5"/>
+
+  <!-- Annotation: dashed leader to the switch under test -->
+  <path d="M 895 210 Q 800 210 703 178" stroke-opacity="0.35" stroke-dasharray="4 6"/>
+  <text x="908" y="214" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="start" opacity="0.65">the one you're testing</text>
+
+  <!-- Bottom caption -->
+  <text x="60" y="700" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="oklch(0.78 0.005 90)" fill-opacity="0.35" stroke="none" letter-spacing="0.03em">ONE SWITCH PRESSED AT A TIME — THE REST STAY NEUTRAL</text>
+
+  <!-- Bronze theme dot -->
+  <circle cx="1150" cy="48" r="4" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

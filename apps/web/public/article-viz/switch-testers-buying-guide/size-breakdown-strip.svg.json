@@ -1,0 +1,22 @@
+{
+  "generated_by": "content-curator-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-06T00:00:00.000Z",
+  "commit": "HEAD",
+  "kind": "inline-viz",
+  "article_slug": "switch-testers-buying-guide",
+  "article_pillar": "guides",
+  "section_anchor": "how-many-switches-is-enough",
+  "brief_summary": "A strip of three tester-size glyphs rendered as dot grids of increasing density: a small keychain tester (4-9 switches) for a quick family check, a standard desk tester (12-18 switches) for narrowing within a family, and a catalog-spanning tester (36+ switches) for comparing named switches before a bulk order. Each panel carries a label naming its best use, grounded directly in the article's size breakdown.",
+  "target": "apps/web/public/article-viz/switch-testers-buying-guide/size-breakdown-strip.svg",
+  "splash_color": { "name": "amber", "oklch": "oklch(0.78 0.10 80)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader"],
+  "data_sources": [
+    "switch-testers-buying-guide.mdx § 'How many switches is enough' — 'Tester size scales from small keychain blocks with as few as four or five switches up to catalog-spanning blocks with thirty-six or more... A four-to-nine-switch keychain tester is enough to answer the linear/tactile/clicky question... A twelve-to-eighteen-switch block, the most common size sold by vendors as their house tester, is usually the sweet spot... Thirty-six-switch and larger catalog blocks exist mainly for buyers who already know their family and weight preference and are choosing between several specific named switches before placing a bulk order'"
+  ],
+  "outputs": ["apps/web/public/article-viz/switch-testers-buying-guide/size-breakdown-strip.svg"],
+  "warnings": []
+}

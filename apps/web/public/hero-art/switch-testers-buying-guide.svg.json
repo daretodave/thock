@@ -1,0 +1,39 @@
+{
+  "generated_by": "brander",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-06T00:00:00Z",
+  "commit": "54c0bc1e76a08e4d818e932f961b3def1d874a08",
+  "kind": "hero-art",
+  "article_slug": "switch-testers-buying-guide",
+  "article_pillar": "guides",
+  "brief_summary": "Hero art for the guides-pillar buying guide on switch testers — the small boxes with several mechanical switches mounted in them that buyers press before committing to a full switch purchase. Per the brief's explicit subject mapping: a row of six switch silhouettes mounted in a tester tray, five drawn neutral in warm-grey stroke, one near the center picked out in a single muted-terracotta splash (fill + stroke on its housing and stem, a focal dot at its actuation point, and a downward press-motion chevron with motion-dash lines above it) to read as \"the switch currently being tried.\" A dashed leader labels it directly so the metaphor doesn't depend on color alone.",
+  "target": "apps/web/public/hero-art/switch-testers-buying-guide.svg",
+  "source": null,
+  "template": "directive: plan/bearings.md § Article hero art — colorful keyboard SVGs (guide-pillar default reinterpreted per explicit brief instruction: a tester-tray row of switch silhouettes with one highlighted in the splash color, rather than the generic annotated-keycap-row default)",
+  "size": [1200, 750],
+  "subject": "A rounded tester tray (900x230) with six socket holes along its top surface. Six switches sit in the sockets: housing (rounded rect), stem neck, and a small cross-stem cap on top. Five are drawn in neutral warm-grey stroke at reduced opacity; the fourth from the left is filled and stroked in a single muted-terracotta splash, carries a focal dot at its actuation point, and has a downward chevron plus motion-dash lines above it suggesting a finger mid-press. A dashed leader runs from the label \"the one you're testing\" to the highlighted switch. A low-opacity terracotta wash sits behind it for depth. Small engraved-style \"SWITCH TESTER\" label on the tray face. Bronze theme dot at the upper-right margin.",
+  "splash_color": {
+    "name": "muted terracotta",
+    "oklch": "oklch(0.63 0.11 45)",
+    "rotation_note": "Chosen from the brief's allowed set {coral, dusty rose, ochre, muted terracotta}. The most recently rendered hero-art pieces at render time (gmk-cyl-zombie-production-status: coral; rgb-backlit-keyboards-buying-guide: dusty rose; paper80-whatever-studio-group-buy-wraps, shortened-travel-switches-deep-dive, switch-break-in-myth: ochre; mode-lull-breaks-crown-mounting-encore, gateron-magnetic-jade-sensing-backfill, aurora-glow-theme-build: coral; low-profile-keyboards-buying-guide: amber) had no muted-terracotta piece in the recent window, so terracotta keeps this piece distinct from its nearest neighbors. Value (0.63 0.11 45) sits near but distinct from the corpus's other terracotta values (0.62 0.10 44, 0.64 0.12 46)."
+  },
+  "accent_color": {
+    "name": "warm-bronze (theme accent)",
+    "oklch": "oklch(0.80 0.135 75)"
+  },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "stroke_weight": "2px (2.5px on the highlighted switch's stem cross for emphasis)",
+  "canvas": "1200x750",
+  "background": "transparent (light-mode and dark-mode safe per house style)",
+  "tokens_snapshot": "design/tokens.css",
+  "tokens_sha256": "2fc8f9a4d018f5163f5c24cfec035ccd29f23cef214f6caa36c77ab69985c15b",
+  "fonts": ["JetBrains Mono", "IBM Plex Sans"],
+  "alt": "A six-switch tester tray drawn in warm-grey line stroke, five switches neutral and one near the center picked out in a single muted-terracotta splash with a focal dot at its actuation point and a downward press-motion chevron above it, captioned 'the one you're testing.'",
+  "data_sources": [],
+  "outputs": [
+    "apps/web/public/hero-art/switch-testers-buying-guide.svg"
+  ],
+  "warnings": [
+    "No MDX article found at apps/web/src/content/articles/switch-testers-buying-guide.mdx at render time — this asset was commissioned ahead of the article draft. The eventual frontmatter heroImage/heroImageAlt wiring is content-curator/ship-asset scope, not brander's."
+  ]
+}

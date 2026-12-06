@@ -1,0 +1,23 @@
+{
+  "generated_by": "content-curator-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-06T00:00:00.000Z",
+  "commit": "HEAD",
+  "kind": "inline-viz",
+  "article_slug": "switch-testers-buying-guide",
+  "article_pillar": "guides",
+  "section_anchor": "when-to-skip-the-tester-entirely",
+  "brief_summary": "A two-column do/don't map. The left column, framed in the article's amber splash color under 'skipping is fine', lists the three legitimate skip cases named in the article: reordering a known switch, trusting detailed reviews against a switch already felt, and a budget that can't absorb a tester. The right column, framed in the caution-red token under 'don't skip', names the one unreasonable case: assuming a preference with no prior switch experience.",
+  "target": "apps/web/public/article-viz/switch-testers-buying-guide/skip-decision-map.svg",
+  "splash_color": { "name": "amber", "oklch": "oklch(0.78 0.10 80)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "caution_color": "oklch(0.62 0.13 25)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader"],
+  "data_sources": [
+    "switch-testers-buying-guide.mdx § 'When to skip the tester entirely' — 'Skipping a tester is reasonable when the buyer is replacing a switch they have already used on a previous board and knows well... It's also reasonable when the buyer is deliberately chasing a specific, well-documented switch that reviewers have already characterized in detail... And it's reasonable when the budget genuinely can't absorb a tester... What's not reasonable is skipping a tester because the buyer assumes they already know what they'll like, with no prior switch experience to base that on'"
+  ],
+  "outputs": ["apps/web/public/article-viz/switch-testers-buying-guide/skip-decision-map.svg"],
+  "warnings": []
+}
