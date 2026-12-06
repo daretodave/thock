@@ -2457,7 +2457,7 @@
 - article-b: apps/web/src/content/articles/prototypist-vendor-spotlight.mdx
 - action: add [prototypist-vendor-spotlight](/article/prototypist-vendor-spotlight) to gmk-cyl-zombie-production-status body, or vice versa
 
-### [HOT PURSUIT] [content-gap] [7] guides pillar — 1 of ≥2 articles in last 30d
+### [x] [HOT PURSUIT] [content-gap] [7] guides pillar — 1 of ≥2 articles in last 30d — addressed in 05bab393, closes #1113
 - category: content-gaps
 - impact: 5 (Rule 1 sliding window — hot-pursuit)
 - ease: 5 (one new article per tick via /ship-content)
@@ -2468,7 +2468,7 @@
 - score: 7
 - next: /ship-content → guides pillar article
 - issue: #1113
-> Filed 2026-12-05 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
+> Filed 2026-12-05 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar. Addressed 2026-12-06 — "Switch testers: a buying guide" (05bab393), publishedAt gap-filled to 2026-12-03.
 
 ### [ ] [seo] [5.4] gmk-cyl-zombie-production-status frontmatter updatedAt is stale
 - category: seo
@@ -2480,3 +2480,47 @@
 - updatedAt: 2026-11-30
 - lastContentCommitAt: 2026-12-05
 - action: bump updatedAt in gmk-cyl-zombie-production-status.mdx's frontmatter to 2026-12-05 (or later)
+
+### [ ] [cross-links] [4.5] switch-testers-buying-guide ↔ custom-keyboard-kit-buyers-guide — no prose cross-link (same pillar, ≥2 shared tags: beginner, hot-swap)
+- category: cross-links
+- filed: 2026-12-06 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: beginner, hot-swap
+- article-a: apps/web/src/content/articles/switch-testers-buying-guide.mdx
+- article-b: apps/web/src/content/articles/custom-keyboard-kit-buyers-guide.mdx
+- action: add [custom-keyboard-kit-buyers-guide](/article/custom-keyboard-kit-buyers-guide) to switch-testers-buying-guide body, or vice versa
+
+### [ ] [cross-links] [4.5] switch-testers-buying-guide ↔ lubing-101 — no prose cross-link (same pillar, ≥2 shared tags: switches, beginner)
+- category: cross-links
+- filed: 2026-12-06 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: switches, beginner
+- article-a: apps/web/src/content/articles/switch-testers-buying-guide.mdx
+- article-b: apps/web/src/content/articles/lubing-101.mdx
+- action: add [lubing-101](/article/lubing-101) to switch-testers-buying-guide body, or vice versa
+
+### [ ] [cross-links] [4.5] switch-testers-buying-guide ↔ rgb-backlit-keyboards-buying-guide — no prose cross-link (same pillar, ≥2 shared tags: switches, beginner)
+- category: cross-links
+- filed: 2026-12-06 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: switches, beginner
+- article-a: apps/web/src/content/articles/switch-testers-buying-guide.mdx
+- article-b: apps/web/src/content/articles/rgb-backlit-keyboards-buying-guide.mdx
+- action: add [rgb-backlit-keyboards-buying-guide](/article/rgb-backlit-keyboards-buying-guide) to switch-testers-buying-guide body, or vice versa
+
+### [ ] [cross-links] [4.5] switch-testers-buying-guide ↔ switch-housings-compared — no prose cross-link (same pillar, ≥2 shared tags: switches, beginner)
+- category: cross-links
+- filed: 2026-12-06 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: switches, beginner
+- article-a: apps/web/src/content/articles/switch-testers-buying-guide.mdx
+- article-b: apps/web/src/content/articles/switch-housings-compared.mdx
+- action: add [switch-housings-compared](/article/switch-housings-compared) to switch-testers-buying-guide body, or vice versa
