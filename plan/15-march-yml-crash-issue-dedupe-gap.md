@@ -100,4 +100,5 @@ None.
 
 Measure: 3 open · 0 closed · next A4
 
-Not chunked yet.
+- [ ] **15.1** narrow the crash-issue dedupe query's exclusion list
+  · S · closes A1, A2, A3 · needs —

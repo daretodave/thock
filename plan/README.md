@@ -17,13 +17,14 @@ line goes; each line is a lock that times out:
 condition> · max_age: 14d`, an optional `· fallback: release`):
 
 - **11.1** · blocked: cloud's `ACTIONS_PAT` push to `.github/workflows/march.yml` was rejected "without `workflows` permission" on 2026-11-20, re-falsifying the spec's premise that the token already carries `workflow` scope (#1092) · since: 2026-11-21 · until: a repo admin confirms the PAT's `workflow` scope is fixed · max_age: 14d
+- **15.1** · blocked: same root cause as 11.1 — built, gated green, then cloud's push was rejected "without `workflows` permission" on 2026-12-06 (#1092) · since: 2026-12-06 · until: a repo admin confirms the PAT's `workflow` scope is fixed · max_age: 14d
 
 ## Specs
 
 | # | Initiative | Spec | Status | Progress |
 |---|---|---|---|---|
 | 11 | Cloud prompt dispatch-summary lane gap | [11-march-yml-dispatch-summary-lane-gap.md](11-march-yml-dispatch-summary-lane-gap.md) |  | 1 left |
-| 15 | `march.yml` crash-issue dedupe gap | [15-march-yml-crash-issue-dedupe-gap.md](15-march-yml-crash-issue-dedupe-gap.md) |  | Not chunked yet |
+| 15 | `march.yml` crash-issue dedupe gap | [15-march-yml-crash-issue-dedupe-gap.md](15-march-yml-crash-issue-dedupe-gap.md) |  | 1 left |
 
 ## Layout
 
