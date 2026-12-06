@@ -119,6 +119,7 @@
 - observation: `git diff` after a routine `pnpm verify` run showed `apps/web/src/lib/data-runtime/manifest.generated.json` picking up the `4d3819e1` DCS Dolch/Molch spark-array fix that had landed several commits earlier — none of the data-only commits since then (`4d3819e1`, `57162340`) had regenerated + committed the derived manifests in the same commit. `skills/ship-data.md` doesn't mention the generated manifests at all.
 - evidence: `pnpm verify` (build leg) regenerated `apps/web/src/lib/data-runtime/manifest.generated.json`, `og-manifest.generated.json`, and `apps/web/src/lib/search/index.generated.json` with real content diffs (not just `generatedAt` timestamp) relative to the committed versions at HEAD.
 - suggested fix: either (a) add a `git add` of the 3 generated files to `skills/ship-data.md`'s commit step so data fixes stay in sync, or (b) `.gitignore` the generated files entirely and rely solely on `prebuild` (removes the sync problem at the cost of losing them from `next dev`'s zero-build startup path — would need a `predev` script added first). Not urgent: no production impact observed.
+- update (2026-12-06, digest pass (nightly)): third observed instance, and the second from a content-only commit rather than a data-only one (the first content-ship instance was 2026-12-04's digest, `manifest.generated.json`'s heading text). Tonight's fresh `pnpm verify` (9 sequential foreground legs) regenerated all 3 derived files with real content diffs against the committed versions at HEAD: `manifest.generated.json` and `og-manifest.generated.json` were missing the `switch-testers-buying-guide` article entirely (shipped `05bab393`, two commits before tonight's HEAD), and `search/index.generated.json` carried a near-total diff (197,506 lines) for the same reason. Discarded locally per this skill's notes-only commit contract. The pattern now spans both commit kinds (`ship-data` and content ships), reinforcing suggested fix (a) or (b) above — not re-scoring, no schema change.
 
 ### [ ] [seo] [1.8] `apps/web/public/favicon.svg` is a byte-identical, fully unreferenced duplicate of `apps/web/src/app/icon.svg`
 - category: seo
@@ -2524,3 +2525,14 @@
 - article-a: apps/web/src/content/articles/switch-testers-buying-guide.mdx
 - article-b: apps/web/src/content/articles/switch-housings-compared.mdx
 - action: add [switch-housings-compared](/article/switch-housings-compared) to switch-testers-buying-guide body, or vice versa
+
+### [ ] [seo] [5.4] switch-testers-buying-guide frontmatter updatedAt is stale
+- category: seo
+- filed: 2026-12-06 by stale-updated-at-check.mjs — switch-testers-buying-guide
+- impact: 6 (dateModified JSON-LD and article:modified_time OG meta both source solely from updatedAt — crawlers are told nothing changed since 2026-12-03 even though the content last changed 2026-12-06)
+- ease: 9 (single frontmatter date bump, no code or schema change)
+- score: 5.4 (impact × ease / 10)
+- article: apps/web/src/content/articles/switch-testers-buying-guide.mdx
+- updatedAt: 2026-12-03
+- lastContentCommitAt: 2026-12-06
+- action: bump updatedAt in switch-testers-buying-guide.mdx's frontmatter to 2026-12-06 (or later)
