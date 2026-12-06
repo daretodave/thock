@@ -3,7 +3,7 @@
 > Last pass: 2026-11-26 at commit 166fbed4
 > Pass count: 447
 > Posture: bold
-> Last field research: 2026-12-03
+> Last field research: 2026-12-06
 
 ## Pending
 
@@ -69,6 +69,7 @@
 - re-evidence:
   - 2026-11-24 · field · +0 · community trackers log group-buy delay typically as a close-to-delivery window of six to nine months, longer for complex multi-material designs, which a structured lifecycle status view could show pe…
   - 2026-12-03 · field · +0 · vendor guides now describe the group-buy process as a fixed three-stage pipeline (interest check, group-buy window of one to four weeks, then production) with a minimum-order-quantity shortfall and f…
+  - 2026-12-06 · field · +0 · Independent buyer guides describe the same named lifecycle for a listing: an interest check first, then a group-buy window gated by a minimum order quantity, then pre-order, fulfillment, and an extra…
 
 ### [ ] [score 6.0] Recurring reader-questions column
 - proposed: 2026-11-12 (research)
@@ -121,6 +122,7 @@
 - re-evidence:
   - 2026-11-24 · field · +0 · switch-comparison tools now foreground interactable force-curve graphs and side-by-side spec tables as the default comparison surface, with preference-quiz style finders layered on top rather than re…
   - 2026-12-03 · field · +0 · independent switch-comparison tools and quiz-style finders now treat an interactive force-versus-travel curve, not a static table, as the default comparison view, often layering a short preference qu…
+  - 2026-12-06 · field · +0 · Independent comparison and recommender sites for switches converge on the same tooling shape: a side-by-side compare view, a filterable spec table, and a force or travel graph, with at least one site…
 
 ### [ ] [score 4.2] `SMOKE_SAMPLE` nightly-breadth split was never wired — per-commit `pnpm e2e` already runs the full 1770-canonical-URL set every tick
 - kind: guard
@@ -149,6 +151,15 @@
 - score: 3.6 (impact × ease / 10)
 - evidence: tonight's `node scripts/pulse.mjs` (`candidates  8 pending, oldest 35d ago`); this file's own `## Pending` section (`- proposed: 2026-11-02, digest pass (nightly)` under the `[x]`-checked `quota.mjs` row at line 25; the oldest open row's `- proposed: 2026-11-09` under the `pendingSection()` candidate at line 42); `scripts/pulse.mjs`'s candidates block (`proposedDates = section.map(...).filter(Boolean).map(...).sort()`, no per-row checkbox scoping).
 - next: `/oversight` call per the meta-loop rail — a small, low-risk script edit to `pulse.mjs`'s candidates block once promoted; no schema change.
+
+### [ ] [score 6.0] Magnetic switches with adjustable actuation are displacing fixed-actuation switches in new releases
+- proposed: 2026-12-06 (research)
+- source signals: field (2026-12-06): Trade coverage and vendor rankings increasingly lead with magnetic switches offering adjustable actuation and fast-trigger behavior, a category with little presence a year earlier, while fixed-actuat…
+- rationale: Several independent trade sources describe the same direction for the same stated reason (adjustable actuation, lower latency), so catalog or comparison coverage that treats every switch as mechanically fixed-actuation risks missing a growing share of new releases.
+- proposed scope: switch catalog records and any coverage comparing switch actuation mechanics
+- estimated chunks: unknown until specced
+- conflicts: none known.
+- generator: research · filed 2026-12-06
 
 ## Considered (below threshold)
 
