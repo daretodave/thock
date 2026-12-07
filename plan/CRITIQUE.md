@@ -1,7 +1,8 @@
 # Critique log
 
-> Last pass: 2026-12-05T21:07:18Z at commit 9fa573ad
-> Pass count: 29
+> Last pass: 2026-12-07T11:02:10Z at commit 7abb3278
+> Pass count: 30
+> Pass 29 last pass: 2026-12-05T21:07:18Z at commit 9fa573ad
 > Pass 28 last pass: 2026-12-04T13:07:29Z at commit 1490ce68
 > Pass 27 last pass: 2026-12-02T23:55:33Z at commit a1b67c90
 > Pass 26 last pass: 2026-12-01T05:33:52Z at commit e20da212
@@ -10,12 +11,29 @@
 > Pass 23 last pass: 2026-11-27T17:16:18Z at commit 32425c04
 > Pass 22 last pass: 2026-11-25T14:30:33Z at commit 76b1b65e
 > Pass 21 last pass: 2026-11-22T07:49:30Z at commit 91d546f4
-> Pass 20 last pass: 2026-11-20T08:27:23Z at commit ed0de5df
 
 > External-observer feedback for thock. Populated by `/critique`,
 > drained by `/iterate`. See `skills/critique.md` for the contract.
 
 ## Pending
+
+### [MED] / — home hero's switch-tester diagram captions render at too-low contrast/size to read
+- pass: 30 (commit 7abb3278)
+- viewport: desktop
+- category: a11y
+- observation: `apps/web/public/hero-art/switch-testers-buying-guide.svg` bakes four informational captions directly into the SVG at low opacity and small font-size: the top kicker "SWITCH TESTERS: TRY BEFORE YOU BUY" (line 5, `font-size="11"`, `fill-opacity="0.4"`), the tray caption "SWITCH TESTER" (line 12, `font-size="12"`, `fill-opacity="0.22"`), the pointer label "the one you're testing" (line 69, `font-size="13"`, `opacity="0.65"`), and the bottom caption "ONE SWITCH PRESSED AT A TIME — THE REST STAY NEUTRAL" (line 72, `font-size="10"`, `fill-opacity="0.35"`). Unlike the ghost-echo stem motif elsewhere in the hero art (intentionally faint, `UI magic: keep`), these four strings carry information a reader is meant to actually read, and at render width they come in well under comfortable body-text size/contrast — the "SWITCH TESTER" tray caption at 0.22 opacity is effectively invisible.
+- evidence: `apps/web/public/hero-art/switch-testers-buying-guide.svg:5,12,69,72`; walk screenshot `url--desktop--home.png` (`.nexus/walk/2026-12-07T10-59-06-143Z/`, not committed — cite these lines for re-verification).
+- suggested fix: raise opacity and/or font-size on these four caption elements to the hero art's normal legible-caption treatment (compare the already-fixed epigraph case in `switch-break-in-myth.svg`, pass 21) — leave any purely decorative echo strokes elsewhere in the same file untouched.
+- source: walk
+
+### [LOW] /trends/tracker — the four summary cards omit the category dot the homepage Trending strip uses for the same taxonomy
+- pass: 30 (commit 7abb3278)
+- viewport: desktop
+- category: comprehension
+- observation: `TrackerSummaryCard` (`apps/web/src/components/tracker/TrackerSummaryCard.tsx:41-70`) renders only a kicker label and `row.name` — e.g. "BIGGEST RISER / Razer", "SLEEPER / Durock T1" — with no indication of which taxonomy (`switch` / `keycap` / `layout` / `vendor` / `brand`) the name belongs to, even though `TrendRow.category` (`packages/data/src/schemas/trend.ts:7`) already carries it. The homepage's `TrendingTile` (`apps/web/src/components/home/TrendingTile.tsx`) solves the identical problem with a small colored category dot (`CATEGORY_DOT` map, line 37) next to each row's name, so a first-time reader of the tracker page has no equivalent cue and has to infer from context whether "Razer" is a brand, "DCS Dolch / Molch" a keycap set, or "Durock T1" a switch.
+- evidence: `apps/web/src/components/tracker/TrackerSummaryCard.tsx:41-50` (no category rendering); `apps/web/src/components/home/TrendingTile.tsx:37,80-86` (the existing dot pattern); walk screenshot `url--desktop--trends-tracker.png` (`.nexus/walk/2026-12-07T10-59-06-143Z/`, not committed).
+- suggested fix: reuse `TrendingTile`'s `CATEGORY_DOT` map (or extract it to a shared helper) and render the same small dot beside `row.name` in `TrackerSummaryCard`, passing `row.category` through.
+- source: walk
 
 ### [MED] /group-buys — "GMK Just Beachy" card body claims a 5-vendor simultaneous buy but the attribution line credits only one
 - pass: 29 (commit 9fa573ad)
