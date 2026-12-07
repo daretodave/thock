@@ -1,0 +1,169 @@
+{
+  "isoWeek": "2026-W50",
+  "publishedAt": "2026-12-07T00:00:00.000Z",
+  "rows": [
+    {
+      "name": "Hall Effect/Rapid Trigger",
+      "category": "switch",
+      "direction": "up",
+      "score": 94,
+      "spark": [100, 95, 90, 93, 93, 92, 92, 94],
+      "articleSlug": "hall-effect-score-dips-wooting-ship-slips",
+      "note": "Razer's first Hall Effect board, the Reclusa Mini 65%, lists for a December Japan launch at a hot-swap, tri-mode spec, while Wooting's own 80HE+ October estimate remains unconfirmed as shipped."
+    },
+    {
+      "name": "Cherry MX2A",
+      "category": "switch",
+      "direction": "down",
+      "score": -25,
+      "spark": [-10, -12, -14, -15, -15, -15, -15, -25],
+      "articleSlug": "cherry-mx2a-revision",
+      "note": "No new MX2A colorways or fixes surfaced this week; coverage attention has drifted to Cherry's newer MX Illuma and MX Emerald Reef platform, leaving MX2A with only older XTRFY K5V2 reviews."
+    },
+    {
+      "name": "Cherry MX Illuma/Emerald Reef",
+      "category": "switch",
+      "direction": "up",
+      "score": 40,
+      "spark": [28, 34, 40],
+      "articleSlug": null,
+      "note": "Cherry's next-gen Illuma linear/tactile pair and the noise-dampened Emerald Reef tactile now ship in the MX Experience Box 2nd Edition; no enthusiast custom-board adoption confirmed yet."
+    },
+    {
+      "name": "TMR (Tunnel Magnetoresistance) switches",
+      "category": "switch",
+      "direction": "flat",
+      "score": 97,
+      "spark": [90, 92, 95, 97, 97, 98, 98, 97],
+      "articleSlug": "keychron-q16-he-8k-ceramic-tmr",
+      "note": "Keychron's V6 Ultra Hybrid 8K pre-order page still reads \"Est. shipping Dec 2026\"; early-unit reviews have landed but one flags a QC issue, the first independent scrutiny beyond Keychron's marketing."
+    },
+    {
+      "name": "Gateron Oil King",
+      "category": "switch",
+      "direction": "down",
+      "score": 48,
+      "spark": [60, 60, 59, 58, 58, 58, 55, 48],
+      "articleSlug": "gateron-oil-king-deep-dive",
+      "note": "Stock stays inconsistent: Keychron's 110-pack remains backordered while Kinetic Labs listings conflict in and out of stock across packs, with no restock date published by either retailer."
+    },
+    {
+      "name": "Durock T1",
+      "category": "switch",
+      "direction": "down",
+      "score": 20,
+      "spark": [35, 35, 34, 33, 33, 32, 35, 20],
+      "articleSlug": "durock-t1-deep-dive",
+      "note": "Sources now conflict on the \"Black Lotus\" naming: some list it as a separate linear, others as the T1 tactile colorway, and no vendor has published a drop date either way."
+    },
+    {
+      "name": "GMK Triggerkey",
+      "category": "keycap",
+      "direction": "up",
+      "score": 62,
+      "spark": [45, 53, 62],
+      "articleSlug": null,
+      "note": "GMK's lever-based, screw-adjustable keycap system keeps drawing reviews two months after its October launch, with reception split between \"gimmick\" and \"gimmick that works.\""
+    },
+    {
+      "name": "GMK CYL Zombie",
+      "category": "keycap",
+      "direction": "flat",
+      "score": 55,
+      "spark": [45, 40, 33, 48, 48, 48, 55, 55],
+      "articleSlug": "gmk-cyl-zombie-group-buy",
+      "note": "Last week's \"In Production, Q1 2027\" status from KBDfans could not be re-verified this round; treat the production timeline as still provisional pending a direct vendor-page check."
+    },
+    {
+      "name": "DCS Dolch / Molch",
+      "category": "keycap",
+      "direction": "down",
+      "score": 28,
+      "spark": [50, 50, 47, 48, 44, 41, 39, 28],
+      "articleSlug": "divinikey-dcs-dolch-group-buy",
+      "note": "Divinikey's Dolch preorder carried an October ship estimate that has now lapsed with no shipping confirmation found; the linked Molch estimate is unchanged at Q1 2027."
+    },
+    {
+      "name": "Split/Ergo layout",
+      "category": "layout",
+      "direction": "up",
+      "score": 96,
+      "spark": [100, 96, 93, 94, 94, 94, 94, 96],
+      "articleSlug": "split-ergo-cohort",
+      "note": "MoErgo's smaller Glove80-adjacent split board now lists in stock, adding a new SKU to the ergo lineup alongside the existing Golden Kiwi silent tactile option."
+    },
+    {
+      "name": "Alice layout",
+      "category": "layout",
+      "direction": "flat",
+      "score": 8,
+      "spark": [5, 5, 7, 8, 8, 8, 8, 8],
+      "articleSlug": "alice-layout-decline",
+      "note": "No new Alice-layout board surfaced this week; Divinikey's QK Alice Duo remains made-to-order and Keychron's existing Alice catalog is unchanged."
+    },
+    {
+      "name": "75% Layout",
+      "category": "layout",
+      "direction": "flat",
+      "score": 78,
+      "spark": [82, 80, 79, 78, 78, 78, 78, 78],
+      "articleSlug": "75-percent-default",
+      "note": "Year-end buying guides continue naming 75% boards their top pick, reaffirming the layout as the default enthusiast-adjacent form factor with no rival gaining ground."
+    },
+    {
+      "name": "CannonKeys",
+      "category": "vendor",
+      "direction": "flat",
+      "score": 37,
+      "spark": [55, 50, 46, 42, 40, 39, 37, 37],
+      "articleSlug": "cannonkeys-blaine-v2-se-group-buy",
+      "note": "CannonKeys' Blaine V2: SE add-ons page still shows a Q4 2026 ETA against a reseller's Q1 2027 quote; the unreconciled gap continues to drag vendor attention down."
+    },
+    {
+      "name": "Mode Designs",
+      "category": "vendor",
+      "direction": "down",
+      "score": 60,
+      "spark": [72, 70, 69, 68, 71, 75, 77, 60],
+      "articleSlug": "mode-lull-breaks-crown-mounting-encore",
+      "note": "Momentum is cooling off last week's high: the Crown Mounting System variant for the 2026 Encore has reportedly been shipping for months, but no fresh Mode Designs announcement landed this week."
+    },
+    {
+      "name": "Prototypist",
+      "category": "vendor",
+      "direction": "flat",
+      "score": 78,
+      "spark": [65, 66, 69, 71, 71, 72, 78, 78],
+      "articleSlug": "prototypist-vendor-spotlight",
+      "note": "No fresh vendor news surfaced this week; last week's demand signal (GMK CYL MONO closing on schedule, Base and HHKB kits sold out) carries forward unchanged."
+    },
+    {
+      "name": "Keychron",
+      "category": "brand",
+      "direction": "flat",
+      "score": 97,
+      "spark": [100, 97, 94, 96, 96, 97, 97, 97],
+      "articleSlug": "keychron-quiet-takeover",
+      "note": "V6 Ultra Hybrid 8K pre-order still reads \"Est. shipping Dec 2026\"; an early-unit review flagged a QC issue, the first independent scrutiny of the board beyond Keychron's own marketing."
+    },
+    {
+      "name": "Wooting",
+      "category": "brand",
+      "direction": "down",
+      "score": 90,
+      "spark": [92, 90, 87, 94, 94, 94, 93, 90],
+      "articleSlug": "wooting-80he-plus-shipping-update",
+      "note": "No batch update has followed September's explainer; the 80HE+ October ABS/module estimate remains unconfirmed as shipped, and Razer's new Hall Effect entry adds fresh competitive pressure."
+    },
+    {
+      "name": "Razer",
+      "category": "brand",
+      "direction": "up",
+      "score": 70,
+      "spark": [50, 60, 70],
+      "articleSlug": null,
+      "note": "Razer's first Hall Effect board, the Reclusa Mini 65%, is set for a Japan launch this month with hot-swap, tri-mode, and third-party magnetic switch support — a new entrant in HE's crowded field."
+    }
+  ],
+  "updatedAt": "2026-12-07T01:50:00.000Z"
+}

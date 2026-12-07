@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "slug": "switch-testers-buying-guide",
+      "readTime": 10,
+      "frontmatter": {
+        "title": "Switch testers: a buying guide",
+        "lede": "A full set of switches is a bet placed sight-unseen on a feel and a sound. A tester is how a buyer gets to place a smaller bet first — but 'buy a tester' is actually five or six separate decisions, and most buyers only make the first one.",
+        "pillar": "guides",
+        "author": "thock"
+      }
+    },
+    {
       "slug": "gmk-cyl-zombie-production-status",
       "readTime": 6,
       "frontmatter": {
@@ -11829,7 +11839,305 @@
           "articleSlug": null
         }
       ]
+    },
+    {
+      "isoWeek": "2026-W50",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T01:50:00.000Z",
+      "rows": [
+        {
+          "name": "Hall Effect/Rapid Trigger",
+          "category": "switch",
+          "direction": "up",
+          "score": 94,
+          "spark": [
+            100,
+            95,
+            90,
+            93,
+            93,
+            92,
+            92,
+            94
+          ],
+          "articleSlug": "hall-effect-score-dips-wooting-ship-slips"
+        },
+        {
+          "name": "Cherry MX2A",
+          "category": "switch",
+          "direction": "down",
+          "score": -25,
+          "spark": [
+            -10,
+            -12,
+            -14,
+            -15,
+            -15,
+            -15,
+            -15,
+            -25
+          ],
+          "articleSlug": "cherry-mx2a-revision"
+        },
+        {
+          "name": "Cherry MX Illuma/Emerald Reef",
+          "category": "switch",
+          "direction": "up",
+          "score": 40,
+          "spark": [
+            28,
+            34,
+            40
+          ],
+          "articleSlug": null
+        },
+        {
+          "name": "TMR (Tunnel Magnetoresistance) switches",
+          "category": "switch",
+          "direction": "flat",
+          "score": 97,
+          "spark": [
+            90,
+            92,
+            95,
+            97,
+            97,
+            98,
+            98,
+            97
+          ],
+          "articleSlug": "keychron-q16-he-8k-ceramic-tmr"
+        },
+        {
+          "name": "Gateron Oil King",
+          "category": "switch",
+          "direction": "down",
+          "score": 48,
+          "spark": [
+            60,
+            60,
+            59,
+            58,
+            58,
+            58,
+            55,
+            48
+          ],
+          "articleSlug": "gateron-oil-king-deep-dive"
+        },
+        {
+          "name": "Durock T1",
+          "category": "switch",
+          "direction": "down",
+          "score": 20,
+          "spark": [
+            35,
+            35,
+            34,
+            33,
+            33,
+            32,
+            35,
+            20
+          ],
+          "articleSlug": "durock-t1-deep-dive"
+        },
+        {
+          "name": "GMK Triggerkey",
+          "category": "keycap",
+          "direction": "up",
+          "score": 62,
+          "spark": [
+            45,
+            53,
+            62
+          ],
+          "articleSlug": null
+        },
+        {
+          "name": "GMK CYL Zombie",
+          "category": "keycap",
+          "direction": "flat",
+          "score": 55,
+          "spark": [
+            45,
+            40,
+            33,
+            48,
+            48,
+            48,
+            55,
+            55
+          ],
+          "articleSlug": "gmk-cyl-zombie-group-buy"
+        },
+        {
+          "name": "DCS Dolch / Molch",
+          "category": "keycap",
+          "direction": "down",
+          "score": 28,
+          "spark": [
+            50,
+            50,
+            47,
+            48,
+            44,
+            41,
+            39,
+            28
+          ],
+          "articleSlug": "divinikey-dcs-dolch-group-buy"
+        },
+        {
+          "name": "Split/Ergo layout",
+          "category": "layout",
+          "direction": "up",
+          "score": 96,
+          "spark": [
+            100,
+            96,
+            93,
+            94,
+            94,
+            94,
+            94,
+            96
+          ],
+          "articleSlug": "split-ergo-cohort"
+        },
+        {
+          "name": "Alice layout",
+          "category": "layout",
+          "direction": "flat",
+          "score": 8,
+          "spark": [
+            5,
+            5,
+            7,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "articleSlug": "alice-layout-decline"
+        },
+        {
+          "name": "75% Layout",
+          "category": "layout",
+          "direction": "flat",
+          "score": 78,
+          "spark": [
+            82,
+            80,
+            79,
+            78,
+            78,
+            78,
+            78,
+            78
+          ],
+          "articleSlug": "75-percent-default"
+        },
+        {
+          "name": "CannonKeys",
+          "category": "vendor",
+          "direction": "flat",
+          "score": 37,
+          "spark": [
+            55,
+            50,
+            46,
+            42,
+            40,
+            39,
+            37,
+            37
+          ],
+          "articleSlug": "cannonkeys-blaine-v2-se-group-buy"
+        },
+        {
+          "name": "Mode Designs",
+          "category": "vendor",
+          "direction": "down",
+          "score": 60,
+          "spark": [
+            72,
+            70,
+            69,
+            68,
+            71,
+            75,
+            77,
+            60
+          ],
+          "articleSlug": "mode-lull-breaks-crown-mounting-encore"
+        },
+        {
+          "name": "Prototypist",
+          "category": "vendor",
+          "direction": "flat",
+          "score": 78,
+          "spark": [
+            65,
+            66,
+            69,
+            71,
+            71,
+            72,
+            78,
+            78
+          ],
+          "articleSlug": "prototypist-vendor-spotlight"
+        },
+        {
+          "name": "Keychron",
+          "category": "brand",
+          "direction": "flat",
+          "score": 97,
+          "spark": [
+            100,
+            97,
+            94,
+            96,
+            96,
+            97,
+            97,
+            97
+          ],
+          "articleSlug": "keychron-quiet-takeover"
+        },
+        {
+          "name": "Wooting",
+          "category": "brand",
+          "direction": "down",
+          "score": 90,
+          "spark": [
+            92,
+            90,
+            87,
+            94,
+            94,
+            94,
+            93,
+            90
+          ],
+          "articleSlug": "wooting-80he-plus-shipping-update"
+        },
+        {
+          "name": "Razer",
+          "category": "brand",
+          "direction": "up",
+          "score": 70,
+          "spark": [
+            50,
+            60,
+            70
+          ],
+          "articleSlug": null
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-06T03:00:07.062Z"
+  "generatedAt": "2026-12-07T02:02:20.675Z"
 }

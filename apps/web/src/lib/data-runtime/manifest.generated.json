@@ -11300,9 +11300,369 @@
         }
       ],
       "updatedAt": "2026-11-30T04:20:00.000Z"
+    },
+    {
+      "isoWeek": "2026-W50",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "rows": [
+        {
+          "name": "Hall Effect/Rapid Trigger",
+          "category": "switch",
+          "direction": "up",
+          "score": 94,
+          "spark": [
+            100,
+            95,
+            90,
+            93,
+            93,
+            92,
+            92,
+            94
+          ],
+          "articleSlug": "hall-effect-score-dips-wooting-ship-slips",
+          "note": "Razer's first Hall Effect board, the Reclusa Mini 65%, lists for a December Japan launch at a hot-swap, tri-mode spec, while Wooting's own 80HE+ October estimate remains unconfirmed as shipped."
+        },
+        {
+          "name": "Cherry MX2A",
+          "category": "switch",
+          "direction": "down",
+          "score": -25,
+          "spark": [
+            -10,
+            -12,
+            -14,
+            -15,
+            -15,
+            -15,
+            -15,
+            -25
+          ],
+          "articleSlug": "cherry-mx2a-revision",
+          "note": "No new MX2A colorways or fixes surfaced this week; coverage attention has drifted to Cherry's newer MX Illuma and MX Emerald Reef platform, leaving MX2A with only older XTRFY K5V2 reviews."
+        },
+        {
+          "name": "Cherry MX Illuma/Emerald Reef",
+          "category": "switch",
+          "direction": "up",
+          "score": 40,
+          "spark": [
+            28,
+            34,
+            40
+          ],
+          "articleSlug": null,
+          "note": "Cherry's next-gen Illuma linear/tactile pair and the noise-dampened Emerald Reef tactile now ship in the MX Experience Box 2nd Edition; no enthusiast custom-board adoption confirmed yet."
+        },
+        {
+          "name": "TMR (Tunnel Magnetoresistance) switches",
+          "category": "switch",
+          "direction": "flat",
+          "score": 97,
+          "spark": [
+            90,
+            92,
+            95,
+            97,
+            97,
+            98,
+            98,
+            97
+          ],
+          "articleSlug": "keychron-q16-he-8k-ceramic-tmr",
+          "note": "Keychron's V6 Ultra Hybrid 8K pre-order page still reads \"Est. shipping Dec 2026\"; early-unit reviews have landed but one flags a QC issue, the first independent scrutiny beyond Keychron's marketing."
+        },
+        {
+          "name": "Gateron Oil King",
+          "category": "switch",
+          "direction": "down",
+          "score": 48,
+          "spark": [
+            60,
+            60,
+            59,
+            58,
+            58,
+            58,
+            55,
+            48
+          ],
+          "articleSlug": "gateron-oil-king-deep-dive",
+          "note": "Stock stays inconsistent: Keychron's 110-pack remains backordered while Kinetic Labs listings conflict in and out of stock across packs, with no restock date published by either retailer."
+        },
+        {
+          "name": "Durock T1",
+          "category": "switch",
+          "direction": "down",
+          "score": 20,
+          "spark": [
+            35,
+            35,
+            34,
+            33,
+            33,
+            32,
+            35,
+            20
+          ],
+          "articleSlug": "durock-t1-deep-dive",
+          "note": "Sources now conflict on the \"Black Lotus\" naming: some list it as a separate linear, others as the T1 tactile colorway, and no vendor has published a drop date either way."
+        },
+        {
+          "name": "GMK Triggerkey",
+          "category": "keycap",
+          "direction": "up",
+          "score": 62,
+          "spark": [
+            45,
+            53,
+            62
+          ],
+          "articleSlug": null,
+          "note": "GMK's lever-based, screw-adjustable keycap system keeps drawing reviews two months after its October launch, with reception split between \"gimmick\" and \"gimmick that works.\""
+        },
+        {
+          "name": "GMK CYL Zombie",
+          "category": "keycap",
+          "direction": "flat",
+          "score": 55,
+          "spark": [
+            45,
+            40,
+            33,
+            48,
+            48,
+            48,
+            55,
+            55
+          ],
+          "articleSlug": "gmk-cyl-zombie-group-buy",
+          "note": "Last week's \"In Production, Q1 2027\" status from KBDfans could not be re-verified this round; treat the production timeline as still provisional pending a direct vendor-page check."
+        },
+        {
+          "name": "DCS Dolch / Molch",
+          "category": "keycap",
+          "direction": "down",
+          "score": 28,
+          "spark": [
+            50,
+            50,
+            47,
+            48,
+            44,
+            41,
+            39,
+            28
+          ],
+          "articleSlug": "divinikey-dcs-dolch-group-buy",
+          "note": "Divinikey's Dolch preorder carried an October ship estimate that has now lapsed with no shipping confirmation found; the linked Molch estimate is unchanged at Q1 2027."
+        },
+        {
+          "name": "Split/Ergo layout",
+          "category": "layout",
+          "direction": "up",
+          "score": 96,
+          "spark": [
+            100,
+            96,
+            93,
+            94,
+            94,
+            94,
+            94,
+            96
+          ],
+          "articleSlug": "split-ergo-cohort",
+          "note": "MoErgo's smaller Glove80-adjacent split board now lists in stock, adding a new SKU to the ergo lineup alongside the existing Golden Kiwi silent tactile option."
+        },
+        {
+          "name": "Alice layout",
+          "category": "layout",
+          "direction": "flat",
+          "score": 8,
+          "spark": [
+            5,
+            5,
+            7,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "articleSlug": "alice-layout-decline",
+          "note": "No new Alice-layout board surfaced this week; Divinikey's QK Alice Duo remains made-to-order and Keychron's existing Alice catalog is unchanged."
+        },
+        {
+          "name": "75% Layout",
+          "category": "layout",
+          "direction": "flat",
+          "score": 78,
+          "spark": [
+            82,
+            80,
+            79,
+            78,
+            78,
+            78,
+            78,
+            78
+          ],
+          "articleSlug": "75-percent-default",
+          "note": "Year-end buying guides continue naming 75% boards their top pick, reaffirming the layout as the default enthusiast-adjacent form factor with no rival gaining ground."
+        },
+        {
+          "name": "CannonKeys",
+          "category": "vendor",
+          "direction": "flat",
+          "score": 37,
+          "spark": [
+            55,
+            50,
+            46,
+            42,
+            40,
+            39,
+            37,
+            37
+          ],
+          "articleSlug": "cannonkeys-blaine-v2-se-group-buy",
+          "note": "CannonKeys' Blaine V2: SE add-ons page still shows a Q4 2026 ETA against a reseller's Q1 2027 quote; the unreconciled gap continues to drag vendor attention down."
+        },
+        {
+          "name": "Mode Designs",
+          "category": "vendor",
+          "direction": "down",
+          "score": 60,
+          "spark": [
+            72,
+            70,
+            69,
+            68,
+            71,
+            75,
+            77,
+            60
+          ],
+          "articleSlug": "mode-lull-breaks-crown-mounting-encore",
+          "note": "Momentum is cooling off last week's high: the Crown Mounting System variant for the 2026 Encore has reportedly been shipping for months, but no fresh Mode Designs announcement landed this week."
+        },
+        {
+          "name": "Prototypist",
+          "category": "vendor",
+          "direction": "flat",
+          "score": 78,
+          "spark": [
+            65,
+            66,
+            69,
+            71,
+            71,
+            72,
+            78,
+            78
+          ],
+          "articleSlug": "prototypist-vendor-spotlight",
+          "note": "No fresh vendor news surfaced this week; last week's demand signal (GMK CYL MONO closing on schedule, Base and HHKB kits sold out) carries forward unchanged."
+        },
+        {
+          "name": "Keychron",
+          "category": "brand",
+          "direction": "flat",
+          "score": 97,
+          "spark": [
+            100,
+            97,
+            94,
+            96,
+            96,
+            97,
+            97,
+            97
+          ],
+          "articleSlug": "keychron-quiet-takeover",
+          "note": "V6 Ultra Hybrid 8K pre-order still reads \"Est. shipping Dec 2026\"; an early-unit review flagged a QC issue, the first independent scrutiny of the board beyond Keychron's own marketing."
+        },
+        {
+          "name": "Wooting",
+          "category": "brand",
+          "direction": "down",
+          "score": 90,
+          "spark": [
+            92,
+            90,
+            87,
+            94,
+            94,
+            94,
+            93,
+            90
+          ],
+          "articleSlug": "wooting-80he-plus-shipping-update",
+          "note": "No batch update has followed September's explainer; the 80HE+ October ABS/module estimate remains unconfirmed as shipped, and Razer's new Hall Effect entry adds fresh competitive pressure."
+        },
+        {
+          "name": "Razer",
+          "category": "brand",
+          "direction": "up",
+          "score": 70,
+          "spark": [
+            50,
+            60,
+            70
+          ],
+          "articleSlug": null,
+          "note": "Razer's first Hall Effect board, the Reclusa Mini 65%, is set for a Japan launch this month with hot-swap, tri-mode, and third-party magnetic switch support — a new entrant in HE's crowded field."
+        }
+      ],
+      "updatedAt": "2026-12-07T01:50:00.000Z"
     }
   ],
   "articles": [
+    {
+      "slug": "switch-testers-buying-guide",
+      "frontmatter": {
+        "slug": "switch-testers-buying-guide",
+        "title": "Switch testers: a buying guide",
+        "lede": "A full set of switches is a bet placed sight-unseen on a feel and a sound. A tester is how a buyer gets to place a smaller bet first — but 'buy a tester' is actually five or six separate decisions, and most buyers only make the first one.",
+        "description": null,
+        "author": "thock",
+        "pillar": "guides",
+        "tags": [
+          "switches",
+          "beginner",
+          "hot-swap",
+          "pcb"
+        ],
+        "publishedAt": "2026-12-03T14:00:00.000Z",
+        "updatedAt": "2026-12-03T14:00:00.000Z",
+        "heroImage": "/hero-art/switch-testers-buying-guide.svg",
+        "heroImageAlt": "A six-switch tester tray drawn in warm-grey line stroke, with the switch near the center picked out in a muted-terracotta splash, a focal dot at its actuation point, a downward press-motion chevron above it, and a dashed leader captioned 'the one you're testing.'",
+        "featured": false,
+        "popularityScore": 0,
+        "guideSection": "switches",
+        "mentionedParts": [
+          {
+            "id": "oil-king",
+            "kind": "switch",
+            "slug": "gateron-oil-king"
+          },
+          {
+            "id": "t1",
+            "kind": "switch",
+            "slug": "durock-t1"
+          },
+          {
+            "id": "box-white",
+            "kind": "switch",
+            "slug": "kailh-box-white"
+          }
+        ]
+      },
+      "body": "\nA set of forty-five to a hundred and ten switches, bought on the strength of a product photo and a few lines of marketing copy, is the single most common way a first keyboard build goes wrong. The switch is the part a buyer interacts with on every keystroke, and it is also the part most commonly bought without ever touching one. A tester exists to close that gap before the money is spent — but \"buy a tester\" is not one decision. It is five or six smaller ones, stacked in a specific order, and getting them wrong produces a tester that sits on a desk being useless in a new way: accurate about nothing that matters for the build actually being planned.\n\nThis guide walks through those decisions in the order they should be made, and closes with a checklist for the final purchase.\n\n## Acrylic block vs. a hot-swappable tester you can actually type on\n\nThe two physical formats sold as \"switch testers\" are not interchangeable, and the difference is not cosmetic.\n\n<InlineViz\n  src=\"/article-viz/switch-testers-buying-guide/format-cross-section.svg\"\n  alt=\"Side-by-side cross-section comparing two switch tester formats. The left panel shows an acrylic block tester: switches friction-fit into drilled holes in a solid block, with no PCB, no wiring, and a label reading press-only, cannot be typed on. The right panel shows a hot-swap PCB tester: switches seated in hot-swap sockets on a small circuit board with keycaps mounted on top and a USB-C connector at the edge, labeled can be typed on, replicates keycap and PCB-plate feel.\"\n  caption=\"Same nine switches, two very different kinds of information.\"\n  accent=\"amber\"\n/>\n\nThe far more common format is a solid acrylic or plastic block with a row of holes drilled through it, each sized to grip a switch's housing by friction. There is no PCB, no wiring, and nothing for the switch's legs to plug into — it just sits in the hole, held by the clamp of the plastic around its shell. Pressing it tells a buyer about actuation force and the general shape of the travel curve, and nothing else. It cannot be typed on, because there is no keycap and no circuit to register a keystroke, and there is no plate or PCB underneath to resonate — which matters, because switch sound comes from the housing's collision with whatever it's mounted to, not from the housing alone. An acrylic block reproduces half of that system and skips the other half entirely, which is why a switch that sounds clacky and hollow in a block can sound deep and controlled once seated in an actual board, and the reverse happens just as often.\n\nThe less common, more useful format is a small hot-swappable PCB with real sockets, usually nine to eighteen positions, sold with keycaps and sometimes a thin plate. This kind can be typed on — the switches register keystrokes over USB, so a buyer can type a sentence on each one and feel actuation point, bottom-out, and reset in sequence rather than one isolated press at a time. It still will not replicate a full-size case's acoustics, since the tester's PCB has nowhere near the mass or the internal volume of a real board, but it gets meaningfully closer: plate-mounted switch sound and the feel of releasing a key under a keycap rather than a bare stem are both things an acrylic block cannot show at all.\n\n<Callout type=\"note\" title=\"Read the listing photo carefully\">\n  Vendors are not always precise about which format they're selling, and product photos of acrylic blocks and hot-swap PCB testers can look similar from a thumbnail. Look for sockets and a USB connector in the listing images, or a line in the description confirming hot-swap wiring, before assuming a tester can be typed on.\n</Callout>\n\n## Themed vs. mixed-brand testers\n\nThe second decision is what the tester is organized around. A themed tester groups switches by a single axis — usually one brand's full lineup, or one family (all tactile, all linear) pulled from several brands. A mixed-brand tester instead curates a spread deliberately meant to span force, sound, and feel as widely as possible in one block, often pulling from Cherry, Gateron, Kailh, and smaller boutique makers side by side.\n\nThemed-by-brand testers answer a narrower question well: \"which Gateron am I going to buy.\" That is a legitimate question once a buyer already knows they want a linear switch and has already narrowed the field to one manufacturer's catalog, because a single-brand tester holds housing material and stem geometry roughly constant and isolates spring weight and factory lube as the variables. It answers almost nothing about whether linear is the right family in the first place, because the whole block is making the same kind of argument.\n\nA mixed-brand tester answers the broader question first: linear, tactile, or clicky, and roughly how heavy. That is the right question for a first tester, because the biggest source of buyer's remorse is not picking the wrong brand within a family — it's picking the wrong family. A buyer who has never felt a pronounced tactile bump like the one on the <PartReference id=\"t1\" /> next to a smooth, bump-free linear like the <PartReference id=\"oil-king\" /> is not yet equipped to care about brand. Buy mixed-brand first; buy a themed, single-brand tester second, once the family question is already settled and the remaining decision is which specific switch to order in bulk.\n\n## How many switches is enough\n\nTester size scales from small keychain blocks with as few as four or five switches up to catalog-spanning blocks with thirty-six or more.\n\n<InlineViz\n  src=\"/article-viz/switch-testers-buying-guide/size-breakdown-strip.svg\"\n  alt=\"A horizontal strip of three tester-size glyphs. The first, smallest glyph shows roughly four to nine switch dots, labeled keychain or pocket tester, good for a quick family check. The second, medium glyph shows roughly twelve to eighteen switch dots, labeled standard desk tester, good for narrowing within a family. The third, largest glyph shows thirty-six or more switch dots in a dense grid, labeled catalog-spanning tester, good for comparing specific named switches before a bulk order.\"\n  caption=\"Bigger is not automatically better — it's a different question being asked.\"\n  accent=\"amber\"\n/>\n\nA four-to-nine-switch keychain tester answers the linear/tactile/clicky question and roughly nothing else; its main value is being cheap and small enough to carry around or hand to a friend. A twelve-to-eighteen-switch block, the most common size sold by vendors as their house tester, is usually the sweet spot for a first real purchase — enough range to cover multiple weights and at least two families without becoming an oversized paperweight. Thirty-six-switch and larger catalog blocks exist mainly for buyers who already know their family and weight preference and are choosing between several specific named switches before a bulk order; buying one as a first tester is usually overkill, since most of the block will be switches the buyer has no reason to compare yet.\n\nThe practical rule: match tester size to the question actually being asked. A buyer who doesn't yet know their family needs breadth, not switch count — a well-chosen twelve-switch mixed block beats a thirty-six-switch block that happens to be heavy on brands within a single family.\n\n## Lubed or stock\n\nMost testers ship with factory-lubed switches, because that's the condition the switch would arrive in if bought loose in bulk, and a tester's whole purpose is to preview that real-world condition. This is correct for most buyers' purposes: the question a tester is answering is \"what will this switch feel and sound like out of the bag,\" not \"what is this switch's theoretical best case after modification.\"\n\nThe gap shows up for buyers who already plan to lube, film, or otherwise mod every switch before building. For that buyer, a stock-only tester understates how good the eventual board will feel, and a lubed tester may not match the specific lube and film combination they intend to use at all. There is no tester format that solves this cleanly — a buyer planning to mod is, by definition, testing an intermediate state rather than the final one. The practical move is to treat the tester as a filter on spring weight and stem geometry, which modding does not change, rather than a preview of final sound, which modding changes substantially. [Lubing switches](/article/lubing-switches-guide) and [switch films](/article/switch-films-worth-it) both move a switch's sound and feel further than most buyers expect; a tester's job ends at the stock comparison.\n\n## Vendor-house tester vs. third-party kit\n\nA vendor-house tester is built and sold by the same company selling the switches in it — Gateron selling a Gateron tester, Kailh selling a Kailh tester. A third-party tester is assembled by a retailer or community group and deliberately mixes switches across brands into one block, sometimes themed around a specific comparison (all switches around a given actuation weight, or all switches reviewers commonly cite as a given brand's closest match to a discontinued favorite).\n\nVendor-house testers are reliably in-stock, cheap relative to the number of switches included, and reliably narrow — they exist to sell more of one brand's catalog, not to help a buyer compare against competitors. Third-party testers cost more per switch, since someone had to source switches across several vendors and assemble the block by hand, but they answer the question a single-brand tester structurally cannot: how does this brand's tactile bump compare to that one's. A clicky switch like the <PartReference id=\"box-white\" /> sitting next to a Cherry-style click mechanism in the same block is a comparison a vendor-house tester will never offer, by its nature.\n\nNeither format is wrong. A buyer who already favors one brand and wants to pick a weight within it is well served by that brand's own tester. A buyer still deciding between brands needs the third-party kit, or needs to buy two or three single-brand testers and do the comparison by hand.\n\n## When to skip the tester entirely\n\nA tester is not mandatory in every case, and treating it as a universal first step wastes money for some buyers.\n\n<InlineViz\n  src=\"/article-viz/switch-testers-buying-guide/skip-decision-map.svg\"\n  alt=\"A do/don't map split into two columns. The left column, marked in the amber splash color under a heading reading skipping is fine, lists three cases: reordering a switch already used on a previous build, relying on detailed reviews that compare the target switch to one already felt, and a budget that cannot absorb a tester on top of the switch order. The right column, marked in a caution red under a heading reading don't skip, lists one case: assuming a preference with no prior switch experience to base it on.\"\n  caption=\"Three legitimate reasons to skip, and one that only feels like one.\"\n  accent=\"amber\"\n/>\n\nSkipping is reasonable when the buyer is replacing a switch they've already used and know well — reordering for a second build isn't a discovery problem. It's also reasonable when the buyer is chasing a specific, well-documented switch that reviewers have already characterized against switches the buyer has felt before; two or three detailed reviews that compare the target switch to a known reference point can substitute for a hands-on test, with the caveat that reviewer hands and the buyer's own hands don't always agree on force perception. And it's reasonable when the budget genuinely can't absorb a tester on top of the switch order — a buyer on a tight budget isn't wrong to accept more risk on switch choice in exchange for spending that money on the switches themselves.\n\nWhat's not reasonable is skipping a tester because the buyer assumes they already know what they'll like, with no prior switch experience to base that on. That assumption is exactly the one a tester is built to check.\n\n## The checklist\n\n- Pick the format first: acrylic block for a quick force-and-feel check, hot-swap PCB tester if typing feel and plate-mounted sound matter to the purchase.\n- Pick mixed-brand for a first tester if the family (linear, tactile, clicky) isn't settled yet; save single-brand, themed testers for narrowing within a family already chosen.\n- Match the switch count to the actual question — a twelve-to-eighteen-switch block covers most first-purchase needs; thirty-six-plus is for comparing specific named switches before a bulk order, not for discovering a family.\n- Expect factory-lubed condition in most testers, and treat lubing or filming plans as a separate axis the tester can't preview.\n- Confirm hot-swap sockets and a USB connection in the listing before assuming a tester can be typed on — acrylic blocks and hot-swap PCB testers can look alike in a thumbnail photo.\n- Skip the tester only when replacing a known switch, relying on detailed reviews against a switch already felt, or working with a budget that can't absorb the extra cost — not on an untested hunch.\n\n## What to watch\n\nHot-swappable PCB testers remain the smaller, pricier slice of the tester market relative to acrylic blocks, and that gap is the one most worth watching: as more vendors ship their house testers on real sockets rather than drilled acrylic, the format gets closer to answering the question buyers actually have, which is not \"how much force does this take\" but \"what will this sound like under my fingers in a real board.\" Until that shift finishes, the acrylic block stays the cheaper, blunter tool, and the buyer's job is knowing which of the two questions they're actually asking before they order one.\n",
+      "readTime": 10,
+      "filePath": "apps/web/src/content/articles/switch-testers-buying-guide.mdx"
+    },
     {
       "slug": "gmk-cyl-zombie-production-status",
       "frontmatter": {
@@ -17141,5 +17501,5 @@
       "category": "misc"
     }
   ],
-  "generatedAt": "2026-12-06T03:00:07.062Z"
+  "generatedAt": "2026-12-07T02:02:20.675Z"
 }
