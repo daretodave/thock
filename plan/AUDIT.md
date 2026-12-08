@@ -29,6 +29,14 @@
 - next: /triage routes it (a bug goes to /bug); reference #1103 in the commit body.
 - generator: issue-age · filed 2026-11-30
 
+### [loop] [HIGH] motion stalled in 2026-W49: 6 shipped against a 4-week baseline of 16.25
+- category: loop
+- impact: 8
+- ease: 5
+- evidence: node scripts/pulse.mjs --motion: shipped 6 / baseline 16.25 · 2026-W49 against 2026-W45..2026-W48 (0 so far in 2026-W50); floor 8.13 · stalled (6 is under 50% of the baseline).
+- next: /iterate: find what keeps the loop from shipping (no ready chunk, a silted candidates queue, a lock with no fallback) and move it: build the top Pending row, ask /oversight to promote a candidate, or name the plan/bearings.md lever (Motion floor, stall_action, Promote) to retune.
+- generator: motion · filed 2026-12-08
+
 ## Drained findings (kept for audit-trail; do not re-open)
 
 ### [x] [external-issue] [user-issue #1084] [HIGH] "Cloud march failed: 2026-11-17 — verify gate blocked by Next.js agent-upgrade security nudge" open past the 24h SLA — closed this tick, already fixed by 03f0cf4e
