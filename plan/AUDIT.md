@@ -2545,7 +2545,7 @@
 - lastContentCommitAt: 2026-12-06
 - action: bump updatedAt in switch-testers-buying-guide.mdx's frontmatter to 2026-12-06 (or later)
 
-### [HOT PURSUIT] [content-gap] [7] ideas pillar — 1 of ≥2 articles in last 30d
+### [x] [HOT PURSUIT] [content-gap] [7] ideas pillar — 1 of ≥2 articles in last 30d — addressed in a60f8185, closes #1114
 - category: content-gaps
 - impact: 7 (Rule 1 sliding window — hot-pursuit)
 - ease: 5 (one new article per tick via /ship-content)
@@ -2557,3 +2557,69 @@
 - next: /ship-content → ideas pillar article
 - issue: #1114
 > Filed 2026-12-08 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
+
+### [ ] [cross-links] [4.5] clip-mod-vs-band-aid-mod ↔ brass-weight-mod — no prose cross-link (same pillar, ≥2 shared tags: modding, acoustic)
+- category: cross-links
+- filed: 2026-12-08 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: modding, acoustic
+- article-a: apps/web/src/content/articles/clip-mod-vs-band-aid-mod.mdx
+- article-b: apps/web/src/content/articles/brass-weight-mod.mdx
+- action: add [brass-weight-mod](/article/brass-weight-mod) to clip-mod-vs-band-aid-mod body, or vice versa
+
+### [ ] [cross-links] [4.5] clip-mod-vs-band-aid-mod ↔ gasket-mount-reality — no prose cross-link (same pillar, ≥2 shared tags: modding, acoustic)
+- category: cross-links
+- filed: 2026-12-08 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: modding, acoustic
+- article-a: apps/web/src/content/articles/clip-mod-vs-band-aid-mod.mdx
+- article-b: apps/web/src/content/articles/gasket-mount-reality.mdx
+- action: add [gasket-mount-reality](/article/gasket-mount-reality) to clip-mod-vs-band-aid-mod body, or vice versa
+
+### [ ] [cross-links] [4.5] clip-mod-vs-band-aid-mod ↔ holee-mod-explained — no prose cross-link (same pillar, ≥2 shared tags: modding, acoustic)
+- category: cross-links
+- filed: 2026-12-08 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: modding, acoustic
+- article-a: apps/web/src/content/articles/clip-mod-vs-band-aid-mod.mdx
+- article-b: apps/web/src/content/articles/holee-mod-explained.mdx
+- action: add [holee-mod-explained](/article/holee-mod-explained) to clip-mod-vs-band-aid-mod body, or vice versa
+
+### [ ] [cross-links] [4.5] clip-mod-vs-band-aid-mod ↔ o-ring-mod — no prose cross-link (same pillar, ≥2 shared tags: modding, acoustic)
+- category: cross-links
+- filed: 2026-12-08 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: modding, acoustic
+- article-a: apps/web/src/content/articles/clip-mod-vs-band-aid-mod.mdx
+- article-b: apps/web/src/content/articles/o-ring-mod.mdx
+- action: add [o-ring-mod](/article/o-ring-mod) to clip-mod-vs-band-aid-mod body, or vice versa
+
+### [ ] [cross-links] [4.5] clip-mod-vs-band-aid-mod ↔ pe-foam-mod — no prose cross-link (same pillar, ≥2 shared tags: modding, acoustic)
+- category: cross-links
+- filed: 2026-12-08 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: modding, acoustic
+- article-a: apps/web/src/content/articles/clip-mod-vs-band-aid-mod.mdx
+- article-b: apps/web/src/content/articles/pe-foam-mod.mdx
+- action: add [pe-foam-mod](/article/pe-foam-mod) to clip-mod-vs-band-aid-mod body, or vice versa
+
+### [ ] [cross-links] [4.5] clip-mod-vs-band-aid-mod ↔ tape-mod — no prose cross-link (same pillar, ≥2 shared tags: modding, acoustic)
+- category: cross-links
+- filed: 2026-12-08 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: modding, acoustic
+- article-a: apps/web/src/content/articles/clip-mod-vs-band-aid-mod.mdx
+- article-b: apps/web/src/content/articles/tape-mod.mdx
+- action: add [tape-mod](/article/tape-mod) to clip-mod-vs-band-aid-mod body, or vice versa
