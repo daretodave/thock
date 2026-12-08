@@ -1,0 +1,24 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-08T00:00:00.000Z",
+  "commit": "e8d7247aa60e8b33084bd7249353ce90968b93d1",
+  "kind": "inline-viz",
+  "article_slug": "clip-mod-vs-band-aid-mod",
+  "article_pillar": "ideas",
+  "section_anchor": "when-to-use-both-and-when-to-use-neither",
+  "brief_summary": "Two-column decision ladder comparing the clip mod and the band-aid mod across three shared rows — symptom, fix, and risk. Left column (clip mod): mid-stroke tick or ping; removes wire play at the housing; risk of binding or row inconsistency (dashed caution border). Right column (band-aid mod): sharp click at bottom-out; adds damping at the PCB contact; risk of mushy feel or adhesive wear over time (dashed caution border).",
+  "target": "apps/web/public/article-viz/clip-mod-vs-band-aid-mod/decision-ladder.svg",
+  "splash_color": { "name": "coral", "oklch": "oklch(0.68 0.165 28)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader"],
+  "data_sources": [
+    "clip-mod-vs-band-aid-mod.mdx § 'Diagnosing which one you actually have' — 'A tick or ping that happens partway down, before the switch bottoms out ... points to wire play at the housing interface ... A single sharp click that coincides exactly with bottom-out ... points to a hard contact point absorbing no energy'",
+    "clip-mod-vs-band-aid-mod.mdx § 'The clip mod: what it costs you' — 'a slightly over-tight clip can feel fine on a light press and bind only under a fast, hard one ... a clip that solves the tick cleanly on one key can introduce a faint drag on another'",
+    "clip-mod-vs-band-aid-mod.mdx § 'The band-aid mod: what it costs you' — 'a patch that is too thick ... can turn a crisp bottom-out into a mushy, cushioned one ... the fabric can compress permanently flat over time, and the adhesive can lose grip'"
+  ],
+  "outputs": ["apps/web/public/article-viz/clip-mod-vs-band-aid-mod/decision-ladder.svg"],
+  "warnings": []
+}

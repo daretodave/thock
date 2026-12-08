@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cross-section of a stabilizer wire and switch housing with two highlighted zones: the wire-channel clearance near the switch housing (clip mod) and the PCB contact point (band-aid mod)</title>
+
+  <!-- PCB baseline -->
+  <line x1="100" y1="400" x2="1100" y2="400" stroke-opacity="0.85"/>
+  <text x="100" y="424" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.5">PCB</text>
+
+  <!-- Switch housing (top), simplified -->
+  <path d="M 330 120 L 560 120 L 560 300 L 330 300 Z" stroke-opacity="0.85"/>
+  <line x1="330" y1="200" x2="560" y2="200" stroke-opacity="0.4"/>
+  <text x="445" y="155" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.6">switch housing</text>
+
+  <!-- Wire channel clearance zone (zone 1) -->
+  <rect x="470" y="255" width="80" height="45" rx="4" fill="oklch(0.68 0.165 28 / 0.14)" stroke="oklch(0.68 0.165 28)" stroke-opacity="0.95" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <line x1="470" y1="277" x2="700" y2="277" stroke-opacity="0.6"/>
+
+  <!-- Stabilizer wire path, bending down to PCB -->
+  <path d="M 700 277 C 820 277 870 300 900 340 C 930 380 960 395 1000 398" stroke-opacity="0.7"/>
+
+  <!-- PCB contact point zone (zone 2) -->
+  <rect x="975" y="378" width="90" height="34" rx="4" fill="oklch(0.68 0.165 28 / 0.14)" stroke="oklch(0.68 0.165 28)" stroke-opacity="0.95" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+  <!-- Callout 1: clip mod -->
+  <g stroke-opacity="0.45">
+    <line x1="510" y1="255" x2="420" y2="90"/>
+  </g>
+  <text x="420" y="75" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.95">clip mod</text>
+  <text x="420" y="94" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.6">wire-channel clearance · play, not noise</text>
+
+  <!-- Callout 2: band-aid mod -->
+  <g stroke-opacity="0.45">
+    <line x1="1020" y1="378" x2="1020" y2="250"/>
+  </g>
+  <text x="1020" y="235" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.95">band-aid mod</text>
+  <text x="1020" y="254" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.6">PCB contact point · damping, not slack</text>
+
+  <!-- Title -->
+  <text x="600" y="48" font-family="Newsreader, serif" font-size="20" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">same stabilizer · two different failure points</text>
+
+  <!-- Brass theme dot -->
+  <circle cx="1170" cy="42" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

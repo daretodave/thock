@@ -1,0 +1,23 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-08T00:00:00.000Z",
+  "commit": "e8d7247aa60e8b33084bd7249353ce90968b93d1",
+  "kind": "inline-viz",
+  "article_slug": "clip-mod-vs-band-aid-mod",
+  "article_pillar": "ideas",
+  "section_anchor": "two-different-symptoms-two-different-contact-points",
+  "brief_summary": "Cross-section sketch of a switch housing and stabilizer wire. A dashed coral zone over the wire clearance near the switch housing's wire channel is labelled 'clip mod — wire-channel clearance, play, not noise'. The wire bends down toward a PCB baseline, and a second dashed coral zone at the PCB contact point is labelled 'band-aid mod — PCB contact point, damping, not slack'.",
+  "target": "apps/web/public/article-viz/clip-mod-vs-band-aid-mod/two-contact-points.svg",
+  "splash_color": { "name": "coral", "oklch": "oklch(0.68 0.165 28)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader"],
+  "data_sources": [
+    "clip-mod-vs-band-aid-mod.mdx § 'Two different symptoms, two different contact points' — 'the wire has a small amount of clearance where it runs near the switch housing ... The fix is mechanical: a small plastic or silicone clip fitted onto the wire at that point takes up the clearance'",
+    "clip-mod-vs-band-aid-mod.mdx § 'Two different symptoms, two different contact points' — 'a small piece of adhesive bandage ... gets placed under the stabilizer's PCB contact point ... The goal is to absorb a fraction of the impact energy at that contact point'"
+  ],
+  "outputs": ["apps/web/public/article-viz/clip-mod-vs-band-aid-mod/two-contact-points.svg"],
+  "warnings": []
+}

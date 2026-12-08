@@ -1,0 +1,31 @@
+{
+  "generated_by": "brander",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-08T00:00:00Z",
+  "commit": "e8d7247aa60e8b33084bd7249353ce90968b93d1",
+  "kind": "hero-art",
+  "article_slug": "clip-mod-vs-band-aid-mod",
+  "article_pillar": "ideas",
+  "source": "plan/bearings.md section Article hero art, colorful keyboard SVGs (locked 2026-05-09); build/mod piece maps to keyboard outline with mod callout",
+  "template": "directive: simple line drawing + single splash of color illustrative of subject; build/mod piece -> keyboard outline with mod callout, scoped here to the stabilizer assembly itself since the article compares two wire/contact-point fixes directly (cf. stabilizer-servicing-guide.svg, tape-mod.svg, o-ring-mod.svg for the established family line-art register)",
+  "size": [1200, 750],
+  "subject": "A stabilizer wire-form schematic: a keycap and its stem sit above a bent wire crossbar that runs down into two housing feet seated on the PCB edge. Two callouts render the article's two fixes at their respective contact points. Left: a small terracotta clip wrapped around the wire leg just above the housing, with a bronze leader to the label 'clip mod / wire capture', illustrating the fix that reduces up-down play at the contact point. Right: a small terracotta adhesive patch seated directly under the PCB at the second housing's contact point, drawn with diagonal threads suggesting fabric tape, with a bronze leader to the label 'band-aid mod / pad damper', illustrating the fix that dampens bottom-out click noise. A faint keycap + stem sit above the crossbar for context; a faint PCB baseline with tick rhythm runs beneath the housings; a bronze theme dot sits in the upper-right margin as the family ornamental anchor.",
+  "splash_color": { "name": "muted terracotta", "oklch": "oklch(0.60 0.11 42)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "stroke_weight": "2px base (2.5px on the wire-form path and the clip detail, matching the family's emphasis convention for the focal subject)",
+  "canvas": "1200x750",
+  "background": "transparent (light-mode safe per house style)",
+  "tokens_snapshot": "51fdae8368c1eee844850352ec620acd2f822555",
+  "fonts": ["JetBrains Mono", "IBM Plex Mono"],
+  "alt": "A stabilizer wire-form under a keycap stem, with a small clip wrapped around the left wire leg labeled 'clip mod, wire capture' and a small adhesive patch seated under the right PCB contact point labeled 'band-aid mod, pad damper', both in muted terracotta with bronze leader lines.",
+  "notes": "Two mod details only (clip, patch); no third motif, per the family's single-splash restraint rule. All XML comments use single-hyphen text only (no double-hyphen runs) per the svg-validity.test.ts regression guard at apps/web/src/__tests__/svg-validity.test.ts; verified locally with a manual double-hyphen scan and xml.dom.minidom parse, both clean.",
+  "data_sources": [
+    "brief: ideas-pillar mod/technique explainer on the clip mod (small clip added to the stabilizer wire near the PCB contact point, reduces up-down play) and the band-aid mod (small adhesive patch placed under the PCB contact point, dampens click noise on bottom-out)"
+  ],
+  "outputs": [
+    "apps/web/public/hero-art/clip-mod-vs-band-aid-mod.svg",
+    "apps/web/public/hero-art/clip-mod-vs-band-aid-mod.svg.json"
+  ],
+  "warnings": []
+}

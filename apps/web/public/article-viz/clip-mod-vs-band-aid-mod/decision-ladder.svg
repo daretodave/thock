@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two-column decision ladder comparing the clip mod and the band-aid mod across symptom, fix, and risk</title>
+
+  <!-- Column headers -->
+  <text x="300" y="90" font-family="Newsreader, serif" font-size="22" font-style="italic" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.95">clip mod</text>
+  <text x="900" y="90" font-family="Newsreader, serif" font-size="22" font-style="italic" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.95">band-aid mod</text>
+
+  <!-- Vertical divider -->
+  <line x1="600" y1="60" x2="600" y2="520" stroke-opacity="0.18"/>
+
+  <!-- Row label gutter -->
+  <text x="600" y="170" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.4">symptom</text>
+  <text x="600" y="300" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.4">fix</text>
+  <text x="600" y="430" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.4">risk</text>
+
+  <!-- LEFT column: clip mod -->
+  <g>
+    <rect x="90" y="130" width="420" height="80" rx="6" fill="oklch(0.68 0.165 28 / 0.10)" stroke="oklch(0.68 0.165 28)" stroke-opacity="0.9" stroke-width="2.5"/>
+    <text x="300" y="165" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.9">mid-stroke tick or ping</text>
+    <text x="300" y="187" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.6">before bottom-out, repeats on the upstroke</text>
+  </g>
+
+  <g>
+    <rect x="90" y="260" width="420" height="80" rx="6" fill="oklch(0.68 0.165 28 / 0.10)" stroke="oklch(0.68 0.165 28)" stroke-opacity="0.9" stroke-width="2.5"/>
+    <text x="300" y="295" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.9">removes wire play at the housing</text>
+    <text x="300" y="317" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.6">clip takes up clearance, no damping added</text>
+  </g>
+
+  <g>
+    <rect x="90" y="390" width="420" height="80" rx="6" stroke="oklch(0.62 0.13 25)" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="5 5"/>
+    <text x="300" y="425" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.75">binding or row inconsistency</text>
+    <text x="300" y="447" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="oklch(0.62 0.13 25)" stroke="none" text-anchor="middle" opacity="0.95">too-tight clip drags · fit varies key to key</text>
+  </g>
+
+  <!-- RIGHT column: band-aid mod -->
+  <g>
+    <rect x="690" y="130" width="420" height="80" rx="6" fill="oklch(0.68 0.165 28 / 0.10)" stroke="oklch(0.68 0.165 28)" stroke-opacity="0.9" stroke-width="2.5"/>
+    <text x="900" y="165" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.9">sharp click at bottom-out</text>
+    <text x="900" y="187" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.6">harder-edged than a non-stabilized key nearby</text>
+  </g>
+
+  <g>
+    <rect x="690" y="260" width="420" height="80" rx="6" fill="oklch(0.68 0.165 28 / 0.10)" stroke="oklch(0.68 0.165 28)" stroke-opacity="0.9" stroke-width="2.5"/>
+    <text x="900" y="295" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.9">adds damping at the PCB contact</text>
+    <text x="900" y="317" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.6">fabric patch absorbs impact, no slack removed</text>
+  </g>
+
+  <g>
+    <rect x="690" y="390" width="420" height="80" rx="6" stroke="oklch(0.62 0.13 25)" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="5 5"/>
+    <text x="900" y="425" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.75">mushy feel or adhesive wear</text>
+    <text x="900" y="447" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="oklch(0.62 0.13 25)" stroke="none" text-anchor="middle" opacity="0.95">over-thick patch deadens bottom-out · compresses over time</text>
+  </g>
+
+  <!-- Caption -->
+  <text x="600" y="510" font-family="Newsreader, serif" font-size="14" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.65">match the fix to the symptom, not the other way around</text>
+
+  <!-- Brass theme dot -->
+  <circle cx="1170" cy="42" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>
