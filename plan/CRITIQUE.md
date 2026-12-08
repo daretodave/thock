@@ -1,7 +1,8 @@
 # Critique log
 
-> Last pass: 2026-12-07T11:02:10Z at commit 7abb3278
-> Pass count: 30
+> Last pass: 2026-12-08T11:42:07Z at commit 5cde368c
+> Pass count: 31
+> Pass 30 last pass: 2026-12-07T11:02:10Z at commit 7abb3278
 > Pass 29 last pass: 2026-12-05T21:07:18Z at commit 9fa573ad
 > Pass 28 last pass: 2026-12-04T13:07:29Z at commit 1490ce68
 > Pass 27 last pass: 2026-12-02T23:55:33Z at commit a1b67c90
@@ -10,12 +11,20 @@
 > Pass 24 last pass: 2026-11-28T09:49:41Z at commit 49fc6fae
 > Pass 23 last pass: 2026-11-27T17:16:18Z at commit 32425c04
 > Pass 22 last pass: 2026-11-25T14:30:33Z at commit 76b1b65e
-> Pass 21 last pass: 2026-11-22T07:49:30Z at commit 91d546f4
 
 > External-observer feedback for thock. Populated by `/critique`,
 > drained by `/iterate`. See `skills/critique.md` for the contract.
 
 ## Pending
+
+### [MED] /quiz/switch — the question card sits in a narrower centered column that doesn't align with the page's own intro text
+- pass: 31 (commit 5cde368c)
+- viewport: desktop
+- category: visual
+- observation: `apps/web/src/app/quiz/switch/page.tsx:48-53` renders the H1 and intro paragraph flush with the page's left margin (no centering wrapper — just `max-w-55ch` on the paragraph), but `SwitchQuiz.tsx:108` wraps the question card in `max-w-2xl mx-auto`, which centers it inside the wider `<Container>`. On a 1280px desktop viewport this leaves the quiz card starting ~260px to the right of the H1/intro's left edge, an offset no other column on the page uses. At mobile width `max-w-2xl` is wider than the viewport so `mx-auto` has no visible effect and both blocks read flush-left — the bug is desktop-only.
+- evidence: `apps/web/src/components/quiz/SwitchQuiz.tsx:108` (`max-w-2xl mx-auto`); `apps/web/src/app/quiz/switch/page.tsx:48-53` (intro block, no centering wrapper); walk screenshot `url--desktop--quiz-switch.png` (`.nexus/walk/2026-12-08T11-38-58-406Z/`, not committed — H1/intro left edge ~40px vs. question-card left edge ~304px).
+- suggested fix: drop `mx-auto` from `SwitchQuiz.tsx:108` (or widen/left-align the wrapper) so the question card shares the same left edge as the H1 and intro paragraph above it, matching the alignment every sibling tool page (`/tools`, `/compare/switch`) uses for its own primary content column.
+- source: walk
 
 ### [MED] / — home hero's switch-tester diagram captions render at too-low contrast/size to read
 - pass: 30 (commit 7abb3278)
