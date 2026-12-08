@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "slug": "clip-mod-vs-band-aid-mod",
+      "readTime": 7,
+      "frontmatter": {
+        "title": "The clip mod and the band-aid mod: two stabilizer fixes, and when each is the right call",
+        "lede": "Community stabilizer mods tend to get lumped together as 'stab fixes,' but the clip mod and the band-aid mod solve two different problems with two different materials. Reach for the wrong one and the sound barely changes.",
+        "pillar": "ideas",
+        "author": "thock"
+      }
+    },
+    {
       "slug": "switch-testers-buying-guide",
       "readTime": 10,
       "frontmatter": {
@@ -12139,5 +12149,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-07T02:02:20.675Z"
+  "generatedAt": "2026-12-08T00:57:52.122Z"
 }
