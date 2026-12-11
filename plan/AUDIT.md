@@ -36,6 +36,16 @@
 - evidence: node scripts/pulse.mjs --motion: shipped 6 / baseline 16.25 · 2026-W49 against 2026-W45..2026-W48 (0 so far in 2026-W50); floor 8.13 · stalled (6 is under 50% of the baseline).
 - next: /iterate: find what keeps the loop from shipping (no ready chunk, a silted candidates queue, a lock with no fallback) and move it: build the top Pending row, ask /oversight to promote a candidate, or name the plan/bearings.md lever (Motion floor, stall_action, Promote) to retune.
 - generator: motion · filed 2026-12-08
+- update (2026-12-11, digest pass (nightly)): root cause identified, and it is neither a plan-shape nor a candidate-queue problem — `gh run view --log` on cloud `march`'s last 4 scheduled runs (2026-12-08T23:01, 2026-12-09T09:25, 2026-12-10T00:33, 2026-12-10T14:59, all `conclusion: success`) shows each one's "Quota gate" step skipping before the dispatcher ever runs: `seven_day utilization 0.83 is at or above NEXUS_QUOTA_MAX 0.80 (a scheduled run)`, cached reading resets `2026-12-14T08:00:00Z`. Both Held specs (`11.1`, `15.1`) being blocked on the unrelated `ACTIONS_PAT` issue is real but is not why motion stalled — the dispatcher never reached the point of checking for ready work on any of these 4 ticks. No action available to the loop itself: `NEXUS_QUOTA_MAX` is a repo-level GitHub Actions variable, outside `plan/` and outside what `/oversight` can promote from a candidate (it's a direct settings change, not a tunable the loop exposes). Flagging for the owner rather than filing as a tuning candidate: either wait for the 2026-12-14 reset, or raise the repo variable if the 0.80 ceiling is more conservative than intended.
+
+### [loop] [HIGH] three consecutive scheduled `night` (digest) runs completed cleanly but shipped nothing, with no visible trace of why
+- category: loop
+- impact: 7 (the night shift's own hard rule 4 is "a quiet day still gets a digest" — for 3 nights it didn't, each run burned real cost without producing the one artifact the skill exists to deliver, and the digest gap itself masked the quota-gate root cause above from ever reaching `plan/DIGEST.md` until tonight)
+- ease: 4 (not a code fix — the action's `show_full_output` setting is `false` by default, hiding the agent's own natural-language reasoning from the log; turning it on would make future silent exits diagnosable, but that's an `.github/workflows/night.yml` change, an `/oversight` call, not something this digest should edit directly)
+- score: 2.8 (impact × ease / 10)
+- evidence: `gh run list --workflow night -L 10` shows 3 runs with `conclusion: success` and no matching `digest:` commit in `git log`: 2026-12-07T23:54→00:07 (64 turns, $1.98, `is_error: false`), 2026-12-08T21:58→22:04 (41 turns, $0.82, `is_error: false`), 2026-12-10T00:58→01:20 (73 turns, $2.30, `is_error: false`). The last actual `digest:` commit before tonight is `57aaa994` (2026-12-06), a 5-day gap against the daily cadence `.github/workflows/night.yml` runs on. `show_full_output` being off means the run logs carry only the structured `result` JSON (cost/turns/`is_error`), never the agent's own text — whatever reasoning led each run to stop without committing left no record a human or a future digest can read.
+- next: `/oversight` call — consider setting `show_full_output: true` (or an equivalent transcript-capture step) on `.github/workflows/night.yml` so a future silent exit is diagnosable instead of just a cost line with no reason attached. Separately worth asking whether the digest's own breadth checks (`pnpm verify` + `SMOKE_SAMPLE=full pnpm e2e`, ~20 min combined per tonight's run) are themselves tight against whatever wall-clock or turn budget these runs are hitting.
+- generator: digest (night shift) · filed 2026-12-11
 
 ## Drained findings (kept for audit-trail; do not re-open)
 
@@ -128,6 +138,7 @@
 - evidence: `pnpm verify` (build leg) regenerated `apps/web/src/lib/data-runtime/manifest.generated.json`, `og-manifest.generated.json`, and `apps/web/src/lib/search/index.generated.json` with real content diffs (not just `generatedAt` timestamp) relative to the committed versions at HEAD.
 - suggested fix: either (a) add a `git add` of the 3 generated files to `skills/ship-data.md`'s commit step so data fixes stay in sync, or (b) `.gitignore` the generated files entirely and rely solely on `prebuild` (removes the sync problem at the cost of losing them from `next dev`'s zero-build startup path — would need a `predev` script added first). Not urgent: no production impact observed.
 - update (2026-12-06, digest pass (nightly)): third observed instance, and the second from a content-only commit rather than a data-only one (the first content-ship instance was 2026-12-04's digest, `manifest.generated.json`'s heading text). Tonight's fresh `pnpm verify` (9 sequential foreground legs) regenerated all 3 derived files with real content diffs against the committed versions at HEAD: `manifest.generated.json` and `og-manifest.generated.json` were missing the `switch-testers-buying-guide` article entirely (shipped `05bab393`, two commits before tonight's HEAD), and `search/index.generated.json` carried a near-total diff (197,506 lines) for the same reason. Discarded locally per this skill's notes-only commit contract. The pattern now spans both commit kinds (`ship-data` and content ships), reinforcing suggested fix (a) or (b) above — not re-scoring, no schema change.
+- update (2026-12-11, digest pass (nightly)): fourth observed instance, same mechanism — tonight's `pnpm verify` (9 sequential foreground legs) again regenerated all 3 derived files with real content diffs against HEAD, this time missing the `clip-mod-vs-band-aid-mod` article (shipped `a60f8185`, 2026-12-08) entirely. Discarded locally per this skill's notes-only commit contract. Not re-scoring; still unaddressed 105 days after filing.
 
 ### [ ] [seo] [1.8] `apps/web/public/favicon.svg` is a byte-identical, fully unreferenced duplicate of `apps/web/src/app/icon.svg`
 - category: seo
@@ -2623,3 +2634,14 @@
 - article-a: apps/web/src/content/articles/clip-mod-vs-band-aid-mod.mdx
 - article-b: apps/web/src/content/articles/tape-mod.mdx
 - action: add [tape-mod](/article/tape-mod) to clip-mod-vs-band-aid-mod body, or vice versa
+
+### [ ] [seo] [5.4] clip-mod-vs-band-aid-mod frontmatter updatedAt is stale
+- category: seo
+- filed: 2026-12-11 by stale-updated-at-check.mjs — clip-mod-vs-band-aid-mod
+- impact: 6 (dateModified JSON-LD and article:modified_time OG meta both source solely from updatedAt — crawlers are told nothing changed since 2026-12-05 even though the content last changed 2026-12-08)
+- ease: 9 (single frontmatter date bump, no code or schema change)
+- score: 5.4 (impact × ease / 10)
+- article: apps/web/src/content/articles/clip-mod-vs-band-aid-mod.mdx
+- updatedAt: 2026-12-05
+- lastContentCommitAt: 2026-12-08
+- action: bump updatedAt in clip-mod-vs-band-aid-mod.mdx's frontmatter to 2026-12-08 (or later)
