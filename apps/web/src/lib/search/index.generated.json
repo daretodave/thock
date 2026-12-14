@@ -166263,9 +166263,16 @@
       "slug": "2026-W50",
       "kind": "tracker-week",
       "name": "Week 50 / 2026",
+      "href": "/trends/tracker/2026-W50"
+    },
+    {
+      "id": "2026-W51",
+      "slug": "2026-W51",
+      "kind": "tracker-week",
+      "name": "Week 51 / 2026",
       "href": "/trends/tracker"
     }
   ],
-  "generatedAt": "2026-12-08T00:57:53.092Z",
+  "generatedAt": "2026-12-14T10:34:02.180Z",
   "count": 130
 }
