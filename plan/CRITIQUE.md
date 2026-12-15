@@ -1,7 +1,8 @@
 # Critique log
 
-> Last pass: 2026-12-08T11:42:07Z at commit 5cde368c
-> Pass count: 31
+> Last pass: 2026-12-15T08:31:03Z at commit 6717db3c
+> Pass count: 32
+> Pass 31 last pass: 2026-12-08T11:42:07Z at commit 5cde368c
 > Pass 30 last pass: 2026-12-07T11:02:10Z at commit 7abb3278
 > Pass 29 last pass: 2026-12-05T21:07:18Z at commit 9fa573ad
 > Pass 28 last pass: 2026-12-04T13:07:29Z at commit 1490ce68
@@ -10,12 +11,20 @@
 > Pass 25 last pass: 2026-11-29T15:04:04Z at commit 778d0c56
 > Pass 24 last pass: 2026-11-28T09:49:41Z at commit 49fc6fae
 > Pass 23 last pass: 2026-11-27T17:16:18Z at commit 32425c04
-> Pass 22 last pass: 2026-11-25T14:30:33Z at commit 76b1b65e
 
 > External-observer feedback for thock. Populated by `/critique`,
 > drained by `/iterate`. See `skills/critique.md` for the contract.
 
 ## Pending
+
+### [MED] /compare/switch — on mobile the selector widget right-aligns narrower than the page's own text column
+- pass: 32 (commit 6717db3c)
+- viewport: mobile
+- category: mobile
+- observation: `SwitchCompareSelector.tsx:54` wraps the Switch A/B selects and Compare button in `flex flex-col sm:flex-row gap-3 pb-8 items-end`. `items-end` is meant to bottom-align the button next to two equal-width selects in the desktop row layout, but below the `sm:` breakpoint the container is `flex-col`, where `items-end` governs the cross axis (horizontal) instead — so none of the three children stretch to the container's width, and all three right-align as a narrower block. The eyebrow, H1, and "Select two switches above…" paragraph above/below it all sit flush with the page's left margin; the selector cluster sits indented ~100px from that same margin, scanning as a separate, off-kilter unit rather than the page's primary control.
+- evidence: walk screenshot `url--mobile--compare-switch.png` (`.nexus/walk/2026-12-15T08-26-39-237Z/`, not committed) — "CATALOG · SWITCHES", "Compare switches", and the helper paragraph all start at the same left edge; the Switch A/B selects and Compare button start ~100px further right and end flush with the right margin.
+- suggested fix: give the mobile layout its own alignment — `items-stretch sm:items-end` on the container in `SwitchCompareSelector.tsx:54` (and the matching `BoardCompareSelector.tsx`) so selects and button span full width below `sm:`, falling back to the existing bottom-aligned row above it.
+- source: walk
 
 ### [MED] /quiz/switch — the question card sits in a narrower centered column that doesn't align with the page's own intro text
 - pass: 31 (commit 5cde368c)
