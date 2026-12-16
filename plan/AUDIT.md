@@ -2658,3 +2658,15 @@
 - updatedAt: 2026-12-05
 - lastContentCommitAt: 2026-12-08
 - action: bump updatedAt in clip-mod-vs-band-aid-mod.mdx's frontmatter to 2026-12-08 (or later)
+
+### [HOT PURSUIT] [content-gap] [7] deep-dives pillar — 1 of ≥2 articles in last 30d
+- category: content-gaps
+- impact: 6 (Rule 1 sliding window — hot-pursuit)
+- ease: 5 (one new article per tick via /ship-content)
+- rule: Rule 1 — sliding-window freshness
+- pillar: deep-dives
+- window-count: 1
+- window-start: 2026-11-16
+- score: 7
+- next: /ship-content → deep-dives pillar article
+> Filed 2026-12-16 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
