@@ -1,7 +1,8 @@
 # Critique log
 
-> Last pass: 2026-12-15T08:31:03Z at commit 6717db3c
-> Pass count: 32
+> Last pass: 2026-12-16T15:51:00Z at commit b9c61ada
+> Pass count: 33
+> Pass 32 last pass: 2026-12-15T08:31:03Z at commit 6717db3c
 > Pass 31 last pass: 2026-12-08T11:42:07Z at commit 5cde368c
 > Pass 30 last pass: 2026-12-07T11:02:10Z at commit 7abb3278
 > Pass 29 last pass: 2026-12-05T21:07:18Z at commit 9fa573ad
@@ -10,12 +11,20 @@
 > Pass 26 last pass: 2026-12-01T05:33:52Z at commit e20da212
 > Pass 25 last pass: 2026-11-29T15:04:04Z at commit 778d0c56
 > Pass 24 last pass: 2026-11-28T09:49:41Z at commit 49fc6fae
-> Pass 23 last pass: 2026-11-27T17:16:18Z at commit 32425c04
 
 > External-observer feedback for thock. Populated by `/critique`,
 > drained by `/iterate`. See `skills/critique.md` for the contract.
 
 ## Pending
+
+### [MED] / vs /trends/tracker — the home Trending strip and the Tracker's own summary card disagree on whether the same switch is declining or just quiet
+- pass: 33 (commit b9c61ada)
+- viewport: desktop
+- category: comprehension
+- observation: `TrendingStrip` (`apps/web/src/components/home/TrendingStrip.tsx:52-59`) ranks every non-flat row by raw `abs(sparkSlope)` and renders the top 6 as tiles whose glyph/color/sign come straight from the row's own `direction` (`TrendingTile.tsx:94-98`). `pickSummarySlots`'s sleeper pick (`apps/web/src/lib/tracker/index.ts:108-113`) instead takes the *smallest* `abs(score)` among whatever's left after riser/faller/breakout are drawn, and `TrackerSummaryCard` deliberately forces that pick's glyph/tone/spark to neutral so it won't "read as a second Faller" (pass 13, pass 16/19/21 history). Nothing stops the same row from winning both picks at once: this week's snapshot has `Durock T1` at `score: 16`, `direction: "down"`, slope -19 (`data/trends/2026-W51.json`). On the live site, home's Trending strip shows "SWITCH · Durock T1 ▽ -16%" in red exactly like the other declining rows (Gateron Oil King, DCS Dolch/Molch, Mode Designs, Wooting), while `/trends/tracker`'s own summary row shows the identical entity as "SLEEPER · Durock T1 − ±16%" in neutral gray, explicitly distinguished from the red "BIGGEST FALLER" card beside it. A reader who sees the home tile first and then opens the Tracker sees the same switch recast from "falling" to "quietly steady" with no explanation.
+- evidence: `apps/web/src/components/home/TrendingStrip.tsx:52-59` (slope-ranked, direction-colored selection, no sleeper exclusion); `apps/web/src/lib/tracker/index.ts:94-113` (`pickSleeper`, smallest `abs(score)`, direction-blind); `data/trends/2026-W51.json` (`Durock T1`: `score: 16`, `direction: "down"`, `spark` ending 20→16); walk screenshots `url--desktop--home.png` ("SWITCH · Durock T1 ▽ -16%", red) and `url--desktop--trends-tracker.png` ("SLEEPER · Durock T1 − ±16%", neutral gray) (`.nexus/walk/2026-12-16T15-48-29-871Z/`, not committed).
+- suggested fix: have `TrendingStrip`'s tile selection exclude whichever row `pickSummarySlots` would currently crown "sleeper" for the same snapshot (mirroring the riser/faller/breakout exclusivity `pickSummarySlots` already enforces internally), so the same entity never shows a directional color on one surface and a deliberately neutral one on another in the same week.
+- source: walk
 
 ### [MED] /compare/switch — on mobile the selector widget right-aligns narrower than the page's own text column
 - pass: 32 (commit 6717db3c)
