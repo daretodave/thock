@@ -12,6 +12,7 @@
 - evidence: `gh run list -L 30 --json displayTitle,workflowName,conclusion,createdAt,status,event` shows the last run before the gap as `lighthouse` (deployment_status, triggered by the `march` push) at `2026-12-14T10:42:41Z`, then nothing — no `march`, `heartbeat`, `night`, or any other workflow — until this tick's own `night` run started `2026-12-15T07:48:23Z`. `heartbeat`'s cron (`15 */6 * * *`) last fired `2026-12-14T07:46:22Z`; its next three expected firings (~12:15, ~18:15, ~00:15 UTC) never appear. `march`'s cron is hourly; roughly 20 expected firings never appear. `gh api repos/daretodave/thock/actions/workflows --jq '.workflows[] | {name, state, path}'` confirms both `march` and `heartbeat` are `state: active` (not disabled), and neither workflow file changed in `git log` during the gap.
 - next: owner-visible flag, not a candidate (no gate, cadence, or rule in `plan/` caused this). Worth a glance at the repo's Actions usage page and https://www.githubstatus.com for the window above; if the next digest finds another multi-hour all-workflow silence, that's the pattern to escalate, not a one-off.
 - generator: digest (night shift) · filed 2026-12-15
+- update (2026-12-16, digest pass (nightly)): no recurrence. `gh run list -L 30` shows `march` firing on its hourly cron and `heartbeat` on its 6h cron without a gap since the ~21h window closed: `heartbeat` at 2026-12-15T09:59:40Z, `march` at 08:14:24, 22:32:25 (2026-12-15), then 04:04:10 (2026-12-16, tonight's own content-ship tick) — all `conclusion: success`, each within normal cron-firing latency of its schedule. One sample of a since-resolved gap isn't proof it won't recur, but ~34 hours of clean firing since is the evidence this row's own `next` field asked for. Not re-scoring; leaving open rather than draining, since the root mechanism (why GitHub Actions dropped every scheduled trigger for ~21h) was never identified, only that it stopped.
 
 ### [needs-user-call] [user-issue #1068] [HIGH] "Cloud loop: GH_TOKEN/GITHUB_TOKEN invalid in march.yml run, masking triage/critique gh checks" open past the 24h SLA
 - category: external-issue
@@ -59,6 +60,7 @@
 - update (2026-12-13, digest pass (nightly)): fourth instance, same mechanism. `night` run `48925511391` (2026-12-12T03:30→03:40, 8 run-visible minutes, well short of a full breadth pass which runs 20-30+ minutes with the full `pnpm verify` + `SMOKE_SAMPLE=full pnpm e2e`) completed `conclusion: success`, `is_error: false`, 58 turns, $1.16 spent, and shipped no `digest:` commit — `git log` still shows `4bba8ed1` (2026-12-11's digest) as the tip immediately before this tick. `show_full_output` is still `false` tonight (confirmed by reading `.github/workflows/night.yml` directly), so the same diagnosis gap applies: no natural-language trace of why it stopped short. Not re-scoring; still unpromoted, now a fourth reproduction of the identical shape.
 - next: `/oversight` call — consider setting `show_full_output: true` (or an equivalent transcript-capture step) on `.github/workflows/night.yml` so a future silent exit is diagnosable instead of just a cost line with no reason attached. Separately worth asking whether the digest's own breadth checks (`pnpm verify` + `SMOKE_SAMPLE=full pnpm e2e`, ~20 min combined per tonight's run) are themselves tight against whatever wall-clock or turn budget these runs are hitting.
 - generator: digest (night shift) · filed 2026-12-11
+- update (2026-12-16, digest pass (nightly)): the run immediately after the fourth instance broke the streak. The 2026-12-15T07:48:23Z `night` run did ship `digest: 2026-12-15` (`6717db3c`, committed 08:23:36Z) — a full breadth pass plus commit, not a silent exit. `show_full_output` is still `false` on `.github/workflows/night.yml` (unchanged, confirmed by reading the file tonight), so the diagnosis gap this row flags remains real if a fifth instance occurs, but the pattern itself hasn't repeated in the one opportunity since filing. Not re-scoring; not draining, since the underlying cause (and the `show_full_output` fix) is still unaddressed, just unobserved this cycle.
 
 ## Drained findings (kept for audit-trail; do not re-open)
 
@@ -2826,3 +2828,14 @@
 - score: 7
 - next: /ship-content → news pillar article
 > Filed 2026-12-16 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
+
+### [ ] [seo] [5.4] factory-pre-lube-deep-dive frontmatter updatedAt is stale
+- category: seo
+- filed: 2026-12-16 by stale-updated-at-check.mjs — factory-pre-lube-deep-dive
+- impact: 6 (dateModified JSON-LD and article:modified_time OG meta both source solely from updatedAt — crawlers are told nothing changed since 2026-12-10 even though the content last changed 2026-12-16)
+- ease: 9 (single frontmatter date bump, no code or schema change)
+- score: 5.4 (impact × ease / 10)
+- article: apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx
+- updatedAt: 2026-12-10
+- lastContentCommitAt: 2026-12-16
+- action: bump updatedAt in factory-pre-lube-deep-dive.mdx's frontmatter to 2026-12-16 (or later)
