@@ -2659,7 +2659,7 @@
 - lastContentCommitAt: 2026-12-08
 - action: bump updatedAt in clip-mod-vs-band-aid-mod.mdx's frontmatter to 2026-12-08 (or later)
 
-### [HOT PURSUIT] [content-gap] [7] deep-dives pillar — 1 of ≥2 articles in last 30d
+### [x] [HOT PURSUIT] [content-gap] [7] deep-dives pillar — 1 of ≥2 articles in last 30d — addressed in 239f05d4, closes #1115
 - category: content-gaps
 - impact: 6 (Rule 1 sliding window — hot-pursuit)
 - ease: 5 (one new article per tick via /ship-content)
@@ -2670,4 +2670,159 @@
 - score: 7
 - next: /ship-content → deep-dives pillar article
 - issue: #1115
+> Filed 2026-12-16 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar. Addressed 2026-12-16: "The factory lube job that caught up to the workbench" (commit 239f05d4), closes #1115.
+
+### [ ] [cross-links] [4.5] factory-pre-lube-deep-dive ↔ buckling-spring-deep-dive — no prose cross-link (same pillar, ≥2 shared tags: tactile, deep-dive)
+- category: cross-links
+- filed: 2026-12-16 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: tactile, deep-dive
+- article-a: apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx
+- article-b: apps/web/src/content/articles/buckling-spring-deep-dive.mdx
+- action: add [buckling-spring-deep-dive](/article/buckling-spring-deep-dive) to factory-pre-lube-deep-dive body, or vice versa
+
+### [ ] [cross-links] [4.5] factory-pre-lube-deep-dive ↔ cherry-mx2a-revision — no prose cross-link (same pillar, ≥2 shared tags: linear, deep-dive)
+- category: cross-links
+- filed: 2026-12-16 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: linear, deep-dive
+- article-a: apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx
+- article-b: apps/web/src/content/articles/cherry-mx2a-revision.mdx
+- action: add [cherry-mx2a-revision](/article/cherry-mx2a-revision) to factory-pre-lube-deep-dive body, or vice versa
+
+### [ ] [cross-links] [4.5] factory-pre-lube-deep-dive ↔ drop-holy-panda-x-deep-dive — no prose cross-link (same pillar, ≥2 shared tags: factory-lubed, tactile, deep-dive)
+- category: cross-links
+- filed: 2026-12-16 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: factory-lubed, tactile, deep-dive
+- article-a: apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx
+- article-b: apps/web/src/content/articles/drop-holy-panda-x-deep-dive.mdx
+- action: add [drop-holy-panda-x-deep-dive](/article/drop-holy-panda-x-deep-dive) to factory-pre-lube-deep-dive body, or vice versa
+
+### [ ] [cross-links] [4.5] factory-pre-lube-deep-dive ↔ durock-t1-deep-dive — no prose cross-link (same pillar, ≥2 shared tags: tactile, deep-dive)
+- category: cross-links
+- filed: 2026-12-16 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: tactile, deep-dive
+- article-a: apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx
+- article-b: apps/web/src/content/articles/durock-t1-deep-dive.mdx
+- action: add [durock-t1-deep-dive](/article/durock-t1-deep-dive) to factory-pre-lube-deep-dive body, or vice versa
+
+### [ ] [cross-links] [4.5] factory-pre-lube-deep-dive ↔ gateron-ink-housings-deep-dive — no prose cross-link (same pillar, ≥2 shared tags: linear, deep-dive)
+- category: cross-links
+- filed: 2026-12-16 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: linear, deep-dive
+- article-a: apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx
+- article-b: apps/web/src/content/articles/gateron-ink-housings-deep-dive.mdx
+- action: add [gateron-ink-housings-deep-dive](/article/gateron-ink-housings-deep-dive) to factory-pre-lube-deep-dive body, or vice versa
+
+### [ ] [cross-links] [4.5] factory-pre-lube-deep-dive ↔ gateron-lanes-tactile-deep-dive — no prose cross-link (same pillar, ≥2 shared tags: tactile, deep-dive)
+- category: cross-links
+- filed: 2026-12-16 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: tactile, deep-dive
+- article-a: apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx
+- article-b: apps/web/src/content/articles/gateron-lanes-tactile-deep-dive.mdx
+- action: add [gateron-lanes-tactile-deep-dive](/article/gateron-lanes-tactile-deep-dive) to factory-pre-lube-deep-dive body, or vice versa
+
+### [ ] [cross-links] [4.5] factory-pre-lube-deep-dive ↔ gateron-oil-king-deep-dive — no prose cross-link (same pillar, ≥2 shared tags: factory-lubed, linear, deep-dive)
+- category: cross-links
+- filed: 2026-12-16 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: factory-lubed, linear, deep-dive
+- article-a: apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx
+- article-b: apps/web/src/content/articles/gateron-oil-king-deep-dive.mdx
+- action: add [gateron-oil-king-deep-dive](/article/gateron-oil-king-deep-dive) to factory-pre-lube-deep-dive body, or vice versa
+
+### [ ] [cross-links] [4.5] factory-pre-lube-deep-dive ↔ gazzew-boba-family-deep-dive — no prose cross-link (same pillar, ≥2 shared tags: tactile, deep-dive)
+- category: cross-links
+- filed: 2026-12-16 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: tactile, deep-dive
+- article-a: apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx
+- article-b: apps/web/src/content/articles/gazzew-boba-family-deep-dive.mdx
+- action: add [gazzew-boba-family-deep-dive](/article/gazzew-boba-family-deep-dive) to factory-pre-lube-deep-dive body, or vice versa
+
+### [ ] [cross-links] [4.5] factory-pre-lube-deep-dive ↔ gazzew-boba-u4t-deep-dive — no prose cross-link (same pillar, ≥2 shared tags: factory-lubed, tactile, deep-dive)
+- category: cross-links
+- filed: 2026-12-16 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: factory-lubed, tactile, deep-dive
+- article-a: apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx
+- article-b: apps/web/src/content/articles/gazzew-boba-u4t-deep-dive.mdx
+- action: add [gazzew-boba-u4t-deep-dive](/article/gazzew-boba-u4t-deep-dive) to factory-pre-lube-deep-dive body, or vice versa
+
+### [ ] [cross-links] [4.5] factory-pre-lube-deep-dive ↔ hmx-cloud-deep-dive — no prose cross-link (same pillar, ≥2 shared tags: factory-lubed, linear, deep-dive)
+- category: cross-links
+- filed: 2026-12-16 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: factory-lubed, linear, deep-dive
+- article-a: apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx
+- article-b: apps/web/src/content/articles/hmx-cloud-deep-dive.mdx
+- action: add [hmx-cloud-deep-dive](/article/hmx-cloud-deep-dive) to factory-pre-lube-deep-dive body, or vice versa
+
+### [ ] [cross-links] [4.5] factory-pre-lube-deep-dive ↔ shortened-travel-switches-deep-dive — no prose cross-link (same pillar, ≥2 shared tags: tactile, deep-dive)
+- category: cross-links
+- filed: 2026-12-16 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: tactile, deep-dive
+- article-a: apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx
+- article-b: apps/web/src/content/articles/shortened-travel-switches-deep-dive.mdx
+- action: add [shortened-travel-switches-deep-dive](/article/shortened-travel-switches-deep-dive) to factory-pre-lube-deep-dive body, or vice versa
+
+### [ ] [cross-links] [4.5] factory-pre-lube-deep-dive ↔ tactile-stem-geometry-deep-dive — no prose cross-link (same pillar, ≥2 shared tags: tactile, deep-dive)
+- category: cross-links
+- filed: 2026-12-16 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: tactile, deep-dive
+- article-a: apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx
+- article-b: apps/web/src/content/articles/tactile-stem-geometry-deep-dive.mdx
+- action: add [tactile-stem-geometry-deep-dive](/article/tactile-stem-geometry-deep-dive) to factory-pre-lube-deep-dive body, or vice versa
+
+### [ ] [cross-links] [4.5] factory-pre-lube-deep-dive ↔ why-stabilizers-rattle-deep-dive — no prose cross-link (same pillar, ≥2 shared tags: lubing, deep-dive)
+- category: cross-links
+- filed: 2026-12-16 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: lubing, deep-dive
+- article-a: apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx
+- article-b: apps/web/src/content/articles/why-stabilizers-rattle-deep-dive.mdx
+- action: add [why-stabilizers-rattle-deep-dive](/article/why-stabilizers-rattle-deep-dive) to factory-pre-lube-deep-dive body, or vice versa
+
+### [HOT PURSUIT] [content-gap] [7] news pillar — 1 of ≥2 articles in last 30d
+- category: content-gaps
+- impact: 7 (Rule 1 sliding window — hot-pursuit)
+- ease: 5 (one new article per tick via /ship-content)
+- rule: Rule 1 — sliding-window freshness
+- pillar: news
+- window-count: 1
+- window-start: 2026-11-16
+- score: 7
+- next: /ship-content → news pillar article
 > Filed 2026-12-16 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
