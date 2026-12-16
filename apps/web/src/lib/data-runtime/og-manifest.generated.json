@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "slug": "factory-pre-lube-deep-dive",
+      "readTime": 9,
+      "frontmatter": {
+        "title": "The factory lube job that caught up to the workbench",
+        "lede": "Vacuum-tumble drums, dosed spray lines, and housings toleranced tight enough to hold a thin coat in place — the manufacturing changes that let today's budget-to-mid switches ship stock-feel honest, no hand re-lube required.",
+        "pillar": "deep-dives",
+        "author": "thock"
+      }
+    },
+    {
       "slug": "clip-mod-vs-band-aid-mod",
       "readTime": 7,
       "frontmatter": {
@@ -12447,5 +12457,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-14T10:34:01.360Z"
+  "generatedAt": "2026-12-16T04:41:31.217Z"
 }
