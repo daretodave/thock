@@ -1,0 +1,44 @@
+<svg viewBox="0 0 1200 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two cross-sections of a stem riding inside housing rails: a wider, uneven tolerance gap where lube pools and runs dry, and a tighter, uniform gap where the same dose sits as a thin even film.">
+  <defs>
+    <style>
+      .stroke { stroke: oklch(0.78 0.005 90); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .amberFill { fill: oklch(0.78 0.10 80); opacity: 0.7; }
+      .bronzeDot { fill: oklch(0.80 0.135 75); }
+      .label { font-family: "IBM Plex Sans", sans-serif; font-size: 20px; fill: oklch(0.78 0.005 90); }
+      .cap { font-family: "Newsreader", serif; font-style: italic; font-size: 16px; fill: oklch(0.78 0.005 90); }
+      .tag { font-family: "IBM Plex Sans", sans-serif; font-size: 14px; fill: oklch(0.78 0.10 80); }
+    </style>
+  </defs>
+
+  <circle class="bronzeDot" cx="1180" cy="22" r="6" />
+
+  <!-- Left: wider tolerance variance -->
+  <g transform="translate(60,50)">
+    <text class="label" x="0" y="0">wider tolerance variance</text>
+    <!-- housing wall -->
+    <path class="stroke" d="M 0 40 L 0 380 L 60 380 L 60 40 Z" />
+    <!-- stem, wavy to show inconsistent gap -->
+    <path class="stroke" d="M 150 40 C 120 100, 180 160, 140 220 C 110 280, 170 330, 150 380 L 230 380 C 250 330, 190 280, 220 220 C 250 160, 190 100, 230 40 Z" />
+    <!-- uneven lube: thick blobs and dry patches -->
+    <ellipse class="amberFill" cx="75" cy="90" rx="22" ry="10" />
+    <ellipse class="amberFill" cx="75" cy="260" rx="26" ry="14" />
+    <ellipse class="amberFill" cx="75" cy="340" rx="10" ry="5" />
+    <text class="tag" x="10" y="150">dry patch</text>
+    <text class="tag" x="10" y="300">pooled lube</text>
+  </g>
+  <text class="cap" x="60" y="455">same dose, pools thick / runs dry by gap width</text>
+
+  <!-- divider -->
+  <line class="stroke" x1="600" y1="40" x2="600" y2="420" stroke-dasharray="4 8" />
+
+  <!-- Right: tighter tolerance -->
+  <g transform="translate(660,50)">
+    <text class="label" x="0" y="0">tighter tolerance</text>
+    <path class="stroke" d="M 0 40 L 0 380 L 60 380 L 60 40 Z" />
+    <path class="stroke" d="M 160 40 L 160 380 L 220 380 L 220 40 Z" />
+    <!-- even, thin film across the full rail -->
+    <rect class="amberFill" x="63" y="42" width="14" height="336" rx="4" />
+    <text class="tag" x="10" y="415">even film, full rail length</text>
+  </g>
+  <text class="cap" x="660" y="455">same dose, thin and consistent top to bottom</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg viewBox="0 0 1200 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three numbered panels showing factory lube application methods: vacuum-tumble drum, dosed spray line, and pad-transfer dosing.">
+  <defs>
+    <style>
+      .stroke { stroke: oklch(0.78 0.005 90); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .amber { stroke: oklch(0.78 0.10 80); fill: oklch(0.78 0.10 80); }
+      .amberStroke { stroke: oklch(0.78 0.10 80); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .bronzeDot { fill: oklch(0.80 0.135 75); }
+      .label { font-family: "IBM Plex Sans", sans-serif; font-size: 20px; fill: oklch(0.78 0.005 90); }
+      .num { font-family: "IBM Plex Sans", sans-serif; font-size: 15px; font-weight: 600; fill: oklch(0.78 0.10 80); }
+      .cap { font-family: "Newsreader", serif; font-style: italic; font-size: 16px; fill: oklch(0.78 0.005 90); }
+    </style>
+  </defs>
+
+  <circle class="bronzeDot" cx="1180" cy="22" r="6" />
+
+  <!-- Panel 1: vacuum-tumble drum -->
+  <g transform="translate(20,30)">
+    <text class="num" x="0" y="0">01</text>
+    <circle class="stroke" cx="160" cy="130" r="110" />
+    <path class="stroke" d="M 50 130 A 110 110 0 0 1 160 20" stroke-dasharray="4 8" />
+    <g>
+      <circle class="stroke" cx="120" cy="90" r="7" />
+      <circle class="stroke" cx="175" cy="75" r="7" />
+      <circle class="stroke" cx="200" cy="130" r="7" />
+      <circle class="stroke" cx="150" cy="170" r="7" />
+      <circle class="stroke" cx="100" cy="155" r="7" />
+      <circle class="stroke" cx="165" cy="150" r="7" />
+    </g>
+    <g class="amberStroke" opacity="0.55">
+      <circle cx="120" cy="90" r="2" fill="oklch(0.78 0.10 80)" stroke="none" />
+      <circle cx="175" cy="75" r="2" fill="oklch(0.78 0.10 80)" stroke="none" />
+      <circle cx="200" cy="130" r="2" fill="oklch(0.78 0.10 80)" stroke="none" />
+      <circle cx="150" cy="170" r="2" fill="oklch(0.78 0.10 80)" stroke="none" />
+      <circle cx="100" cy="155" r="2" fill="oklch(0.78 0.10 80)" stroke="none" />
+      <circle cx="165" cy="150" r="2" fill="oklch(0.78 0.10 80)" stroke="none" />
+      <circle cx="140" cy="120" r="1.5" fill="oklch(0.78 0.10 80)" stroke="none" />
+      <circle cx="185" cy="105" r="1.5" fill="oklch(0.78 0.10 80)" stroke="none" />
+      <circle cx="115" cy="130" r="1.5" fill="oklch(0.78 0.10 80)" stroke="none" />
+    </g>
+    <text class="label" x="30" y="300">vacuum-tumble</text>
+    <text class="cap" x="10" y="326">agitation spreads a metered film</text>
+  </g>
+
+  <!-- Panel 2: dosed spray line -->
+  <g transform="translate(420,30)">
+    <text class="num" x="0" y="0">02</text>
+    <line class="stroke" x1="10" y1="230" x2="340" y2="230" />
+    <g>
+      <rect class="stroke" x="30" y="190" width="50" height="40" rx="4" />
+      <rect class="stroke" x="110" y="190" width="50" height="40" rx="4" />
+      <rect class="stroke" x="190" y="190" width="50" height="40" rx="4" />
+      <rect class="stroke" x="270" y="190" width="50" height="40" rx="4" />
+    </g>
+    <g>
+      <rect class="stroke" x="95" y="60" width="20" height="70" rx="3" />
+      <path class="amberStroke" d="M 105 130 L 105 165" />
+      <circle class="amber" cx="105" cy="172" r="4" />
+    </g>
+    <text class="label" x="30" y="300">dosed spray line</text>
+    <text class="cap" x="18" y="326">fixed volume per part, part after part</text>
+  </g>
+
+  <!-- Panel 3: pad-transfer dosing -->
+  <g transform="translate(840,30)">
+    <text class="num" x="0" y="0">03</text>
+    <rect class="stroke" x="60" y="80" width="220" height="150" rx="6" />
+    <line class="stroke" x1="60" y1="200" x2="280" y2="200" />
+    <path class="amberStroke" d="M 80 195 L 190 195" stroke-width="5" />
+    <path class="stroke" d="M 210 150 L 260 150 L 260 200" stroke-dasharray="3 6" />
+    <text class="cap" x="195" y="145" font-size="13">bump + leaf — unmarked</text>
+    <rect class="stroke" x="110" y="30" width="100" height="24" rx="3" />
+    <path class="stroke" d="M 160 54 L 160 80" />
+    <text class="label" x="30" y="300">pad-transfer dosing</text>
+    <text class="cap" x="20" y="326">a measured dose, aimed away from the bump</text>
+  </g>
+</svg>

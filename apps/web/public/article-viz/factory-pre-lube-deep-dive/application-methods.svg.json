@@ -1,0 +1,23 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-16T00:00:00.000Z",
+  "commit": "f0801dccea008a66e35f22287362e8700fe0eb08",
+  "kind": "inline-viz",
+  "article_slug": "factory-pre-lube-deep-dive",
+  "article_pillar": "deep-dives",
+  "section_anchor": "How lube actually gets into a switch before it ships",
+  "brief_summary": "Three-panel process strip showing the generic bulk lube-application methods documented in switch-scene teardown and factory-tour content: a vacuum-tumble drum, a dosed spray line, and pad-transfer dosing that aims lube at the rail while leaving the bump-and-leaf contact zone unmarked.",
+  "target": "apps/web/public/article-viz/factory-pre-lube-deep-dive/application-methods.svg",
+  "splash_color": { "name": "amber", "oklch": "oklch(0.78 0.10 80)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader", "JetBrains Mono"],
+  "data_sources": [
+    "apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx:'How lube actually gets into a switch before it ships' — 'tumbling loose stems or assembled switches in a drum with a metered lube-and-carrier mix ... dosing lube through a spray or drip line calibrated to a fixed volume per part ... pad-printing a measured dose onto specific internal faces'",
+    "apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx:'What this still doesn't solve' — 'a bulk dosing method ... has to be either masked, timed, or geometrically aimed away from the leaf zone on a tactile run'"
+  ],
+  "outputs": ["apps/web/public/article-viz/factory-pre-lube-deep-dive/application-methods.svg"],
+  "warnings": []
+}

@@ -1,0 +1,24 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-16T00:00:00.000Z",
+  "commit": "f0801dccea008a66e35f22287362e8700fe0eb08",
+  "kind": "inline-viz",
+  "article_slug": "factory-pre-lube-deep-dive",
+  "article_pillar": "deep-dives",
+  "section_anchor": "The variable that used to wreck a thin coat",
+  "brief_summary": "Two-panel cross-section mechanism diagram contrasting a wider, part-to-part-variable stem/housing tolerance gap (where a fixed lube dose pools thick in narrow spots and runs dry in wide ones) against a tighter, consistent tolerance gap (where the identical dose sits as a thin, even film the full rail length). Grounds the article's claim that tolerance, not lube chemistry, was the historical failure point.",
+  "target": "apps/web/public/article-viz/factory-pre-lube-deep-dive/tolerance-gap.svg",
+  "splash_color": { "name": "amber", "oklch": "oklch(0.78 0.10 80)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader"],
+  "data_sources": [
+    "apps/web/src/content/articles/factory-pre-lube-deep-dive.mdx:'The variable that used to wreck a thin coat' — 'Drop the same metered dose of lube into a wider-than-average gap and it sits thin, dry in patches ... Drop it into a narrower-than-average gap and the film has nowhere to go but to squeeze out toward the leaf contact or pool at the base of the rail'",
+    "data/switches/gateron-pro-3-yellow.json:description — 'tighter housing tolerances'",
+    "data/switches/c3-tangerine-r2.json:description — 'The R2 revision improves stem-to-housing tolerances'"
+  ],
+  "outputs": ["apps/web/public/article-viz/factory-pre-lube-deep-dive/tolerance-gap.svg"],
+  "warnings": []
+}

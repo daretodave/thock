@@ -1,0 +1,72 @@
+<svg viewBox="0 0 1200 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Horizontal comparison ladder of four factory pre-lubed switches with actuation and bottom-out force, travel, housing material, and stem notes for each.">
+  <defs>
+    <style>
+      .stroke { stroke: oklch(0.78 0.005 90); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .axis { stroke: oklch(0.78 0.005 90); stroke-width: 1; opacity: 0.4; }
+      .amberStroke { stroke: oklch(0.78 0.10 80); stroke-width: 3; fill: none; stroke-linecap: round; }
+      .amberFill { fill: oklch(0.78 0.10 80); }
+      .bronzeDot { fill: oklch(0.80 0.135 75); }
+      .name { font-family: "IBM Plex Sans", sans-serif; font-size: 20px; font-weight: 600; fill: oklch(0.78 0.005 90); }
+      .meta { font-family: "JetBrains Mono", monospace; font-size: 14px; fill: oklch(0.78 0.10 80); }
+      .sub { font-family: "IBM Plex Sans", sans-serif; font-size: 14px; fill: oklch(0.78 0.005 90); opacity: 0.85; }
+      .axislabel { font-family: "IBM Plex Sans", sans-serif; font-size: 13px; fill: oklch(0.78 0.005 90); opacity: 0.6; }
+    </style>
+  </defs>
+
+  <circle class="bronzeDot" cx="1180" cy="22" r="6" />
+
+  <!-- force axis guide, 0-80g mapped to x 480-1080 -->
+  <line class="axis" x1="480" y1="60" x2="1080" y2="60" />
+  <text class="axislabel" x="480" y="48">0g</text>
+  <text class="axislabel" x="1060" y="48">80g</text>
+
+  <!-- Row 1: Akko V3 Cream Blue Pro -->
+  <g transform="translate(0,80)">
+    <text class="name" x="0" y="20">Akko V3 Cream Blue Pro</text>
+    <text class="sub" x="0" y="42">tactile · PC top / nylon bottom · dustproof POM stem</text>
+    <circle class="stroke" cx="480" cy="20" r="6" />
+    <line class="amberStroke" x1="480" y1="20" x2="619" y2="20" />
+    <circle class="amberFill" cx="619" cy="20" r="6" />
+    <text class="meta" x="630" y="25">45g → 55g · 3.3mm</text>
+  </g>
+
+  <!-- Row 2: Gateron G Pro 3.0 Yellow -->
+  <g transform="translate(0,160)">
+    <text class="name" x="0" y="20">Gateron G Pro 3.0 Yellow</text>
+    <text class="sub" x="0" y="42">linear · PC top / nylon bottom · three-ply POM pins</text>
+    <circle class="stroke" cx="555" cy="20" r="6" />
+    <line class="amberStroke" x1="555" y1="20" x2="705" y2="20" />
+    <circle class="amberFill" cx="705" cy="20" r="6" />
+    <text class="meta" x="716" y="25">50g → 67g · 4.0mm</text>
+  </g>
+
+  <!-- Row 3: Tecsee Sapphire V2 -->
+  <g transform="translate(0,240)">
+    <text class="name" x="0" y="20">Tecsee Sapphire V2</text>
+    <text class="sub" x="0" y="42">tactile · PC top / PC bottom · mixed UHMWPE stem</text>
+    <circle class="stroke" cx="600" cy="20" r="6" />
+    <line class="amberStroke" x1="600" y1="20" x2="682" y2="20" />
+    <circle class="amberFill" cx="682" cy="20" r="6" />
+    <text class="meta" x="693" y="25">55g → 63.5g · 3.8mm</text>
+  </g>
+
+  <!-- Row 4: C3 Equalz Tangerine R2 -->
+  <g transform="translate(0,320)">
+    <text class="name" x="0" y="20">C3 Equalz Tangerine R2</text>
+    <text class="sub" x="0" y="42">linear · PC top / nylon bottom · POM stem</text>
+    <circle class="stroke" cx="705" cy="20" r="6" />
+    <line class="amberStroke" x1="705" y1="20" x2="750" y2="20" />
+    <circle class="amberFill" cx="750" cy="20" r="6" />
+    <text class="meta" x="761" y="25">67g → 72g · 4.0mm</text>
+  </g>
+
+  <text class="axislabel" x="480" y="410">open circle = actuation · filled circle = bottom-out</text>
+
+  <!-- footer tag strip -->
+  <g transform="translate(0,440)">
+    <rect class="stroke" x="0" y="0" width="200" height="34" rx="6" />
+    <text class="sub" x="18" y="22">factory-lubed</text>
+    <rect class="stroke" x="220" y="0" width="200" height="34" rx="6" />
+    <text class="sub" x="238" y="22">tolerance-fixed</text>
+  </g>
+</svg>

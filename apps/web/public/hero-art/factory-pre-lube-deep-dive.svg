@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>thock hero — switch cross-section split open along its stem rails, with a thin muted-terracotta lube film traced along the rail surfaces and the lower-housing contact zone, and a warm-bronze theme dot in the upper margin</title>
+
+  <!-- Muted-terracotta wash — loosely centered on the stem/rail tier, the zone
+       where the factory film is metered onto the rail surfaces. Single splash,
+       single hue. Value oklch(0.61 0.105 42) chosen to sit between the two
+       terracottas already in rotation — durock-t1-deep-dive (0.58 0.115 38)
+       and magnetic-switches-deep-dive (0.62 0.10 45) — while remaining a
+       distinct combination, reserved for this piece's "thin, even coat"
+       character rather than a tactile-feel claim. -->
+  <ellipse cx="600" cy="367" rx="190" ry="118" fill="oklch(0.61 0.105 42 / 0.08)" stroke="none"/>
+
+  <!-- ════════════════════════════════════════════════════════════════════════════
+       COMPOSITION: single switch cross-section, centered horizontally, MX-style
+       three-piece housing (nylon top, nylon bottom) with a POM stem, split open
+       along the stem's rail axis. Three exploded tiers:
+         Tier A: Top housing — y 112–228
+         Tier B: Stem + guide rails (the lube-film subject) — y 265–470
+         Tier C: Bottom housing + spring — the lower contact zone — y 505–690
+       Explode lines at y 252 and y 487, with center anchor dots — family
+       convention shared with durock-t1-deep-dive / gateron-ink-housings-deep-dive.
+
+       The stem rails — the stem's two vertical guide edges that ride inside the
+       housing's guide channels — are drawn running the stem's full travel in
+       tier B. A thin muted-terracotta line is traced directly along both rail
+       edges: the factory film, metered on as a fixed, even coat rather than
+       brushed by hand. A second traced line plus a soft pooling wash sits at
+       the base of tier C, where the stem's pole stubs meet the bottom-housing
+       floor — the lower-housing contact zone, the other place a thin factory
+       dose has to behave consistently instead of pooling.
+       ════════════════════════════════════════════════════════════════════════════ -->
+
+  <!-- ════════════════════════════════════════════════════════════════════════════
+       TIER A — TOP HOUSING (nylon), MX-style trapezoid, wider at the base
+       ════════════════════════════════════════════════════════════════════════════ -->
+
+  <!-- Outer top-housing shell -->
+  <path d="
+    M 410 112
+    L 790 112
+    L 818 228
+    L 382 228
+    Z" />
+
+  <!-- Inner cavity wall thickness — inset ~16 px -->
+  <path d="
+    M 428 128
+    L 772 128
+    L 800 214
+    L 400 214
+    Z" stroke-opacity="0.4"/>
+
+  <!-- Cruciform stem aperture on the top face — MX-standard plus-shaped cutout -->
+  <path d="
+    M 552 112
+    L 668 112
+    L 672 124
+    L 660 124
+    L 660 132
+    L 644 132
+    L 644 124
+    L 576 124
+    L 576 132
+    L 560 132
+    L 560 124
+    L 548 124
+    Z" stroke-opacity="0.7"/>
+
+  <!-- LED notch on the top face, forward of the aperture -->
+  <path d="M 586 112 L 622 112 L 618 120 L 590 120 Z" stroke-opacity="0.55"/>
+
+  <!-- Mounting clip nubs -->
+  <line x1="382" y1="170" x2="372" y2="170" stroke-opacity="0.5"/>
+  <line x1="818" y1="170" x2="828" y2="170" stroke-opacity="0.5"/>
+
+  <!-- ── EXPLODE LINE A ─────────────────────────────────────────────────────── -->
+  <line x1="350" y1="252" x2="850" y2="252" stroke-dasharray="4 6" stroke-opacity="0.32"/>
+  <circle cx="600" cy="252" r="2.5" stroke-opacity="0.52"/>
+
+  <!-- ════════════════════════════════════════════════════════════════════════════
+       TIER B — STEM (POM) + GUIDE RAILS, split open along the rail axis
+       ════════════════════════════════════════════════════════════════════════════ -->
+
+  <!-- Left housing wall — outer face -->
+  <line x1="382" y1="265" x2="382" y2="470" stroke-opacity="0.85"/>
+  <!-- Left housing wall — inner face -->
+  <line x1="404" y1="265" x2="404" y2="470" stroke-opacity="0.35"/>
+
+  <!-- Right housing wall — outer face -->
+  <line x1="818" y1="265" x2="818" y2="470" stroke-opacity="0.85"/>
+  <!-- Right housing wall — inner face -->
+  <line x1="796" y1="265" x2="796" y2="470" stroke-opacity="0.35"/>
+
+  <!-- Housing top interface (tier A / tier B meet) -->
+  <line x1="382" y1="265" x2="818" y2="265" stroke-opacity="0.55"/>
+  <!-- Housing bottom interface (tier B / tier C meet) -->
+  <line x1="382" y1="470" x2="818" y2="470" stroke-opacity="0.55"/>
+
+  <!-- Housing guide-channel ribs — the rail channels the stem's rails ride in -->
+  <rect x="404" y="310" width="10" height="140" stroke-opacity="0.55"/>
+  <rect x="786" y="310" width="10" height="140" stroke-opacity="0.55"/>
+
+  <!-- ── STEM (POM) — cruciform head + straight shaft, split open along its
+       rail axis so both guide rails read in cross-section ─────────────────── -->
+  <path d="
+    M 578 273
+    L 622 273
+    L 622 286
+    L 634 286
+    L 634 300
+    L 566 300
+    L 566 286
+    L 578 286
+    Z" />
+
+  <!-- Stem shaft — straight-sided, no tactile shoulder; this piece is about the
+       rail surfaces, not a tactile event -->
+  <path d="
+    M 566 300
+    L 566 460
+    L 634 460
+    L 634 300
+    Z" />
+
+  <!-- Stem centerline, dashed -->
+  <line x1="600" y1="306" x2="600" y2="454" stroke-opacity="0.4" stroke-dasharray="3 5"/>
+
+  <!-- Stem pole stubs at bottom — mate with the spring socket -->
+  <line x1="581" y1="460" x2="583" y2="478" stroke-opacity="0.5"/>
+  <line x1="619" y1="460" x2="617" y2="478" stroke-opacity="0.5"/>
+
+  <!-- ── LUBE FILM — thin muted-terracotta line traced directly along both
+       stem rail edges, the full length of the stem's travel. A metered,
+       even coat rather than a brushed one. ──────────────────────────────── -->
+  <line x1="570" y1="304" x2="570" y2="456" stroke="oklch(0.61 0.105 42)" stroke-opacity="0.92" stroke-width="3"/>
+  <line x1="630" y1="304" x2="630" y2="456" stroke="oklch(0.61 0.105 42)" stroke-opacity="0.92" stroke-width="3"/>
+
+  <!-- ── EXPLODE LINE B ─────────────────────────────────────────────────────── -->
+  <line x1="350" y1="487" x2="850" y2="487" stroke-dasharray="4 6" stroke-opacity="0.32"/>
+  <circle cx="600" cy="487" r="2.5" stroke-opacity="0.52"/>
+
+  <!-- ════════════════════════════════════════════════════════════════════════════
+       TIER C — BOTTOM HOUSING (nylon) + coil spring — the lower contact zone
+       ════════════════════════════════════════════════════════════════════════════ -->
+
+  <!-- Outer bottom-housing shell -->
+  <path d="
+    M 400 505
+    L 800 505
+    L 800 690
+    L 400 690
+    Z" />
+
+  <!-- Inner floor recess -->
+  <path d="
+    M 416 505
+    L 784 505
+    L 784 676
+    L 416 676
+    Z" stroke-opacity="0.38"/>
+
+  <!-- Central spring well -->
+  <path d="
+    M 560 505
+    L 640 505
+    L 640 545
+    L 560 545
+    Z" stroke-opacity="0.58"/>
+
+  <!-- ── LOWER-HOUSING CONTACT ZONE — soft terracotta pooling wash where the
+       pole stubs meet the housing floor, plus a thin traced film line along
+       the floor itself. Tight housing tolerances hold this as a thin, even
+       coat instead of letting it pool or dry unevenly. ─────────────────── -->
+  <ellipse cx="600" cy="513" rx="150" ry="16" fill="oklch(0.61 0.105 42 / 0.16)" stroke="none"/>
+  <line x1="460" y1="520" x2="740" y2="520" stroke="oklch(0.61 0.105 42)" stroke-opacity="0.85" stroke-width="2.5"/>
+  <circle cx="583" cy="478" r="3" fill="oklch(0.61 0.105 42)" stroke="none" opacity="0.92"/>
+  <circle cx="617" cy="478" r="3" fill="oklch(0.61 0.105 42)" stroke="none" opacity="0.92"/>
+
+  <!-- Coil spring — stacked ellipses, 9 coils -->
+  <ellipse cx="600" cy="552" rx="30" ry="5.5"/>
+  <ellipse cx="600" cy="564" rx="30" ry="5.5"/>
+  <ellipse cx="600" cy="576" rx="30" ry="5.5"/>
+  <ellipse cx="600" cy="588" rx="30" ry="5.5"/>
+  <ellipse cx="600" cy="600" rx="30" ry="5.5"/>
+  <ellipse cx="600" cy="612" rx="30" ry="5.5"/>
+  <ellipse cx="600" cy="624" rx="30" ry="5.5"/>
+  <ellipse cx="600" cy="636" rx="30" ry="5.5"/>
+  <ellipse cx="600" cy="648" rx="30" ry="5.5"/>
+  <line x1="600" y1="545" x2="600" y2="655" stroke-opacity="0.32" stroke-dasharray="2 4"/>
+
+  <!-- PCB mount legs — two pins + center support post -->
+  <circle cx="500" cy="680" r="5.5"/>
+  <circle cx="700" cy="680" r="5.5"/>
+  <circle cx="600" cy="680" r="4.5" stroke-opacity="0.55"/>
+
+  <!-- Side rail mount nub stubs -->
+  <line x1="416" y1="505" x2="416" y2="522" stroke-opacity="0.45"/>
+  <line x1="784" y1="505" x2="784" y2="522" stroke-opacity="0.45"/>
+
+  <!-- ── DIDACTIC MEASUREMENT TICKS (left margin) ─────────────────────────────── -->
+  <g stroke-opacity="0.28">
+    <line x1="350" y1="170" x2="362" y2="170"/>
+    <line x1="350" y1="368" x2="362" y2="368"/>
+    <line x1="350" y1="598" x2="362" y2="598"/>
+  </g>
+  <line x1="356" y1="170" x2="356" y2="598" stroke-opacity="0.14" stroke-dasharray="2 6"/>
+
+  <!-- ── LABEL ZONE — faint IBM Plex Sans micro annotations ───────────────────── -->
+  <text x="420" y="140" font-family="'IBM Plex Sans', system-ui, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" fill-opacity="0.50" stroke="none" letter-spacing="0.05em" text-transform="uppercase">TOP HOUSING · NYLON</text>
+  <text x="420" y="358" font-family="'IBM Plex Sans', system-ui, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" fill-opacity="0.50" stroke="none" letter-spacing="0.05em">STEM · POM</text>
+  <text x="680" y="358" font-family="'IBM Plex Sans', system-ui, sans-serif" font-size="11" fill="oklch(0.61 0.105 42)" fill-opacity="0.85" stroke="none" letter-spacing="0.05em">LUBE FILM · RAIL</text>
+  <text x="420" y="650" font-family="'IBM Plex Sans', system-ui, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" fill-opacity="0.50" stroke="none" letter-spacing="0.05em" text-transform="uppercase">BOTTOM HOUSING · NYLON</text>
+  <text x="680" y="650" font-family="'IBM Plex Sans', system-ui, sans-serif" font-size="11" fill="oklch(0.61 0.105 42)" fill-opacity="0.85" stroke="none" letter-spacing="0.05em">CONTACT ZONE</text>
+
+  <!-- "LUBE FILM · RAIL" leader to the right rail line -->
+  <line x1="680" y1="352" x2="632" y2="330" stroke-opacity="0.35" stroke-width="1"/>
+  <!-- "CONTACT ZONE" leader to the floor film line -->
+  <line x1="680" y1="644" x2="700" y2="520" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- ── JetBrains Mono technical value — process callout ─────────────────────── -->
+  <text x="420" y="738" font-family="'JetBrains Mono', 'IBM Plex Mono', ui-monospace, monospace" font-size="10" fill="oklch(0.78 0.005 90)" fill-opacity="0.38" stroke="none" letter-spacing="0.03em">FACTORY PRE-LUBE — METERED FILM, RAIL SURFACES + LOWER CONTACT ZONE</text>
+
+  <!-- ── BRONZE THEME DOT — family ornamental anchor, upper-right margin ───────── -->
+  <circle cx="1148" cy="92" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

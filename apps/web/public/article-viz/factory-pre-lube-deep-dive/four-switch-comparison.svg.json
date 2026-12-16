@@ -1,0 +1,25 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-16T00:00:00.000Z",
+  "commit": "f0801dccea008a66e35f22287362e8700fe0eb08",
+  "kind": "inline-viz",
+  "article_slug": "factory-pre-lube-deep-dive",
+  "article_pillar": "deep-dives",
+  "section_anchor": "Four switches, one shared recipe",
+  "brief_summary": "Horizontal comparison ladder of the four catalog switches named in the article, plotting actuation force to bottom-out force on a shared 0-80g axis alongside travel distance and housing/stem material, to show that each factory-lubed switch pairs its lube job with a distinct housing recipe rather than a single shared formula.",
+  "target": "apps/web/public/article-viz/factory-pre-lube-deep-dive/four-switch-comparison.svg",
+  "splash_color": { "name": "amber", "oklch": "oklch(0.78 0.10 80)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "JetBrains Mono"],
+  "data_sources": [
+    "data/switches/akko-v3-cream-blue-pro.json — actuation 45, bottomOut 55, travelMm 3.3, housingTop pc, housingBottom nylon, stem pom, type tactile",
+    "data/switches/gateron-pro-3-yellow.json — actuation 50, bottomOut 67, travelMm 4.0, housingTop pc, housingBottom nylon, stem pom, type linear",
+    "data/switches/tecsee-sapphire-v2.json — actuation 55, bottomOut 63.5, travelMm 3.8, housingTop pc, housingBottom pc, stem mixed, type tactile",
+    "data/switches/c3-tangerine-r2.json — actuation 67, bottomOut 72, travelMm 4.0, housingTop pc, housingBottom nylon, stem pom, type linear"
+  ],
+  "outputs": ["apps/web/public/article-viz/factory-pre-lube-deep-dive/four-switch-comparison.svg"],
+  "warnings": []
+}

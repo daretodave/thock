@@ -1,0 +1,25 @@
+{
+  "generated_by": "brander",
+  "engine": "hand-authored SVG (no raster pipeline)",
+  "at": "2026-12-16T00:00:00.000Z",
+  "commit": "f0801dccea008a66e35f22287362e8700fe0eb08",
+  "kind": "hero-art",
+  "source": null,
+  "tokens_snapshot": "sha256:2fc8f9a4d018f5163f5c24cfec035ccd29f23cef214f6caa36c77ab69985c15b",
+  "fonts": ["IBM Plex Sans", "JetBrains Mono"],
+  "slug": "factory-pre-lube-deep-dive",
+  "pillar": "deep-dives",
+  "subject": "switch cross-section split open along its stem rails, with a thin lube film traced along the rail surfaces and the lower-housing contact zone — mirrors the article's heroImageAlt",
+  "motif": "switch cross-section, exploded three-tier view",
+  "splashHue": "muted terracotta",
+  "splashColor": "oklch(0.61 0.105 42)",
+  "canvas": "1200x750",
+  "strokeWeight": "2px",
+  "strokeColor": "oklch(0.78 0.005 90)",
+  "outputs": [
+    "apps/web/public/hero-art/factory-pre-lube-deep-dive.svg",
+    "apps/web/public/hero-art/factory-pre-lube-deep-dive.svg.json"
+  ],
+  "warnings": [],
+  "notes": "MX-style single-switch cross-section, three exploded tiers: (A) top housing — nylon, trapezoid shell with cruciform stem aperture and LED notch, unchanged from the family template; (B) POM stem with a straight (non-tactile) shaft split open along its rail axis — the stem's two vertical guide rails run the full stem travel (y 304-456) flanked by the housing's guide-channel ribs, and a thin muted-terracotta line is traced directly along both rail edges to depict the factory film as a metered, even coat rather than a brushed one; (C) bottom housing — nylon, with spring well, 9-coil spring, and PCB pin contacts, plus a soft terracotta pooling wash and a second traced film line across the floor where the stem's pole stubs contact the housing — the lower-housing contact zone named in the article and the heroImageAlt. Splash value oklch(0.61 0.105 42) chosen to sit between the two terracottas already in rotation — durock-t1-deep-dive (0.58 0.115 38) and magnetic-switches-deep-dive (0.62 0.10 45) — as a distinct combination reserved for this piece's 'thin, even coat' character, picked over ochre per the brief's approved-palette guidance (avoiding a literal amber/yellow read). Micro IBM Plex Sans labels (TOP HOUSING · NYLON, STEM · POM, LUBE FILM · RAIL, BOTTOM HOUSING · NYLON, CONTACT ZONE) with two leader lines at reduced opacity pointing to the traced rail and floor film. JetBrains Mono technical callout at bottom margin is descriptive only, no fabricated numeric specs. Brass-bronze ornamental dot at top-right (1148, 92) and left-margin ruler ticks at tier midpoints per family convention. Background transparent, light-mode safe."
+}
