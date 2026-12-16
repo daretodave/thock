@@ -3,7 +3,7 @@
 > Last pass: 2026-11-26 at commit 166fbed4
 > Pass count: 447
 > Posture: bold
-> Last field research: 2026-12-06
+> Last field research: 2026-12-16
 
 ## Pending
 
@@ -112,6 +112,8 @@
 - estimated chunks: unknown until specced
 - conflicts: none known.
 - generator: research · filed 2026-11-18
+- re-evidence:
+  - 2026-12-16 · field · +0 · group-buy guides now cite multiple customs and duty changes, not one region's rule, as a growing reason landed costs and shipping timelines are less predictable than before.
 
 ### [ ] [score 6.0] Switch comparison tools standardize on force-curve charts
 - proposed: 2026-11-18 (research)
@@ -125,6 +127,7 @@
   - 2026-11-24 · field · +0 · switch-comparison tools now foreground interactable force-curve graphs and side-by-side spec tables as the default comparison surface, with preference-quiz style finders layered on top rather than re…
   - 2026-12-03 · field · +0 · independent switch-comparison tools and quiz-style finders now treat an interactive force-versus-travel curve, not a static table, as the default comparison view, often layering a short preference qu…
   - 2026-12-06 · field · +0 · Independent comparison and recommender sites for switches converge on the same tooling shape: a side-by-side compare view, a filterable spec table, and a force or travel graph, with at least one site…
+  - 2026-12-16 · field · +0 · independent switch databases and test sites are converging on overlay and side-by-side force-curve charts, often letting a reader select several switches at once to compare depth-versus-force lines.
 
 ### [ ] [score 4.2] `SMOKE_SAMPLE` nightly-breadth split was never wired — per-commit `pnpm e2e` already runs the full 1770-canonical-URL set every tick
 - kind: guard
@@ -174,6 +177,8 @@
 - estimated chunks: unknown until specced
 - conflicts: none known.
 - generator: research · filed 2026-12-06
+- re-evidence:
+  - 2026-12-16 · field · +0 · adjustable, software-tuned actuation depth is now marketed as the default switch feature in new releases, though independent testing finds boards often miss the exact depth selected in software.
 
 ## Considered (below threshold)
 
