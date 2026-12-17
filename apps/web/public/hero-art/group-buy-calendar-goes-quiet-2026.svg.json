@@ -1,0 +1,36 @@
+{
+  "generated_by": "brander",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-17T00:00:00Z",
+  "commit": "d0d1b616cc40f07d944910875f699dcdd7a387a5",
+  "kind": "hero-art",
+  "article_slug": "group-buy-calendar-goes-quiet-2026",
+  "article_pillar": "news",
+  "brief_summary": "Hero art for the news-pillar piece on thock's group-buy tracker going quiet: 18 group buys closed between March 31 and September 22, 2026, then zero tracker activity for 82 days through the December 13 publication date. No single product or vendor is the subject, so the news/vendor-piece 'layout silhouette or vendor glyph' convention is reinterpreted per the article's own frontmatter heroImageAlt as a horizontal calendar/timeline strip.",
+  "target": "apps/web/public/hero-art/group-buy-calendar-goes-quiet-2026.svg",
+  "source": "apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx frontmatter heroImageAlt; plan/bearings.md news/vendor-piece convention (layout silhouette or vendor glyph, reinterpreted)",
+  "template": "directive: simple line drawing + single splash of color illustrative of subject; news default of a vendor glyph/layout silhouette does not apply since the article's subject is the tracker's own calendar, not a product — reinterpreted as a horizontal calendar strip per heroImageAlt",
+  "size": [1200, 750],
+  "subject": "A horizontal calendar/timeline baseline running left to right. A dense, tightly spaced cluster of eighteen small filled dots occupies the left two-thirds (late March through September 22, 2026 — the eighteen closed group buys, including a same-day pair and a one-day-apart pair), ending in three fading, shrinking dots that thin out and stop entirely at the point activity ceased. An amber focal dot marks September 22 itself, the final recorded close, with a soft amber wash behind the transition. The remaining right third is a long dashed, empty line (the 82 silent days through December 13) ending at a hollow, dashed 'today' marker. A hushed italic Newsreader annotation reading '82 days quiet' sits above the empty stretch. Sparse month markers (MAR 31, SEP 22, DEC 13) anchor the strip without forming a literal grid. Bronze theme dot at the upper-right margin.",
+  "splash_color": {
+    "name": "amber",
+    "oklch": "oklch(0.78 0.10 80)"
+  },
+  "accent_color": {
+    "name": "warm-bronze (theme accent)",
+    "oklch": "oklch(0.80 0.135 75)"
+  },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "stroke_weight": "2px",
+  "canvas": "1200x750",
+  "background": "transparent (light-mode safe per house style)",
+  "tokens_snapshot": "design/tokens.css",
+  "tokens_sha256": "2fc8f9a4d018f5163f5c24cfec035ccd29f23cef214f6caa36c77ab69985c15b",
+  "fonts": ["JetBrains Mono", "Newsreader"],
+  "alt": "A horizontal calendar strip rendered in warm-grey line art showing a dense cluster of small filled dots across the spring and summer months, thinning out and then stopping entirely, with a long dashed line stretching empty across autumn into December and a small warm-bronze dot anchoring the upper-right margin.",
+  "data_sources": [],
+  "outputs": [
+    "apps/web/public/hero-art/group-buy-calendar-goes-quiet-2026.svg"
+  ],
+  "warnings": []
+}

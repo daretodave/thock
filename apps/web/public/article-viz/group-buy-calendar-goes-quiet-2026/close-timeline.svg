@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>thock inline viz — eighteen 2026 group-buy closes clustered March through September, then an 82-day empty stretch to December 13</title>
+
+  <!-- Baseline axis -->
+  <line x1="60" y1="230" x2="1140" y2="230" stroke-opacity="0.45"/>
+
+  <!-- Month ticks, March through December -->
+  <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.5" text-anchor="middle">
+    <text x="120" y="258">Mar</text>
+    <text x="210" y="258">Apr</text>
+    <text x="300" y="258">May</text>
+    <text x="390" y="258">Jun</text>
+    <text x="480" y="258">Jul</text>
+    <text x="570" y="258">Aug</text>
+    <text x="660" y="258">Sep</text>
+    <text x="810" y="258">Oct</text>
+    <text x="960" y="258">Nov</text>
+    <text x="1090" y="258">Dec</text>
+  </g>
+  <g stroke="oklch(0.78 0.005 90)" stroke-opacity="0.25">
+    <line x1="120" y1="222" x2="120" y2="238"/>
+    <line x1="210" y1="222" x2="210" y2="238"/>
+    <line x1="300" y1="222" x2="300" y2="238"/>
+    <line x1="390" y1="222" x2="390" y2="238"/>
+    <line x1="480" y1="222" x2="480" y2="238"/>
+    <line x1="570" y1="222" x2="570" y2="238"/>
+    <line x1="660" y1="222" x2="660" y2="238"/>
+    <line x1="810" y1="222" x2="810" y2="238"/>
+    <line x1="960" y1="222" x2="960" y2="238"/>
+    <line x1="1090" y1="222" x2="1090" y2="238"/>
+  </g>
+
+  <!-- Eighteen closed-buy dots, clustered Apr 14 through Sep 22, roughly evenly spread across that span for legibility -->
+  <g fill="oklch(0.78 0.10 80)" stroke="oklch(0.78 0.10 80)" stroke-width="1.5">
+    <circle cx="200" cy="230" r="6"/>
+    <circle cx="276" cy="230" r="6"/>
+    <circle cx="298" cy="230" r="6"/>
+    <circle cx="322" cy="230" r="6"/>
+    <circle cx="332" cy="230" r="6"/>
+    <circle cx="336" cy="230" r="6"/>
+    <circle cx="372" cy="230" r="6"/>
+    <circle cx="398" cy="230" r="6"/>
+    <circle cx="402" cy="230" r="6"/>
+    <circle cx="420" cy="230" r="6"/>
+    <circle cx="438" cy="230" r="6"/>
+    <circle cx="438" cy="230" r="6"/>
+    <circle cx="464" cy="230" r="6"/>
+    <circle cx="472" cy="230" r="6"/>
+    <circle cx="540" cy="230" r="6"/>
+    <circle cx="552" cy="230" r="6"/>
+    <circle cx="630" cy="230" r="6"/>
+    <circle cx="662" cy="230" r="6"/>
+  </g>
+
+  <!-- 33-day bracket, Aug 12 close to Sep 14 close -->
+  <path d="M 552 206 Q 596 186 630 206" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.5" stroke-dasharray="3 5"/>
+  <text x="596" y="178" font-family="Newsreader, serif" font-style="italic" font-size="14" text-anchor="middle" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.72">33 days</text>
+
+  <!-- Labels for opening and final close -->
+  <text x="200" y="300" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="13" text-anchor="middle" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.7">first close</text>
+  <text x="200" y="320" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="13" text-anchor="middle" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.55">2026-04-14</text>
+  <text x="662" y="300" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="13" text-anchor="middle" fill="oklch(0.78 0.10 80)" stroke="none" font-weight="600">last close</text>
+  <text x="662" y="320" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="13" text-anchor="middle" fill="oklch(0.78 0.10 80)" stroke="none">2026-09-22</text>
+
+  <!-- Empty dashed stretch, Sep 22 close to Dec 13 publication -->
+  <line x1="662" y1="230" x2="1090" y2="230" stroke="oklch(0.78 0.10 80)" stroke-opacity="0.6" stroke-dasharray="2 10" stroke-width="3"/>
+
+  <!-- "Today" marker at Dec 13 -->
+  <circle cx="1090" cy="230" r="11" fill="none" stroke="oklch(0.78 0.10 80)" stroke-width="2.5"/>
+  <circle cx="1090" cy="230" r="19" stroke="oklch(0.78 0.10 80)" stroke-opacity="0.4"/>
+  <text x="1090" y="158" font-family="IBM Plex Sans, sans-serif" font-size="19" text-anchor="middle" fill="oklch(0.78 0.10 80)" stroke="none" font-weight="700">today</text>
+  <text x="1090" y="182" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="14" text-anchor="middle" fill="oklch(0.78 0.10 80)" stroke="none">2026-12-13</text>
+
+  <!-- 82-day gap label, centered over the empty stretch -->
+  <text x="876" y="300" font-family="Newsreader, serif" font-style="italic" font-size="20" text-anchor="middle" fill="oklch(0.78 0.10 80)" stroke="none" font-weight="600">82 days, zero new records</text>
+
+  <!-- Legend chips -->
+  <rect x="300" y="360" width="280" height="54" rx="6" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.4"/>
+  <circle cx="330" cy="387" r="6" fill="oklch(0.78 0.10 80)" stroke="oklch(0.78 0.10 80)"/>
+  <text x="352" y="392" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.85">closed buy (18 total, Mar–Sep)</text>
+
+  <rect x="620" y="360" width="280" height="54" rx="6" stroke="oklch(0.78 0.10 80)" stroke-opacity="0.6"/>
+  <line x1="650" y1="387" x2="670" y2="387" stroke="oklch(0.78 0.10 80)" stroke-dasharray="2 5" stroke-width="3"/>
+  <text x="686" y="392" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.85">no new record since Sep 22</text>
+
+  <!-- Brass theme dot -->
+  <circle cx="1170" cy="38" r="5" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

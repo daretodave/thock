@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1200 750"
+     preserveAspectRatio="xMidYMid meet"
+     fill="none"
+     stroke="oklch(0.78 0.005 90)"
+     stroke-width="2"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     role="img"
+     aria-label="A horizontal calendar strip rendered in warm-grey line art showing a dense cluster of small filled dots across the spring and summer months, thinning out and then stopping entirely, with a long dashed line stretching empty across autumn into December and a small warm-bronze dot anchoring the upper-right margin">
+  <title>thock hero — 2026 group-buy calendar going quiet after September 22</title>
+
+  <!-- ================================================================
+       News-pillar hero: layout silhouette reinterpreted as a calendar
+       / timeline strip per the article's own heroImageAlt, since this
+       piece has no single product or vendor subject — it's about the
+       tracker's own pipeline going quiet. Eighteen small dots run left
+       to right across a dense, tightly-packed cluster (late March
+       through September 22, the eighteen closed 2026 group buys),
+       thin into a few fading dots, then stop. A long dashed line
+       continues empty across the remaining right third of the strip
+       (the 82 silent days through the December 13 publication date),
+       ending at a hollow, dashed "today" marker. An amber wash sits
+       behind the final dense dot and the point where the line goes
+       quiet, with an amber focal dot marking September 22 itself —
+       the last recorded close. Bronze theme dot at the upper-right
+       margin. Background: transparent (light-mode safe per house
+       style). Splash: amber oklch(0.78 0.10 80), matching this
+       article's inline-viz accent. Theme: bronze oklch(0.80 0.135 75).
+       ================================================================ -->
+
+  <!-- Amber wash behind the tail of the dense cluster and the point
+       where activity stops -->
+  <ellipse cx="700" cy="420" rx="260" ry="150" fill="oklch(0.78 0.10 80 / 0.08)" stroke="none"/>
+
+  <!-- ============================================================
+       BASELINE — the calendar strip itself
+  ============================================================ -->
+  <line x1="100" y1="420" x2="780" y2="420" stroke-opacity="0.55"/>
+
+  <!-- ============================================================
+       DENSE CLUSTER — eighteen closed 2026 group buys,
+       late March through September 22
+  ============================================================ -->
+  <g stroke-opacity="0.85">
+    <circle cx="110" cy="420" r="5"/>
+    <circle cx="144" cy="420" r="5"/>
+    <circle cx="179" cy="420" r="5"/>
+    <circle cx="217" cy="420" r="5"/>
+    <circle cx="263" cy="420" r="5"/>
+    <circle cx="267" cy="420" r="5"/>
+    <circle cx="290" cy="420" r="5"/>
+    <circle cx="332" cy="420" r="5"/>
+    <circle cx="370" cy="420" r="5"/>
+    <circle cx="412" cy="420" r="5"/>
+    <circle cx="462" cy="414" r="5"/>
+    <circle cx="462" cy="426" r="5"/>
+    <circle cx="516" cy="420" r="5"/>
+    <circle cx="547" cy="420" r="5"/>
+    <circle cx="577" cy="420" r="5"/>
+    <circle cx="619" cy="420" r="5"/>
+    <circle cx="746" cy="420" r="5"/>
+  </g>
+
+  <!-- Final close — September 22, the last recorded entry, the
+       article's actual hinge point -->
+  <circle cx="780" cy="420" r="7" fill="oklch(0.78 0.10 80 / 0.9)" stroke="oklch(0.78 0.10 80)" stroke-width="1.6"/>
+
+  <!-- Thinning — activity fading before it stops entirely -->
+  <g stroke="none">
+    <circle cx="804" cy="420" r="4" fill="oklch(0.78 0.005 90)" fill-opacity="0.5"/>
+    <circle cx="832" cy="420" r="3" fill="oklch(0.78 0.005 90)" fill-opacity="0.28"/>
+    <circle cx="862" cy="420" r="2" fill="oklch(0.78 0.005 90)" fill-opacity="0.12"/>
+  </g>
+
+  <!-- ============================================================
+       SILENCE — 82 empty days, late September through
+       the December 13 publication date
+  ============================================================ -->
+  <line x1="882" y1="420" x2="1096" y2="420" stroke-opacity="0.38" stroke-dasharray="2 10"/>
+
+  <!-- Today / publication-date marker — hollow, dashed, unresolved -->
+  <circle cx="1100" cy="420" r="6" stroke-opacity="0.5" stroke-dasharray="3 4"/>
+
+  <!-- Leader line + annotation marking the silent stretch -->
+  <path d="M 960 405 L 960 380" stroke-opacity="0.3" stroke-dasharray="2 4"/>
+  <text x="960" y="366" font-family="Newsreader, 'Iowan Old Style', Georgia, serif" font-style="italic" font-size="19" fill="oklch(0.78 0.005 90)" fill-opacity="0.55" text-anchor="middle" stroke="none">82 days quiet</text>
+
+  <!-- ============================================================
+       MONTH MARKERS — sparse, not a literal grid
+  ============================================================ -->
+  <g font-family="'JetBrains Mono','IBM Plex Mono',ui-monospace,monospace" font-size="13" letter-spacing="1.2" text-anchor="middle" stroke="none">
+    <line x1="110" y1="432" x2="110" y2="438" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.5"/>
+    <text x="110" y="454" fill="oklch(0.78 0.005 90)" fill-opacity="0.65">MAR 31</text>
+
+    <line x1="780" y1="432" x2="780" y2="438" stroke="oklch(0.78 0.10 80)" stroke-opacity="0.7"/>
+    <text x="780" y="454" fill="oklch(0.78 0.10 80)" fill-opacity="0.85">SEP 22</text>
+
+    <line x1="1100" y1="432" x2="1100" y2="438" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.3"/>
+    <text x="1100" y="454" fill="oklch(0.78 0.005 90)" fill-opacity="0.4">DEC 13</text>
+  </g>
+
+  <!-- Bronze theme dot — family ornamental anchor -->
+  <circle cx="1146" cy="56" r="7" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

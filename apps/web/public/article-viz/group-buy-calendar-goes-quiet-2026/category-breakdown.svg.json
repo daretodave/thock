@@ -1,0 +1,28 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-13T14:00:00.000Z",
+  "commit": "d0d1b616cc40f07d944910875f699dcdd7a387a5",
+  "kind": "inline-viz",
+  "article_slug": "group-buy-calendar-goes-quiet-2026",
+  "article_pillar": "news",
+  "section_anchor": "The year, by the numbers",
+  "brief_summary": "Two stacked breakdowns of the same eighteen 2026 closed group buys. The top strip sorts by product category: 12 GMK CYL keycap sets (amber-highlighted chip), 4 boards, and 2 other-profile keycap sets (GSK and DCS). The bottom strip sorts by hosting vendor as horizontal bars: KBDfans 8 (amber-highlighted, longest bar), Divinikey 4, CannonKeys 3, NovelKeys 1, Delta Key Co. 1, Wuque Studio 1.",
+  "target": "apps/web/public/article-viz/group-buy-calendar-goes-quiet-2026/category-breakdown.svg",
+  "splash_color": { "name": "amber", "oklch": "oklch(0.78 0.10 80)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "JetBrains Mono"],
+  "data_sources": [
+    "data/group-buys/*.json (18 records) — productKind field: 4 'board' records (wuque-studio-paper80-whatever-studio, cannonkeys-nyawice, cannonkeys-mode-sonnet-r2, cannonkeys-blaine-v2-se), 14 'keycap-set' records",
+    "data/group-buys/*.json — slug/name fields: 12 of the 14 keycap-set records are GMK CYL (ishtar-r2, king-of-the-seas, greg-2, prussian-alert, selene, ramune, pandemonium, masterpiece-r2, ta-neo, og-extensions, orange-alert, just-beachy); 2 are other profiles — kbdfans-gsk-sweet-nightmare (GSK) and divinikey-dcs-dolch (DCS)",
+    "data/group-buys/*.json — vendorSlug field tally: kbdfans 8, divinikey 4, cannonkeys 3, novelkeys 1, deltakeyco 1, wuque-studio 1",
+    "article body, 'The year, by the numbers' — 'Twelve were keycap sets in GMK's CYL cylindrical sub-line... Four were boards... The remaining two keycap runs broke from the CYL mold entirely'",
+    "article body — 'KBDfans hosted the largest share of the year's activity by a comfortable margin: eight of the eighteen closed buys ran through its storefront... Divinikey ran four, CannonKeys three, and NovelKeys, Delta Key Co., and Wuque Studio one apiece'"
+  ],
+  "outputs": [
+    "apps/web/public/article-viz/group-buy-calendar-goes-quiet-2026/category-breakdown.svg"
+  ],
+  "warnings": []
+}

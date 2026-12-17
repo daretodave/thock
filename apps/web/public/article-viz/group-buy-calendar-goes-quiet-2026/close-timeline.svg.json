@@ -1,0 +1,30 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-13T14:00:00.000Z",
+  "commit": "d0d1b616cc40f07d944910875f699dcdd7a387a5",
+  "kind": "inline-viz",
+  "article_slug": "group-buy-calendar-goes-quiet-2026",
+  "article_pillar": "news",
+  "section_anchor": "Then the calendar stopped",
+  "brief_summary": "Horizontal timeline from March through December 2026. Eighteen small amber dots cluster between the first close (2026-04-14) and the last close (2026-09-22), with one dot pair doubled to represent the same-day close on 2026-07-01 and a dashed bracket marking the 33-day gap between the 2026-08-12 and 2026-09-14 closes. After the last dot, an empty dashed amber line runs to a ringed 'today' marker at 2026-12-13, captioned '82 days, zero new records'.",
+  "target": "apps/web/public/article-viz/group-buy-calendar-goes-quiet-2026/close-timeline.svg",
+  "splash_color": { "name": "amber", "oklch": "oklch(0.78 0.10 80)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader", "JetBrains Mono"],
+  "data_sources": [
+    "data/group-buys/*.json (18 records, all status: closed) — eighteen closed group buys with endDate spanning 2026-04-14 (wuque-studio-paper80-whatever-studio) through 2026-09-22 (divinikey-gmk-cyl-just-beachy)",
+    "article body, 'The year, by the numbers' — 'Between wuque-studio-paper80-whatever-studio opening the calendar on March 31 and divinikey-gmk-cyl-just-beachy closing it on September 22, thock's tracker logged eighteen group buys'",
+    "article body, 'The one outlier inside that run was a 33-day gap between NovelKeys' gmk-cyl-og-extensions closing August 12 and Divinikey's gmk-cyl-orange-alert closing September 14'",
+    "article body, 'deltakeyco-gmk-cyl-pandemonium and divinikey-dcs-dolch even closed on the exact same day, July 1'",
+    "article body, 'Eighty-two days is, by a wide margin, the longest stretch the 2026 tracker has gone without a new closed record' — gap computed from the 2026-09-22 last close to the 2026-12-13 publishedAt date"
+  ],
+  "outputs": [
+    "apps/web/public/article-viz/group-buy-calendar-goes-quiet-2026/close-timeline.svg"
+  ],
+  "warnings": [
+    "Dot x-positions are spaced for legibility, not to exact pixel-proportional date scale; the two labeled dates (2026-04-14 first close, 2026-09-22 last close) and the dashed-stretch length are the load-bearing facts, not individual unlabeled dot positions."
+  ]
+}

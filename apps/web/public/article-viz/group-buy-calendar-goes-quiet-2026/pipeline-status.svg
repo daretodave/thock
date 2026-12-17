@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>thock inline viz — all five group-buy tracker status values, with closed at eighteen and live, announced, delayed, and cancelled each at zero</title>
+
+  <text x="600" y="54" font-family="Newsreader, serif" font-style="italic" font-size="18" text-anchor="middle" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.85">every record on thock's tracker sits in one bucket</text>
+
+  <!-- Baseline -->
+  <line x1="100" y1="340" x2="1100" y2="340" stroke-opacity="0.4"/>
+
+  <!-- closed: 18, tall filled bar -->
+  <rect x="140" y="110" width="140" height="230" rx="6" fill="oklch(0.78 0.10 80 / 0.2)" stroke="oklch(0.78 0.10 80)" stroke-width="2.5"/>
+  <text x="210" y="100" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="26" font-weight="600" text-anchor="middle" fill="oklch(0.78 0.10 80)" stroke="none">18</text>
+  <text x="210" y="368" font-family="IBM Plex Sans, sans-serif" font-size="14" text-anchor="middle" fill="oklch(0.78 0.10 80)" stroke="none" font-weight="600">closed</text>
+
+  <!-- live: 0 -->
+  <rect x="360" y="326" width="140" height="14" rx="5" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.45" stroke-dasharray="2 6"/>
+  <text x="430" y="310" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="22" text-anchor="middle" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.55">0</text>
+  <text x="430" y="368" font-family="IBM Plex Sans, sans-serif" font-size="14" text-anchor="middle" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.6">live</text>
+
+  <!-- announced: 0 -->
+  <rect x="580" y="326" width="140" height="14" rx="5" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.45" stroke-dasharray="2 6"/>
+  <text x="650" y="310" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="22" text-anchor="middle" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.55">0</text>
+  <text x="650" y="368" font-family="IBM Plex Sans, sans-serif" font-size="14" text-anchor="middle" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.6">announced</text>
+
+  <!-- delayed: 0 -->
+  <rect x="800" y="326" width="140" height="14" rx="5" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.45" stroke-dasharray="2 6"/>
+  <text x="870" y="310" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="22" text-anchor="middle" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.55">0</text>
+  <text x="870" y="368" font-family="IBM Plex Sans, sans-serif" font-size="14" text-anchor="middle" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.6">delayed</text>
+
+  <!-- cancelled: 0 -->
+  <rect x="940" y="326" width="140" height="14" rx="5" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.45" stroke-dasharray="2 6"/>
+  <text x="1010" y="310" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="22" text-anchor="middle" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.55">0</text>
+  <text x="1010" y="368" font-family="IBM Plex Sans, sans-serif" font-size="14" text-anchor="middle" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.6">cancelled</text>
+
+  <!-- Brass theme dot -->
+  <circle cx="1170" cy="38" r="5" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

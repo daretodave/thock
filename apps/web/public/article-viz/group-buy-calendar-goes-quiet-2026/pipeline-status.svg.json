@@ -1,0 +1,25 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-13T14:00:00.000Z",
+  "commit": "d0d1b616cc40f07d944910875f699dcdd7a387a5",
+  "kind": "inline-viz",
+  "article_slug": "group-buy-calendar-goes-quiet-2026",
+  "article_pillar": "news",
+  "section_anchor": "Then the calendar stopped",
+  "brief_summary": "Five status buckets rendered as bars: 'closed' at 18 shown as a tall filled amber bar, and 'live', 'announced', 'delayed', 'cancelled' each shown as a near-zero outlined dashed bar labeled 0, illustrating that every one of thock's 2026 group-buy records sits in the closed bucket and none sit in the other four tracker statuses.",
+  "target": "apps/web/public/article-viz/group-buy-calendar-goes-quiet-2026/pipeline-status.svg",
+  "splash_color": { "name": "amber", "oklch": "oklch(0.78 0.10 80)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["Newsreader", "IBM Plex Sans", "JetBrains Mono"],
+  "data_sources": [
+    "data/group-buys/*.json — all 18 records carry status: closed; zero records with status live, announced, delayed, or cancelled",
+    "article body, 'Then the calendar stopped' — 'The tracker's status field has exactly five possible values — closed, live, announced, delayed, and cancelled — and right now, eighteen records sit in the first bucket and zero sit in any of the other four'"
+  ],
+  "outputs": [
+    "apps/web/public/article-viz/group-buy-calendar-goes-quiet-2026/pipeline-status.svg"
+  ],
+  "warnings": []
+}
