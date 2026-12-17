@@ -2817,7 +2817,7 @@
 - article-b: apps/web/src/content/articles/why-stabilizers-rattle-deep-dive.mdx
 - action: add [why-stabilizers-rattle-deep-dive](/article/why-stabilizers-rattle-deep-dive) to factory-pre-lube-deep-dive body, or vice versa
 
-### [HOT PURSUIT] [content-gap] [7] news pillar — 1 of ≥2 articles in last 30d
+### [x] [HOT PURSUIT] [content-gap] [7] news pillar — 1 of ≥2 articles in last 30d — addressed in c5a33101, closes #1116
 - category: content-gaps
 - impact: 7 (Rule 1 sliding window — hot-pursuit)
 - ease: 5 (one new article per tick via /ship-content)
@@ -2840,3 +2840,180 @@
 - updatedAt: 2026-12-10
 - lastContentCommitAt: 2026-12-16
 - action: bump updatedAt in factory-pre-lube-deep-dive.mdx's frontmatter to 2026-12-16 (or later)
+
+### [ ] [cross-links] [4.5] group-buy-calendar-goes-quiet-2026 ↔ cannonkeys-mass80-extras-restock — no prose cross-link (same pillar, ≥2 shared tags: group-buy, vendor)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: group-buy, vendor
+- article-a: apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx
+- article-b: apps/web/src/content/articles/cannonkeys-mass80-extras-restock.mdx
+- action: add [cannonkeys-mass80-extras-restock](/article/cannonkeys-mass80-extras-restock) to group-buy-calendar-goes-quiet-2026 body, or vice versa
+
+### [ ] [cross-links] [4.5] group-buy-calendar-goes-quiet-2026 ↔ divinikey-gmk-cyl-orange-alert-group-buy — no prose cross-link (same pillar, ≥2 shared tags: group-buy, gmk)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: group-buy, gmk
+- article-a: apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx
+- article-b: apps/web/src/content/articles/divinikey-gmk-cyl-orange-alert-group-buy.mdx
+- action: add [divinikey-gmk-cyl-orange-alert-group-buy](/article/divinikey-gmk-cyl-orange-alert-group-buy) to group-buy-calendar-goes-quiet-2026 body, or vice versa
+
+### [ ] [cross-links] [4.5] group-buy-calendar-goes-quiet-2026 ↔ gmk-cyl-greg-2-group-buy — no prose cross-link (same pillar, ≥2 shared tags: group-buy, gmk, kbdfans)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: group-buy, gmk, kbdfans
+- article-a: apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx
+- article-b: apps/web/src/content/articles/gmk-cyl-greg-2-group-buy.mdx
+- action: add [gmk-cyl-greg-2-group-buy](/article/gmk-cyl-greg-2-group-buy) to group-buy-calendar-goes-quiet-2026 body, or vice versa
+
+### [ ] [cross-links] [4.5] group-buy-calendar-goes-quiet-2026 ↔ gmk-cyl-ishtar-r2-group-buy — no prose cross-link (same pillar, ≥2 shared tags: group-buy, gmk, kbdfans)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: group-buy, gmk, kbdfans
+- article-a: apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx
+- article-b: apps/web/src/content/articles/gmk-cyl-ishtar-r2-group-buy.mdx
+- action: add [gmk-cyl-ishtar-r2-group-buy](/article/gmk-cyl-ishtar-r2-group-buy) to group-buy-calendar-goes-quiet-2026 body, or vice versa
+
+### [ ] [cross-links] [4.5] group-buy-calendar-goes-quiet-2026 ↔ gmk-cyl-just-beachy-group-buy-opens — no prose cross-link (same pillar, ≥2 shared tags: group-buy, gmk)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: group-buy, gmk
+- article-a: apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx
+- article-b: apps/web/src/content/articles/gmk-cyl-just-beachy-group-buy-opens.mdx
+- action: add [gmk-cyl-just-beachy-group-buy-opens](/article/gmk-cyl-just-beachy-group-buy-opens) to group-buy-calendar-goes-quiet-2026 body, or vice versa
+
+### [ ] [cross-links] [4.5] group-buy-calendar-goes-quiet-2026 ↔ gmk-cyl-king-of-the-seas-group-buy — no prose cross-link (same pillar, ≥2 shared tags: group-buy, gmk, kbdfans)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: group-buy, gmk, kbdfans
+- article-a: apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx
+- article-b: apps/web/src/content/articles/gmk-cyl-king-of-the-seas-group-buy.mdx
+- action: add [gmk-cyl-king-of-the-seas-group-buy](/article/gmk-cyl-king-of-the-seas-group-buy) to group-buy-calendar-goes-quiet-2026 body, or vice versa
+
+### [ ] [cross-links] [4.5] group-buy-calendar-goes-quiet-2026 ↔ gmk-cyl-masterpiece-r2-group-buy — no prose cross-link (same pillar, ≥2 shared tags: group-buy, gmk)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: group-buy, gmk
+- article-a: apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx
+- article-b: apps/web/src/content/articles/gmk-cyl-masterpiece-r2-group-buy.mdx
+- action: add [gmk-cyl-masterpiece-r2-group-buy](/article/gmk-cyl-masterpiece-r2-group-buy) to group-buy-calendar-goes-quiet-2026 body, or vice versa
+
+### [ ] [cross-links] [4.5] group-buy-calendar-goes-quiet-2026 ↔ gmk-cyl-pandemonium-group-buy — no prose cross-link (same pillar, ≥2 shared tags: group-buy, gmk)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: group-buy, gmk
+- article-a: apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx
+- article-b: apps/web/src/content/articles/gmk-cyl-pandemonium-group-buy.mdx
+- action: add [gmk-cyl-pandemonium-group-buy](/article/gmk-cyl-pandemonium-group-buy) to group-buy-calendar-goes-quiet-2026 body, or vice versa
+
+### [ ] [cross-links] [4.5] group-buy-calendar-goes-quiet-2026 ↔ gmk-cyl-prussian-alert — no prose cross-link (same pillar, ≥2 shared tags: group-buy, gmk, kbdfans)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: group-buy, gmk, kbdfans
+- article-a: apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx
+- article-b: apps/web/src/content/articles/gmk-cyl-prussian-alert.mdx
+- action: add [gmk-cyl-prussian-alert](/article/gmk-cyl-prussian-alert) to group-buy-calendar-goes-quiet-2026 body, or vice versa
+
+### [ ] [cross-links] [4.5] group-buy-calendar-goes-quiet-2026 ↔ gmk-cyl-ramune-group-buy — no prose cross-link (same pillar, ≥2 shared tags: group-buy, gmk)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: group-buy, gmk
+- article-a: apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx
+- article-b: apps/web/src/content/articles/gmk-cyl-ramune-group-buy.mdx
+- action: add [gmk-cyl-ramune-group-buy](/article/gmk-cyl-ramune-group-buy) to group-buy-calendar-goes-quiet-2026 body, or vice versa
+
+### [ ] [cross-links] [4.5] group-buy-calendar-goes-quiet-2026 ↔ gmk-cyl-selene-group-buy — no prose cross-link (same pillar, ≥2 shared tags: group-buy, gmk, kbdfans)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: group-buy, gmk, kbdfans
+- article-a: apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx
+- article-b: apps/web/src/content/articles/gmk-cyl-selene-group-buy.mdx
+- action: add [gmk-cyl-selene-group-buy](/article/gmk-cyl-selene-group-buy) to group-buy-calendar-goes-quiet-2026 body, or vice versa
+
+### [ ] [cross-links] [4.5] group-buy-calendar-goes-quiet-2026 ↔ gmk-cyl-zombie-group-buy — no prose cross-link (same pillar, ≥2 shared tags: group-buy, gmk)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: group-buy, gmk
+- article-a: apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx
+- article-b: apps/web/src/content/articles/gmk-cyl-zombie-group-buy.mdx
+- action: add [gmk-cyl-zombie-group-buy](/article/gmk-cyl-zombie-group-buy) to group-buy-calendar-goes-quiet-2026 body, or vice versa
+
+### [ ] [cross-links] [4.5] group-buy-calendar-goes-quiet-2026 ↔ gsk-sweet-nightmare-group-buy — no prose cross-link (same pillar, ≥2 shared tags: group-buy, kbdfans)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: group-buy, kbdfans
+- article-a: apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx
+- article-b: apps/web/src/content/articles/gsk-sweet-nightmare-group-buy.mdx
+- action: add [gsk-sweet-nightmare-group-buy](/article/gsk-sweet-nightmare-group-buy) to group-buy-calendar-goes-quiet-2026 body, or vice versa
+
+### [ ] [cross-links] [4.5] group-buy-calendar-goes-quiet-2026 ↔ paper80-whatever-studio-group-buy-wraps — no prose cross-link (same pillar, ≥2 shared tags: group-buy, vendor)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: group-buy, vendor
+- article-a: apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx
+- article-b: apps/web/src/content/articles/paper80-whatever-studio-group-buy-wraps.mdx
+- action: add [paper80-whatever-studio-group-buy-wraps](/article/paper80-whatever-studio-group-buy-wraps) to group-buy-calendar-goes-quiet-2026 body, or vice versa
+
+### [ ] [cross-links] [4.5] group-buy-calendar-goes-quiet-2026 ↔ wuque-studio-summer-update — no prose cross-link (same pillar, ≥2 shared tags: group-buy, vendor)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: group-buy, vendor
+- article-a: apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx
+- article-b: apps/web/src/content/articles/wuque-studio-summer-update.mdx
+- action: add [wuque-studio-summer-update](/article/wuque-studio-summer-update) to group-buy-calendar-goes-quiet-2026 body, or vice versa
+
+### [HOT PURSUIT] [content-gap] [7] trends pillar — 1 of ≥2 articles in last 30d
+- category: content-gaps
+- impact: 8 (Rule 1 sliding window — hot-pursuit)
+- ease: 5 (one new article per tick via /ship-content)
+- rule: Rule 1 — sliding-window freshness
+- pillar: trends
+- window-count: 1
+- window-start: 2026-11-17
+- score: 7
+- next: /ship-content → trends pillar article
+> Filed 2026-12-17 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
