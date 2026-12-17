@@ -3019,7 +3019,7 @@
 - issue: #1117
 > Filed 2026-12-17 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
 
-### [ ] [newsletter] [4.0] Weekly digest — issue 017 due (12 days since issue 16)
+### [x] [newsletter] [4.0] Weekly digest — issue 017 due (12 days since issue 16) — addressed in 85bb7a78, closes #1118
 - category: content-gaps
 - filed: 2026-12-17 by newsletter-gap-survey.mjs
 - impact: 5 (newsletter archive going stale reduces /newsletter value and reader trust in cadence)
