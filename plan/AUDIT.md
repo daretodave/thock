@@ -3026,9 +3026,9 @@
 - ease: 8 (content-curator weekly round-up: 5 pillar picks + tracker insight)
 - score: 4.0 (impact × ease / 10)
 - next: /ship-content → newsletter type (weekly round-up, 5 pillar picks, tracker insight)
+- issue: #1118
 - last-issue: 2026-12-05 (thock-weekly-016)
 - days-since: 12
-- issue: [mirror-failed: 2026-12-17]
 > Filed 2026-12-17 by newsletter-gap-survey.mjs. 12 days since issue 16. Threshold: ≥7 calendar days.
 
 ### [ ] [cross-links] [4.5] cherry-illuma-emerald-reef-adoption-gap ↔ cherry-tracker-slide-keychron-kickstarter-delivers — no prose cross-link (same pillar, ≥2 shared tags: cherry, trends-2026)
