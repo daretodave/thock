@@ -1,7 +1,8 @@
 # Critique log
 
-> Last pass: 2026-12-16T15:51:00Z at commit b9c61ada
-> Pass count: 33
+> Last pass: 2026-12-17T16:20:00Z at commit 60480731
+> Pass count: 34
+> Pass 33 last pass: 2026-12-16T15:51:00Z at commit b9c61ada
 > Pass 32 last pass: 2026-12-15T08:31:03Z at commit 6717db3c
 > Pass 31 last pass: 2026-12-08T11:42:07Z at commit 5cde368c
 > Pass 30 last pass: 2026-12-07T11:02:10Z at commit 7abb3278
@@ -10,12 +11,38 @@
 > Pass 27 last pass: 2026-12-02T23:55:33Z at commit a1b67c90
 > Pass 26 last pass: 2026-12-01T05:33:52Z at commit e20da212
 > Pass 25 last pass: 2026-11-29T15:04:04Z at commit 778d0c56
-> Pass 24 last pass: 2026-11-28T09:49:41Z at commit 49fc6fae
 
 > External-observer feedback for thock. Populated by `/critique`,
 > drained by `/iterate`. See `skills/critique.md` for the contract.
 
 ## Pending
+
+### [MED] /tools — eyebrow renders gray instead of the orange accent every sibling pillar/tool page uses
+- pass: 34 (commit 60480731)
+- viewport: desktop
+- category: visual
+- observation: `/tools` builds its own header markup with `PageSectionKicker` (`apps/web/src/app/tools/page.tsx:97-99`), whose label always renders `text-text-2` (gray) regardless of page (`apps/web/src/components/ui/PageSectionKicker.tsx` — "Always text-text-2 (WCAG AA)"). Every other pillar/tool page instead renders its eyebrow via the shared `PillarHero` component (or matching inline markup), whose eyebrow span is explicitly `text-accent` (orange) — confirmed in `apps/web/src/components/pillar/PillarHero.tsx:88` and `apps/web/src/app/compare/switch/page.tsx:110` (`compare-eyebrow`, `text-accent`). The result: "interactive tools" reads gray while "news", "catalog · switches" and other pillar eyebrows read orange, on pages a reader moves between directly from the same Tools nav cluster.
+- evidence: `apps/web/src/app/tools/page.tsx:97-99`; `apps/web/src/components/ui/PageSectionKicker.tsx` (`text-text-2`); `apps/web/src/components/pillar/PillarHero.tsx:88` (`text-accent`); `apps/web/src/app/compare/switch/page.tsx:110` (`text-accent`); walk screenshots `url--desktop--tools.png` vs `url--desktop--compare-switch.png` (`.nexus/walk/2026-12-17T16-16-52-743Z/`, not committed). Related to the already-pending navigation finding on the same component (below, "`/tools, /compare/switch, /quiz/switch` — inconsistent or missing eyebrow text") — that row's suggested fix (standardize a shared eyebrow convention via `PillarHero`) would resolve this color drift too, since it would stop `/tools` from using a differently-styled component.
+- suggested fix: have `/tools` render its eyebrow through `PillarHero` (or apply the `text-accent` token to `PageSectionKicker`'s usage on this page) so the color matches every sibling pillar/tool page.
+- source: walk
+
+### [MED] /group-buys — the "kind" and "region" tag chips on the same card use two different visual treatments with no apparent rule
+- pass: 34 (commit 60480731)
+- viewport: desktop
+- category: visual
+- observation: `GroupBuyRow` renders the product-kind label (e.g. "KEYCAPS") as a bare `<span>` with no border (`apps/web/src/components/group-buys/GroupBuyRow.tsx:138-144`), immediately beside the region label (e.g. "GLOBAL") which renders with `border border-border-hi px-1.5 py-0.5` (same file, `:142-147`) — two different chip styles for two same-purpose taxonomy tags sitting inline on one card. This also diverges from the homepage Trending strip's own tag treatment, which uses a leading colored dot plus plain text with no border at all (`apps/web/src/components/home/TrendingTile.tsx:80-86`), making a third style for the same "short category tag" pattern across the site.
+- evidence: `apps/web/src/components/group-buys/GroupBuyRow.tsx:138-147`; `apps/web/src/components/home/TrendingTile.tsx:80-86`; walk screenshot `url--desktop--group-buys.png`, "KEYCAPS [GLOBAL]" row above "GMK Just Beachy" (`.nexus/walk/2026-12-17T16-16-52-743Z/`, not committed).
+- suggested fix: pick one chip convention (bordered box, or dot+plain-text) and apply it to both the kind and region labels in `GroupBuyRow`, and to the Trending strip's category tag, so the same "short taxonomy label" pattern reads one way everywhere.
+- source: walk
+
+### [LOW] /group-buys — empty-state lede's tacked-on final clause reads as a run-on, unlike the live-state version of the same sentence
+- pass: 34 (commit 60480731)
+- viewport: desktop
+- category: voice
+- observation: With zero live/announced group buys (the current data state), `/group-buys` renders the empty-state lede: "We track start/end dates, region availability, and which vendor is running each one, and update the moment a new buy opens." (`apps/web/src/app/group-buys/page.tsx:28`). This is the live-state sentence fixed at pass 12/15 (closes #1063, see Done below) with a trailing ", and update the moment a new buy opens" clause appended — the three-item list resolves, then runs on into a fourth clause with a second "and", undoing the clean parallel construction the earlier fix established.
+- evidence: `apps/web/src/app/group-buys/page.tsx:26` (live-state sentence, clean) vs `:28` (empty-state sentence, run-on); `data/group-buys/*.json` currently has zero `live`/`announced` records, so the empty-state branch is what's live; walk screenshot `url--desktop--group-buys.png` (`.nexus/walk/2026-12-17T16-16-52-743Z/`, not committed).
+- suggested fix: split into two sentences — "We track start/end dates, region availability, and which vendor is running each one. We update the moment a new buy opens."
+- source: walk
 
 ### [MED] / vs /trends/tracker — the home Trending strip and the Tracker's own summary card disagree on whether the same switch is declining or just quiet
 - pass: 33 (commit b9c61ada)
