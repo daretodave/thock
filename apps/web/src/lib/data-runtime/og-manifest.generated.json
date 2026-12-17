@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "slug": "group-buy-calendar-goes-quiet-2026",
+      "readTime": 6,
+      "frontmatter": {
+        "title": "2026's group-buy calendar closed on September 22. It hasn't reopened.",
+        "lede": "thock's tracker logged eighteen closed group buys between late March and late September 2026 — then nothing. As of this piece's December 13 publication date, no new buy has opened, closed, or even been announced in 82 days, the longest stretch of silence the tracker recorded all year.",
+        "pillar": "news",
+        "author": "thock"
+      }
+    },
+    {
       "slug": "factory-pre-lube-deep-dive",
       "readTime": 9,
       "frontmatter": {
@@ -8,6 +18,16 @@
         "lede": "Vacuum-tumble drums, dosed spray lines, and housings toleranced tight enough to hold a thin coat in place — the manufacturing changes that let today's budget-to-mid switches ship stock-feel honest, no hand re-lube required.",
         "pillar": "deep-dives",
         "author": "thock"
+      }
+    },
+    {
+      "slug": "cherry-illuma-emerald-reef-adoption-gap",
+      "readTime": 7,
+      "frontmatter": {
+        "title": "Cherry's Illuma and Emerald Reef cleared the hype bar. The adoption bar hasn't moved.",
+        "lede": "Cherry's next-gen Illuma linear/tactile pair and the noise-dampened Emerald Reef tactile shipped inside the MX Experience Box 2nd Edition in October 2026. Across the December 7 and December 14 tracker snapshots, the hype score climbed, then eased — and the adoption line underneath it never moved at all.",
+        "pillar": "trends",
+        "author": "thock editorial"
       }
     },
     {
@@ -2048,6 +2068,13 @@
     }
   ],
   "newsletters": [
+    {
+      "slug": "thock-weekly-017",
+      "title": "thock weekly — issue 17",
+      "lede": "Two stabilizer fixes that solve different problems, a trends read on Cherry's Illuma and Emerald Reef clearing the hype bar while adoption stays unconfirmed, a factory-lube deep dive, a group-buy calendar's 82 days of silence, and a buying guide for the tester purchase nobody makes in one step — plus a tracker check-in where CannonKeys, Mode Designs, and Wooting all moved down.",
+      "issue": 17,
+      "readTime": 4
+    },
     {
       "slug": "thock-weekly-016",
       "title": "thock weekly — issue 16",
@@ -12457,5 +12484,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-16T04:41:31.217Z"
+  "generatedAt": "2026-12-17T21:03:40.968Z"
 }
