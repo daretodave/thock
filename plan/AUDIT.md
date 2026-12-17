@@ -3063,3 +3063,25 @@
 - article-a: apps/web/src/content/articles/cherry-illuma-emerald-reef-adoption-gap.mdx
 - article-b: apps/web/src/content/articles/rapid-trigger-gaming-crossover.mdx
 - action: add [rapid-trigger-gaming-crossover](/article/rapid-trigger-gaming-crossover) to cherry-illuma-emerald-reef-adoption-gap body, or vice versa
+
+### [ ] [seo] [5.4] cherry-illuma-emerald-reef-adoption-gap frontmatter updatedAt is stale
+- category: seo
+- filed: 2026-12-17 by stale-updated-at-check.mjs — cherry-illuma-emerald-reef-adoption-gap
+- impact: 6 (dateModified JSON-LD and article:modified_time OG meta both source solely from updatedAt — crawlers are told nothing changed since 2026-12-15 even though the content last changed 2026-12-17)
+- ease: 9 (single frontmatter date bump, no code or schema change)
+- score: 5.4 (impact × ease / 10)
+- article: apps/web/src/content/articles/cherry-illuma-emerald-reef-adoption-gap.mdx
+- updatedAt: 2026-12-15
+- lastContentCommitAt: 2026-12-17
+- action: bump updatedAt in cherry-illuma-emerald-reef-adoption-gap.mdx's frontmatter to 2026-12-17 (or later)
+
+### [ ] [seo] [5.4] group-buy-calendar-goes-quiet-2026 frontmatter updatedAt is stale
+- category: seo
+- filed: 2026-12-17 by stale-updated-at-check.mjs — group-buy-calendar-goes-quiet-2026
+- impact: 6 (dateModified JSON-LD and article:modified_time OG meta both source solely from updatedAt — crawlers are told nothing changed since 2026-12-13 even though the content last changed 2026-12-17)
+- ease: 9 (single frontmatter date bump, no code or schema change)
+- score: 5.4 (impact × ease / 10)
+- article: apps/web/src/content/articles/group-buy-calendar-goes-quiet-2026.mdx
+- updatedAt: 2026-12-13
+- lastContentCommitAt: 2026-12-17
+- action: bump updatedAt in group-buy-calendar-goes-quiet-2026.mdx's frontmatter to 2026-12-17 (or later)
