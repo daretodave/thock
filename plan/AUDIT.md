@@ -3006,7 +3006,7 @@
 - article-b: apps/web/src/content/articles/wuque-studio-summer-update.mdx
 - action: add [wuque-studio-summer-update](/article/wuque-studio-summer-update) to group-buy-calendar-goes-quiet-2026 body, or vice versa
 
-### [HOT PURSUIT] [content-gap] [7] trends pillar — 1 of ≥2 articles in last 30d
+### [x] [HOT PURSUIT] [content-gap] [7] trends pillar — 1 of ≥2 articles in last 30d — addressed in e2527878, closes #1117
 - category: content-gaps
 - impact: 8 (Rule 1 sliding window — hot-pursuit)
 - ease: 5 (one new article per tick via /ship-content)
@@ -3030,3 +3030,36 @@
 - days-since: 12
 - issue: [mirror-failed: 2026-12-17]
 > Filed 2026-12-17 by newsletter-gap-survey.mjs. 12 days since issue 16. Threshold: ≥7 calendar days.
+
+### [ ] [cross-links] [4.5] cherry-illuma-emerald-reef-adoption-gap ↔ cherry-tracker-slide-keychron-kickstarter-delivers — no prose cross-link (same pillar, ≥2 shared tags: cherry, trends-2026)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: cherry, trends-2026
+- article-a: apps/web/src/content/articles/cherry-illuma-emerald-reef-adoption-gap.mdx
+- article-b: apps/web/src/content/articles/cherry-tracker-slide-keychron-kickstarter-delivers.mdx
+- action: add [cherry-tracker-slide-keychron-kickstarter-delivers](/article/cherry-tracker-slide-keychron-kickstarter-delivers) to cherry-illuma-emerald-reef-adoption-gap body, or vice versa
+
+### [ ] [cross-links] [4.5] cherry-illuma-emerald-reef-adoption-gap ↔ hall-effect-mainstream — no prose cross-link (same pillar, ≥2 shared tags: switches, trends-2026)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: switches, trends-2026
+- article-a: apps/web/src/content/articles/cherry-illuma-emerald-reef-adoption-gap.mdx
+- article-b: apps/web/src/content/articles/hall-effect-mainstream.mdx
+- action: add [hall-effect-mainstream](/article/hall-effect-mainstream) to cherry-illuma-emerald-reef-adoption-gap body, or vice versa
+
+### [ ] [cross-links] [4.5] cherry-illuma-emerald-reef-adoption-gap ↔ rapid-trigger-gaming-crossover — no prose cross-link (same pillar, ≥2 shared tags: switches, trends-2026)
+- category: cross-links
+- filed: 2026-12-17 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: switches, trends-2026
+- article-a: apps/web/src/content/articles/cherry-illuma-emerald-reef-adoption-gap.mdx
+- article-b: apps/web/src/content/articles/rapid-trigger-gaming-crossover.mdx
+- action: add [rapid-trigger-gaming-crossover](/article/rapid-trigger-gaming-crossover) to cherry-illuma-emerald-reef-adoption-gap body, or vice versa
