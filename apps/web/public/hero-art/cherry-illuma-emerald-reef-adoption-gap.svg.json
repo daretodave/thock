@@ -1,0 +1,34 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-08T14:00:00.000Z",
+  "commit": "pending",
+  "kind": "hero-art",
+  "article_slug": "cherry-illuma-emerald-reef-adoption-gap",
+  "article_pillar": "trends",
+  "brief_summary": "Hero art for the trends piece on Cherry's Illuma/Emerald Reef adoption gap. A coral line climbs across three tracker readings (28, 34, 40) then dips slightly at a fourth (39), rendered above a flat dashed row of four open warm-grey circles that never move — visualizing the article's central tension between a rising hype score and an unconfirmed adoption signal.",
+  "target": "apps/web/public/hero-art/cherry-illuma-emerald-reef-adoption-gap.svg",
+  "source": "plan/bearings.md section Article hero art, colorful keyboard SVGs; trends piece maps to sparkline silhouette paired with a flat status row",
+  "template": "directive: simple line drawing + single splash of color illustrative of subject; trends piece with a tracker-score subject -> sparkline, paired here with a second flat row to carry the adoption-gap argument",
+  "size": [1200, 750],
+  "subject": "A four-point coral score line (28, 34, 40, 39) climbing then easing slightly, with a dashed connector dropping from the final point down to a second, flat dashed row of four open circles below it, representing the adoption-status field that never moves off 'unconfirmed' across the same span.",
+  "splash_color": { "name": "coral", "oklch": "oklch(0.68 0.165 28)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "stroke_weight": "2px (3.5px on the coral score polyline)",
+  "canvas": "1200x750",
+  "background": "transparent (light-mode safe per house style)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": [],
+  "alt": "A coral line climbing across three points then dipping slightly at a fourth, plotted above a flat dashed warm-grey row of open circles marked unconfirmed the entire way across, with a small warm-bronze theme dot anchoring the upper-right margin.",
+  "notes": "No rendered text in the hero file itself; the two-row shape (rising coral line over a flat open-circle row) carries the subject without labels, consistent with family convention for sparkline-style trends hero art. The four score values match the spark history in data/trends/2026-W50.json and 2026-W51.json exactly.",
+  "data_sources": [
+    "data/trends/2026-W50.json:rows — 'Cherry MX Illuma/Emerald Reef' spark [28, 34, 40]",
+    "data/trends/2026-W51.json:rows — 'Cherry MX Illuma/Emerald Reef' spark [34, 40, 39]"
+  ],
+  "outputs": [
+    "apps/web/public/hero-art/cherry-illuma-emerald-reef-adoption-gap.svg",
+    "apps/web/public/hero-art/cherry-illuma-emerald-reef-adoption-gap.svg.json"
+  ],
+  "warnings": []
+}

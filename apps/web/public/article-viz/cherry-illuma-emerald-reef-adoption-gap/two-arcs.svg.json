@@ -1,0 +1,25 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-08T14:00:00.000Z",
+  "commit": "pending",
+  "kind": "inline-viz",
+  "article_slug": "cherry-illuma-emerald-reef-adoption-gap",
+  "article_pillar": "trends",
+  "section_anchor": "Where the conversation actually drifted",
+  "brief_summary": "Two stacked horizontal timelines comparing Cherry's two most recent switch-line arcs on thock's own tracker. MX2A runs from its August 24, 2023 announcement (per the existing cherry-mx2a-revision article) to a December 2026 tracker score of -26, bracketed 'two and a half years to cool'. Illuma/Emerald Reef runs from its October 2026 launch to a December 2026 score of 39, bracketed 'ten weeks in, same open question' — illustrating the article's point that the new switches are showing an early symptom of the same pattern on a far shorter timeline.",
+  "target": "apps/web/public/article-viz/cherry-illuma-emerald-reef-adoption-gap/two-arcs.svg",
+  "splash_color": { "name": "coral", "oklch": "oklch(0.68 0.165 28)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader", "JetBrains Mono"],
+  "data_sources": [
+    "apps/web/src/content/articles/cherry-mx2a-revision.mdx:frontmatter — 'Cherry's MX2A revision was announced on 2023-08-24'",
+    "data/trends/2026-W51.json:rows — 'Cherry MX2A' score -26, note 'confirming coverage has fully drifted to Illuma/Emerald Reef'",
+    "data/trends/2026-W51.json:rows — 'Cherry MX Illuma/Emerald Reef' score 39",
+    "apps/web/src/content/articles/cherry-illuma-emerald-reef-adoption-gap.mdx:Where the conversation actually drifted — 'MX2A's slide... took years... Illuma and Emerald Reef are ten weeks past their launch window'"
+  ],
+  "outputs": ["apps/web/public/article-viz/cherry-illuma-emerald-reef-adoption-gap/two-arcs.svg"],
+  "warnings": []
+}

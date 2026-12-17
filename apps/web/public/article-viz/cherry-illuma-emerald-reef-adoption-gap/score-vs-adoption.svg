@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two-row chart. Top row: Trends Tracker score for Cherry MX Illuma/Emerald Reef across four weekly readings — 28, 34, 40, 39. Bottom row: adoption status across the same four readings, flat at "unconfirmed" the entire way.</title>
+
+  <text x="600" y="38" font-family="Newsreader, serif" font-size="18" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.85">Cherry MX Illuma/Emerald Reef — score vs. adoption, four tracker readings</text>
+
+  <!-- Score row: y 80 (score 100) to 230 (score 0) -->
+  <line x1="180" y1="230" x2="1080" y2="230" stroke-opacity="0.3"/>
+  <text x="168" y="234" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="end" opacity="0.4">0</text>
+  <text x="168" y="100" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="end" opacity="0.4">100</text>
+
+  <polyline points="220,172 480,157 740,142 1000,145" stroke="oklch(0.68 0.165 28)" stroke-width="3.5" fill="none"/>
+  <circle cx="220" cy="172" r="5" fill="oklch(0.68 0.165 28)" stroke="none" opacity="0.75"/>
+  <circle cx="480" cy="157" r="5" fill="oklch(0.68 0.165 28)" stroke="none" opacity="0.8"/>
+  <circle cx="740" cy="142" r="6" fill="oklch(0.68 0.165 28)" stroke="none" opacity="0.88"/>
+  <circle cx="1000" cy="145" r="7" fill="oklch(0.68 0.165 28)" stroke="none"/>
+
+  <text x="220" y="158" font-family="JetBrains Mono, monospace" font-size="13" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.85">28</text>
+  <text x="480" y="143" font-family="JetBrains Mono, monospace" font-size="13" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.85">34</text>
+  <text x="740" y="128" font-family="JetBrains Mono, monospace" font-size="13" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.9">40</text>
+  <text x="1030" y="149" font-family="JetBrains Mono, monospace" font-size="13" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="start" opacity="0.9">39</text>
+
+  <!-- Week labels for score row -->
+  <text x="220" y="250" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.4">pre-W50</text>
+  <text x="480" y="250" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.4">pre-W50</text>
+  <text x="740" y="250" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">W50 · Dec 7</text>
+  <text x="1000" y="250" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.9">W51 · Dec 14</text>
+
+  <!-- Dashed connector bracket between the two rows -->
+  <line x1="1000" y1="152" x2="1000" y2="330" stroke-opacity="0.25" stroke-dasharray="2 6"/>
+
+  <!-- Adoption row: flat, open circles, unconfirmed -->
+  <line x1="180" y1="380" x2="1080" y2="380" stroke-opacity="0.35" stroke-dasharray="3 7"/>
+  <circle cx="220" cy="380" r="8" fill="none" stroke-opacity="0.55"/>
+  <circle cx="480" cy="380" r="8" fill="none" stroke-opacity="0.55"/>
+  <circle cx="740" cy="380" r="8" fill="none" stroke-opacity="0.55"/>
+  <circle cx="1000" cy="380" r="8" fill="none" stroke-opacity="0.55"/>
+
+  <text x="220" y="410" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.5">unconfirmed</text>
+  <text x="480" y="410" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.5">unconfirmed</text>
+  <text x="740" y="410" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.5">unconfirmed</text>
+  <text x="1000" y="410" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.5">unconfirmed</text>
+
+  <text x="180" y="340" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.4">adoption status</text>
+  <text x="180" y="135" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.4">tracker score</text>
+
+  <!-- Bronze theme dot -->
+  <circle cx="1170" cy="42" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-08T14:00:00.000Z",
+  "commit": "pending",
+  "kind": "inline-viz",
+  "article_slug": "cherry-illuma-emerald-reef-adoption-gap",
+  "article_pillar": "trends",
+  "section_anchor": "What \"adoption\" actually means here",
+  "brief_summary": "Vertical four-item checklist breaking down what thock's tracker means by 'adoption confirmed' for a new switch. Item one (shipped in flagship bundle, October 2026) is checked in coral; items two through four (independent hands-on review, confirmed loose-pack retail stocking, enthusiast custom-board adoption) are open circles, each annotated 'not found as of 2026-W51' — grounded directly in the W51 tracker note's specific findings.",
+  "target": "apps/web/public/article-viz/cherry-illuma-emerald-reef-adoption-gap/adoption-checklist.svg",
+  "splash_color": { "name": "coral", "oklch": "oklch(0.68 0.165 28)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader", "JetBrains Mono"],
+  "data_sources": [
+    "data/trends/2026-W50.json:rows — 'Cherry MX Illuma/Emerald Reef' note — 'now ship in the MX Experience Box 2nd Edition'",
+    "data/trends/2026-W51.json:rows — 'Cherry MX Illuma/Emerald Reef' note — 'Still no independent hands-on review or enthusiast custom-board adoption found for Emerald Reef beyond October's MX Experience Box 2nd Edition launch coverage'",
+    "apps/web/src/content/articles/cherry-illuma-emerald-reef-adoption-gap.mdx:What \"adoption\" actually means here — 'a vendor has to sell it loose in a format a hot-swap builder can actually use, and a builder has to put it in a board and say so publicly'"
+  ],
+  "outputs": ["apps/web/public/article-viz/cherry-illuma-emerald-reef-adoption-gap/adoption-checklist.svg"],
+  "warnings": []
+}

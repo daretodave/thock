@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two horizontal timelines. MX2A runs from an August 2023 announcement to a December 2026 score of negative twenty-six, bracketed "two and a half years to cool." Illuma/Emerald Reef runs from an October 2026 launch to a December 2026 score of thirty-nine, bracketed "ten weeks in, same open question."</title>
+
+  <text x="600" y="36" font-family="Newsreader, serif" font-size="18" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.85">Two Cherry switch arcs, measured on the same tracker</text>
+
+  <!-- MX2A timeline -->
+  <text x="120" y="110" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.65" font-weight="600">MX2A</text>
+  <line x1="120" y1="140" x2="1080" y2="140" stroke-opacity="0.4"/>
+  <circle cx="160" cy="140" r="6" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.6"/>
+  <text x="160" y="118" font-family="JetBrains Mono, monospace" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">AUG 2023</text>
+  <text x="160" y="166" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.5">announced</text>
+
+  <circle cx="1040" cy="140" r="8" fill="oklch(0.68 0.165 28)" stroke="none" opacity="0.85"/>
+  <text x="1040" y="118" font-family="JetBrains Mono, monospace" font-size="12" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.9">DEC 2026</text>
+  <text x="1040" y="166" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.85">score &#8722;26</text>
+
+  <line x1="160" y1="180" x2="1040" y2="180" stroke-opacity="0.3" stroke-dasharray="3 5"/>
+  <text x="600" y="198" font-family="Newsreader, serif" font-size="15" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.6">two and a half years to cool</text>
+
+  <!-- Illuma / Emerald Reef timeline -->
+  <text x="120" y="270" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.65" font-weight="600">Illuma / Emerald Reef</text>
+  <line x1="120" y1="300" x2="1080" y2="300" stroke-opacity="0.4"/>
+  <circle cx="820" cy="300" r="6" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.6"/>
+  <text x="820" y="278" font-family="JetBrains Mono, monospace" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">OCT 2026</text>
+  <text x="820" y="326" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.5">launched</text>
+
+  <circle cx="1040" cy="300" r="8" fill="oklch(0.68 0.165 28)" stroke="none"/>
+  <circle cx="1040" cy="300" r="14" fill="none" stroke="oklch(0.68 0.165 28)" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="1040" y="278" font-family="JetBrains Mono, monospace" font-size="12" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.9">DEC 2026</text>
+  <text x="1040" y="326" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.85">score 39</text>
+
+  <line x1="820" y1="340" x2="1040" y2="340" stroke-opacity="0.3" stroke-dasharray="3 5"/>
+  <text x="930" y="360" font-family="Newsreader, serif" font-size="14" font-style="italic" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.8">ten weeks in, same open question</text>
+
+  <!-- Bronze theme dot -->
+  <circle cx="1170" cy="42" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

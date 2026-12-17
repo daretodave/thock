@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="A coral line climbing across three points then dipping slightly at a fourth, plotted above a flat dashed warm-grey row of open circles marked unconfirmed the entire way across, with a small warm-bronze theme dot anchoring the upper-right margin">
+  <title>thock hero — Cherry Illuma/Emerald Reef tracker score climbing then flattening above an unmoved adoption line</title>
+
+  <!-- Coral wash behind the score line's peak -->
+  <ellipse cx="760" cy="380" rx="340" ry="170" fill="oklch(0.68 0.165 28 / 0.08)" stroke="none"/>
+
+  <!-- Upper reference grid (score axis, implicit) -->
+  <line x1="150" y1="150" x2="1080" y2="150" stroke-opacity="0.1"/>
+  <line x1="150" y1="550" x2="1080" y2="550" stroke-opacity="0.3"/>
+
+  <!-- Score line: 28, 34, 40, 39 across four readings -->
+  <polyline points="220,438 480,414 740,390 1000,394" stroke="oklch(0.68 0.165 28)" stroke-width="3.5" fill="none"/>
+  <circle cx="220" cy="438" r="5" fill="oklch(0.68 0.165 28)" stroke="none" opacity="0.7"/>
+  <circle cx="480" cy="414" r="5" fill="oklch(0.68 0.165 28)" stroke="none" opacity="0.78"/>
+  <circle cx="740" cy="390" r="6" fill="oklch(0.68 0.165 28)" stroke="none" opacity="0.88"/>
+  <circle cx="1000" cy="394" r="9" fill="oklch(0.68 0.165 28)" stroke="none"/>
+  <circle cx="1000" cy="394" r="16" fill="none" stroke="oklch(0.68 0.165 28)" stroke-opacity="0.3" stroke-width="1.5"/>
+
+  <!-- Dashed connector down to the flat adoption row, visually tying the two together -->
+  <line x1="1000" y1="394" x2="1000" y2="650" stroke-opacity="0.3" stroke-dasharray="2 6"/>
+
+  <!-- Flat adoption row: four open circles, never moving, labeled unconfirmed -->
+  <line x1="150" y1="650" x2="1080" y2="650" stroke-opacity="0.35" stroke-dasharray="3 7"/>
+  <circle cx="220" cy="650" r="8" fill="none" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.55"/>
+  <circle cx="480" cy="650" r="8" fill="none" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.55"/>
+  <circle cx="740" cy="650" r="8" fill="none" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.55"/>
+  <circle cx="1000" cy="650" r="8" fill="none" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.55"/>
+
+  <!-- Bronze theme dot -->
+  <circle cx="1148" cy="62" r="7" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

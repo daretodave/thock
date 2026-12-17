@@ -1,0 +1,24 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-08T14:00:00.000Z",
+  "commit": "pending",
+  "kind": "inline-viz",
+  "article_slug": "cherry-illuma-emerald-reef-adoption-gap",
+  "article_pillar": "trends",
+  "section_anchor": "Three readings up, one down, zero confirmed",
+  "brief_summary": "Two-row chart. The top row plots the Cherry MX Illuma/Emerald Reef Trends Tracker score across four weekly readings (28, 34, 40, 39), the first two drawn from the spark history embedded in the W50 snapshot and the last two matching the W50 and W51 snapshots directly. The bottom row shows the adoption-status field over the same span, flat at 'unconfirmed' throughout, visualizing the article's central claim that the hype score moved while the adoption signal didn't.",
+  "target": "apps/web/public/article-viz/cherry-illuma-emerald-reef-adoption-gap/score-vs-adoption.svg",
+  "splash_color": { "name": "coral", "oklch": "oklch(0.68 0.165 28)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader", "JetBrains Mono"],
+  "data_sources": [
+    "data/trends/2026-W50.json:rows — 'Cherry MX Illuma/Emerald Reef' score 40, direction up, spark [28, 34, 40], note 'no enthusiast custom-board adoption confirmed yet'",
+    "data/trends/2026-W51.json:rows — 'Cherry MX Illuma/Emerald Reef' score 39, direction flat, spark [34, 40, 39], note 'Still no independent hands-on review or enthusiast custom-board adoption found... status unchanged from last week'",
+    "apps/web/src/content/articles/cherry-illuma-emerald-reef-adoption-gap.mdx:Three readings up, one down, zero confirmed — 'Four readings, one direction change, and a finding that hasn't budged since the row first appeared.'"
+  ],
+  "outputs": ["apps/web/public/article-viz/cherry-illuma-emerald-reef-adoption-gap/score-vs-adoption.svg"],
+  "warnings": []
+}
