@@ -3016,6 +3016,7 @@
 - window-start: 2026-11-17
 - score: 7
 - next: /ship-content → trends pillar article
+- issue: #1117
 > Filed 2026-12-17 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
 
 ### [ ] [newsletter] [4.0] Weekly digest — issue 017 due (12 days since issue 16)
