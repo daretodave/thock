@@ -280,24 +280,6 @@
 - suggested fix: add a `PageSectionKicker` (e.g. "tools · quiz") above the quiz H1, and add a "Tools" step to the breadcrumb JSON-LD between Home and "Find your switch," matching the pattern already used by `/tools` and `/compare/switch`.
 - source: walk
 
-### [x] [LOW] /tools + /quiz/switch — tools-card description and quiz lede describe the same flow with different framing — addressed in 5dc60b24, closes #1059
-- pass: 14 (commit 3f16c84b)
-- viewport: both
-- category: voice
-- observation: The `/tools` page's "Find your switch" card describes the quiz as "Answer 4 questions about sound, feel, spring weight, and use — get your top switch matches from the thock catalog." The quiz page itself (`/quiz/switch`) describes the same flow as "Answer four quick questions to find the mechanical keyboard switch that matches your typing style — then explore the full spec on its page." Both are accurate but frame the same 4-question quiz differently (named dimensions vs. "typing style") and use different numeral style (digit vs. spelled-out), reading as two independently-written descriptions of one feature rather than one voice.
-- evidence: `apps/web/src/app/tools/page.tsx:35` (`'Answer 4 questions about sound, feel, spring weight, and use — get your top switch matches from the thock catalog.'`) vs. `apps/web/src/app/quiz/switch/page.tsx:52-53` (`Answer four quick questions to find the mechanical keyboard switch that matches your typing style — then explore the full spec on its page.`).
-- suggested fix: share one description string between the `/tools` card and the `/quiz/switch` lede (e.g. export it once from a shared quiz-copy module), or make the card copy a strict, consistently-worded subset of the page's framing.
-- source: walk
-
-### [x] [MED] /trends/tracker — Sleeper summary card reads as a second Biggest Faller (same down-arrow, same declining spark) — addressed in 07846bf0, closes #1060
-- pass: 13 (commit a03ead8e)
-- viewport: both
-- category: comprehension
-- observation: `pickSleeper` (`apps/web/src/lib/tracker/index.ts`) picks the smallest-abs(score) non-flat row remaining after riser/faller/breakout are drawn — it has no preference for direction. This week's sleeper pick happens to be `direction: 'down'`, so the card renders the same red down-arrow + declining sparkline treatment as the Biggest Faller card right next to it. "Sleeper" conventionally reads as a quiet/under-the-radar riser, not a second decliner, so the two cards look like duplicates of the same signal rather than two distinct editorial callouts.
-- evidence: walk screenshots `url--desktop--trends-tracker.png` / `url--mobile--trends-tracker.png` (`.nexus/walk/2026-10-27T23-28-09-153Z/`): "BIGGEST FALLER / GMK CYL Red Devils R2 / -28%" beside "SLEEPER / GMK CYL Zombie / -40%", both with a red down-arrow glyph and a declining spark line. Source: `apps/web/src/lib/tracker/index.ts` `pickSleeper` (no direction filter beyond excluding flat).
-- suggested fix: either give the sleeper card its own visual treatment independent of direction (neutral arrow/color, since "sleeper" is about magnitude not direction), or restrict `pickSleeper`'s candidate pool to `direction === 'up'` rows so the slot only ever surfaces a quiet riser, matching the label's conventional meaning. Either keeps the four summary cards visually distinct.
-- source: walk
-
 ### [LOW] /group-buys — hero stat segment and "Just closed" section kicker both say "recently ended" within ~150px
 - pass: 13 (commit a03ead8e); re-observed pass 27 (commit a1b67c90), unaddressed across 14 passes; no new occurrence, severity unchanged
 - viewport: both
@@ -306,17 +288,6 @@
 - evidence: `apps/web/src/app/group-buys/page.tsx:107` (`ended.length > 0 ? \`${ended.length} recently ended\` : null`) and `apps/web/src/app/group-buys/page.tsx:174` (`<HomeSectionHeading kicker="Recently ended" title="Just closed" />`); confirmed in walk screenshots `url--desktop--group-buys.png` / `url--mobile--group-buys.png`.
 - suggested fix: rename the hero stat segment (e.g. `"${ended.length} closed last 30d"`) so it doesn't restate the section kicker word-for-word.
 - source: walk
-
-### [x] [MED] / — production GA `/g/collect` beacons returning HTTP 503
-- resolved 2026-11-01 via `/oversight`: moot. GTM/GA4 removed in favor of cookieless Vercel Web Analytics; no GA beacons remain.
-- pass: 8 (commit d34580c)
-- viewport: desktop
-- category: performance
-- observation: On a fresh load of `/`, the GA4 collect endpoint is returning 503 Service Unavailable to the page's beacon POSTs. GTM's container script + gtag JS bundles load fine (200 OK), but the actual `/g/collect` calls that report pageview + scroll events are 503ing server-side. If this is persistent (not just reader's session), the editorial team is silently losing the analytics signal trends decisions ride on.
-- evidence: reader sub-agent's `read_network_requests` on / captured: POST `https://www.google-analytics.com/g/collect?...&en=scroll` → status 503; POST `https://www.google-analytics.com/g/collect?...&en=page_view` → status 503. Both fired right after page hydration. The GA4 measurement ID embedded in the requests is `G-5R4DKQ02GV` (downstream of GTM container `GTM-58T839ZD`).
-- suggested fix: needs out-of-codebase verification. (1) Open the GA4 admin for property `G-5R4DKQ02GV` — confirm the property is active, not over its sample-rate, and that data is arriving from the production hostname. (2) Cross-check from a different network / clean browser session to rule out reader's specific session being rate-limited. (3) If 503 is persistent and Google-side, evaluate swapping the beacon to a self-hosted plausible/umami runner (the existing `<GoogleTagManager>` Server Component already has the env-gate scaffolding; another runner can slot in alongside).
-- needs-user-call: the analytics property + GTM-tag config sit outside the repo; the loop can't autonomously verify or reconfigure them. Surfacing for `/oversight`.
-- source: browser
 
 ### Pass-7 self-assessment summary
 4 of 6 reader findings turned out to be phantoms or non-autonomous after self-assessment:
@@ -328,27 +299,6 @@
 - #27 [LOW] /tag/* date format — phantom (reader misread May; all dates are medium format)
 
 This pattern is informative for future passes: reader's accessibility-tree text extraction tools systematically miss link/code element content within prose AND can elide adjacent short-text generic elements. Future critique self-assessment should default-verify visual-detail findings against actual rendered HTML (`curl + grep`) before promoting them to Pending.
-
-### [x] [MED] /compare/switch — empty pre-selection state has no preview or suggested pairs, reads unfinished — addressed in this commit, closes #1061
-- pass: 12 (commit a01a911)
-- viewport: desktop
-- category: comprehension
-- observation: The default state most first-time visitors land on (no switches selected) is almost entirely empty: two selects, a disabled Compare button, one line of helper text, and a "take the quiz" link, then roughly 400px of dead space before the footer. Nothing orients a first-time visitor on what the tool's output looks like or why they'd use it.
-- evidence: walk screenshot `url--desktop--compare-switch.png` — all content sits in the top ~340px of an 800px viewport; the rest is blank.
-- suggested fix: add a sample comparison preview or a short list of popular/suggested switch pairs to fill the empty state and demonstrate the tool's value.
-- source: walk
-- issue: #1061
-> **Resolved (2026-10-30):** added `getSuggestedSwitchPairs` (`apps/web/src/lib/compare/suggested-switch-pairs.ts`) — a deterministic, type-diverse pick of 3 switch pairs from the catalog — and a `SuggestedSwitchPairs` component rendering them as quick-compare links under the existing "take the quiz" link in the empty state. Fills the dead space with an immediate way to see the tool's output. `pnpm verify` full gate green: typecheck, lint, 872/872 unit tests (new coverage: 5 lib tests, 3 component tests), script tests, data:validate, build, size, 1348/1348 e2e (new coverage: 2 compare.spec.ts cases).
-
-### [x] [MED] /group-buys — lede's second sentence fragment reads as SaaS feature-bullet copy, not editorial voice — addressed in this commit, closes #1063
-- pass: 12, re-confirmed pass 15 (commit a01a911; re-confirmed c6df4f89)
-- viewport: desktop
-- category: voice
-- observation: The lede reads "Active group buys for boards, keycap sets, and switches. Time-aware, region-aware, vendor-linked." The three-term fragment reads like a product feature list, inconsistent with the "knowledgeable peer" voice used elsewhere (e.g. the tracker's conversational "What's actually rising this week"). Severity bumped LOW→MED at pass 15: an independent reader pass surfaced this exact row again unprompted (it was in the pass-15 "already-addressed, skip" list and still came back), and a sibling-LEDE comparison across every other pillar page (`deep-dives`, `news`, `trends`, `guides`, `trends/tracker`) confirms this is the only lede that drops into an adjective-triplet fragment instead of a full descriptive sentence.
-- evidence: walk screenshot `url--desktop--group-buys.png`, lede under the "Group buys" H1: "Active group buys for boards, keycap sets, and switches. Time-aware, region-aware, vendor-linked." Sibling comparison: `apps/web/src/app/deep-dives/page.tsx:22`, `apps/web/src/app/news/page.tsx:24`, `apps/web/src/app/trends/page.tsx:24`, `apps/web/src/app/guides/page.tsx:21`, `apps/web/src/app/trends/tracker/page.tsx:32` all use full sentences; `apps/web/src/app/group-buys/page.tsx:26` is the outlier.
-- suggested fix: rewrite the second sentence in plain editorial prose, e.g. "We track start/end dates, region availability, and which vendor is running each one."
-- source: walk
-- issue: #1063
 
 ### [LOW] /tools + /group-buys heroes — no illustration, leaving an empty right-hand gap inconsistent with the home hero
 - pass: 12 (commit a01a911)
