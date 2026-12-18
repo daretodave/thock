@@ -487,7 +487,7 @@
 - action: bumped updatedAt in 75-percent-default.mdx's frontmatter to 2026-08-30
 - issue: #1120
 
-### [ ] [seo] [5.4] acoustic-spec-rise frontmatter updatedAt is stale
+### [x] [seo] [5.4] acoustic-spec-rise frontmatter updatedAt is stale — addressed in 757ce55a, closes #1123
 - category: seo
 - filed: 2026-11-19 by stale-updated-at-check.mjs — acoustic-spec-rise
 - impact: 6 (dateModified JSON-LD and article:modified_time OG meta both source solely from updatedAt — crawlers are told nothing changed since 2026-05-24 even though the content last changed 2026-06-20)
@@ -496,7 +496,8 @@
 - article: apps/web/src/content/articles/acoustic-spec-rise.mdx
 - updatedAt: 2026-05-24
 - lastContentCommitAt: 2026-06-20
-- action: bump updatedAt in acoustic-spec-rise.mdx's frontmatter to 2026-06-20 (or later)
+- action: bumped updatedAt in acoustic-spec-rise.mdx's frontmatter to 2026-06-20
+- issue: #1123
 
 ### [ ] [seo] [5.4] alice-layout-decline frontmatter updatedAt is stale
 - category: seo
