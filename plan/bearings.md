@@ -89,6 +89,7 @@ add new ones via a new phase.
 /article/[slug]                  Article (canonical entity hub)
 /tag/[slug]                      Tag page (faceted)
 /group-buys                      Curated active group buys
+/group-buys/lifecycle            Group buys grouped by lifecycle stage (spec 16)
 /quiz/switch                     Switch recommender quiz (phase 33)
 /quiz/keycap-set                 Keycap-set recommender quiz (phase 47)
 /quiz/board                      Board recommender quiz (spec 02)

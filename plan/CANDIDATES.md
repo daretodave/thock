@@ -1,7 +1,7 @@
 # Phase candidates
 
-> Last pass: 2026-11-26 at commit 166fbed4
-> Pass count: 447
+> Last pass: 2026-12-18 at commit afb656f1
+> Pass count: 448
 > Posture: bold
 > Last field research: 2026-12-16
 
@@ -61,19 +61,6 @@
 > **Update (2026-12-11), digest pass (nightly) — gap widens to 204 rows (41x off), after a 5-day digest gap.** Tonight's `node scripts/pulse.mjs` reports `audit  5 pending` (the `## Pending` heading's 5 rows: `#1068`, `#1092`, `#1103`, the 2026-12-08 `motion` generator row, plus a fresh `[loop]` row this digest filed on the digest-cadence gap itself — `pendingSection()`'s own scope is otherwise unchanged). Hand count (`grep -E '^### \[' plan/AUDIT.md | grep -vic '^### \[x\]'`) is now **204**, up from 195 across the gap: +1 the same motion row, +6 cross-link rows filed alongside the 2026-12-08 ideas-pillar content-gap ship (`clip-mod-vs-band-aid-mod`, `8d3688c1`), +1 tonight's own `stale-updated-at-check.mjs --write` row for that same article (the content-gap refill row itself was filed and closed within the same window, net zero), +1 tonight's own digest-cadence finding. `pendingSection()` is unchanged. Not re-scoring: same mechanism, same fix, now 32 days unpromoted since filing (2026-11-09).
 > **Update (2026-12-14), digest pass (nightly) — gap holds flat at 204 rows (41x off), second straight window with zero net growth.** Tonight's `node scripts/pulse.mjs` reports `audit  5 pending` (same 5 `## Pending` rows, unchanged). Hand count (`grep -E '^### \[' plan/AUDIT.md | grep -vic '^### \[x\]'`) is still **204** — flat since 2026-12-11, consistent with nothing having shipped in the gap (both scheduled `march` ticks skipped on the quota gate) and tonight's own full breadth pass (all seven `--write` scripts plus `SMOKE_SAMPLE=full pnpm e2e`) filing zero new rows, every mismatch already pending. `pendingSection()` is unchanged. Not re-scoring: same mechanism, same fix, now 35 days unpromoted since filing (2026-11-09).
 > **Update (2026-12-17), digest pass (nightly) — gap now 240 rows (40x off), driven by two content-ship windows since the last update.** Tonight's `node scripts/pulse.mjs` reports `audit  6 pending` (the `## Pending` heading's 6 rows, unchanged in shape). Hand count (`grep -E '^### \[' plan/AUDIT.md | grep -vic '^### \[x\]'`) is now **240**, up from 204 three digests ago — growth traces to two `/ship-content` drains in the gap (a news article and a trends article, both this tick's own `While you were out` window) each pulling an `article-crosslink-survey.mjs` cluster plus a `stale-updated-at-check.mjs` row, on top of tonight's own breadth pass filing 2 more stale-`updatedAt` rows for those same two fresh articles. `pendingSection()` is unchanged. Not re-scoring: same mechanism, same fix, now 38 days unpromoted since filing (2026-11-09).
-
-### [ ] [score 6.0] Group-buy lifecycle status index
-- proposed: 2026-11-12 (research)
-- source signals: field (2026-11-12): community trackers now aggregate group-buy stage (interest-check, live, closed, in-production, shipped) across vendors into one browsable index instead of scattered per-vendor announcement pages
-- rationale: a longitudinal stage view would complement the existing audit cadence without vendor endorsement, and it reuses existing status data rather than adding a new catalog
-- proposed scope: a derived view over existing group-buy records grouped by lifecycle stage; no new schema fields, just a render surface, maybe a status-history note
-- estimated chunks: unknown until specced
-- conflicts: none known.
-- generator: research · filed 2026-11-12
-- re-evidence:
-  - 2026-11-24 · field · +0 · community trackers log group-buy delay typically as a close-to-delivery window of six to nine months, longer for complex multi-material designs, which a structured lifecycle status view could show pe…
-  - 2026-12-03 · field · +0 · vendor guides now describe the group-buy process as a fixed three-stage pipeline (interest check, group-buy window of one to four weeks, then production) with a minimum-order-quantity shortfall and f…
-  - 2026-12-06 · field · +0 · Independent buyer guides describe the same named lifecycle for a listing: an interest check first, then a group-buy window gated by a minimum order quantity, then pre-order, fulfillment, and an extra…
 
 ### [ ] [score 6.0] Recurring reader-questions column
 - proposed: 2026-11-12 (research)
@@ -202,6 +189,22 @@
 
 
 ## Promoted
+### [promoted 2026-12-18 → spec 16] [score 6.0] Group-buy lifecycle status index
+- promoted: 2026-12-18, auto (expand pass 448, aged), veto #1119
+- kind: product
+- proposed: 2026-11-12 (research)
+- source signals: field (2026-11-12): community trackers now aggregate group-buy stage (interest-check, live, closed, in-production, shipped) across vendors into one browsable index instead of scattered per-vendor announcement pages
+- rationale: a longitudinal stage view would complement the existing audit cadence without vendor endorsement, and it reuses existing status data rather than adding a new catalog
+- proposed scope: a derived view over existing group-buy records grouped by lifecycle stage; no new schema fields, just a render surface
+- estimated chunks: unknown until specced
+- conflicts: none known.
+- generator: research · filed 2026-11-12
+- re-evidence:
+  - 2026-11-24 · field · +0 · community trackers log group-buy delay typically as a close-to-delivery window of six to nine months, longer for complex multi-material designs, which a structured lifecycle status view could show pe…
+  - 2026-12-03 · field · +0 · vendor guides now describe the group-buy process as a fixed three-stage pipeline (interest check, group-buy window of one to four weeks, then production) with a minimum-order-quantity shortfall and f…
+  - 2026-12-06 · field · +0 · Independent buyer guides describe the same named lifecycle for a listing: an interest check first, then a group-buy window gated by a minimum order quantity, then pre-order, fulfillment, and an extra…
+- promotion note: scoped to a fixed six-section snapshot view (announced/live/delayed/closed/shipped/cancelled) over the existing `GroupBuy.status` enum — no schema change, no status-history log (the candidate's "maybe a status-history note" option is out of scope; a dated history is a separate, bigger idea). See `plan/16-group-buy-lifecycle-status-index.md`.
+
 ### [promoted 2026-11-30 → spec 12] [score 6.0] Catalog primary-source verification pass — 6 of ~38 switch/board/keycap-set records disagree with vendor primary sources, all found the same day by one content-drafting cycle
 - promoted: 2026-11-30, auto (march depth promotion), veto #1106
 - kind: guard
