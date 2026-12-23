@@ -113,4 +113,8 @@ None.
 
 Measure: 6 open · 0 closed · next A7
 
-Not chunked yet.
+- [ ] **16.1** build `/group-buys/lifecycle`: six-stage sections,
+  counts, cards, empty-state, OG image, route registration · M ·
+  closes A1, A2, A3, A5, A6 · needs —
+- [ ] **16.2** cross-link `/group-buys` ↔ `/group-buys/lifecycle`
+  · S · closes A4 · needs 16.1
