@@ -1,7 +1,8 @@
 # Critique log
 
-> Last pass: 2026-12-17T16:20:00Z at commit 60480731
-> Pass count: 34
+> Last pass: 2026-12-23T20:49:40Z at commit 5d9e1b21
+> Pass count: 35
+> Pass 34 last pass: 2026-12-17T16:20:00Z at commit 60480731
 > Pass 33 last pass: 2026-12-16T15:51:00Z at commit b9c61ada
 > Pass 32 last pass: 2026-12-15T08:31:03Z at commit 6717db3c
 > Pass 31 last pass: 2026-12-08T11:42:07Z at commit 5cde368c
@@ -10,12 +11,29 @@
 > Pass 28 last pass: 2026-12-04T13:07:29Z at commit 1490ce68
 > Pass 27 last pass: 2026-12-02T23:55:33Z at commit a1b67c90
 > Pass 26 last pass: 2026-12-01T05:33:52Z at commit e20da212
-> Pass 25 last pass: 2026-11-29T15:04:04Z at commit 778d0c56
 
 > External-observer feedback for thock. Populated by `/critique`,
 > drained by `/iterate`. See `skills/critique.md` for the contract.
 
 ## Pending
+
+### [MED] /trends/tracker — the "Biggest Faller" and "Sleeper" summary cards use incompatible delta notation for adjacent numbers
+- pass: 35 (commit 5d9e1b21)
+- viewport: desktop
+- category: comprehension
+- observation: `TrackerSummaryCard` (`apps/web/src/components/tracker/TrackerSummaryCard.tsx:34`) renders the Faller slot's delta via `formatDelta` (signed, e.g. `-24%`) and the Sleeper slot's via `formatSleeperDelta` (unsigned magnitude with a literal `±` prefix, e.g. `±16%` — confirmed in `apps/web/src/lib/tracker/index.ts` and its test `formatSleeperDelta(-40)` → `'±40%'`). The two cards sit side by side in the same grid with the same font/size treatment, so a reader has no visual cue that one number is a directional move and the other is an unsigned "how quiet" magnitude — the `±` glyph itself reads as "could be positive or negative," not "this is intentionally unsigned." The distinction is only spelled out in a caption several lines below the cards (per the pass-13/16/19/21 history in the [x] rows below, dropping the sign was a deliberate fix for a different problem — this is a fresh, separate comprehension gap in the resulting notation, not a request to reinstate the sign).
+- evidence: `apps/web/src/components/tracker/TrackerSummaryCard.tsx:34-56`; `apps/web/src/lib/tracker/index.ts` `formatDelta`/`formatSleeperDelta`; `apps/web/src/lib/tracker/__tests__/index.test.ts:280,306` (`formatDelta(-23,'down')` → `'-23%'` vs `formatSleeperDelta(-40)` → `'±40%'`); walk screenshot `url--desktop--trends-tracker.png` (`.nexus/walk/2026-12-23T20-45-25-459Z/`, not committed).
+- suggested fix: give the Sleeper card's number a label that doesn't borrow percent-delta notation (e.g. a "quiet score" or magnitude label distinct from `±N%`), so the two adjacent cards read as different kinds of number without needing the caption to disambiguate. Don't touch the sign-dropping or tone-forcing logic — that's the settled fix for the pass-13/16/19/21 issue.
+- source: walk
+
+### [MED] /news — the pillar-level "PILLAR · NEWS" kicker and the lead article's own "NEWS" eyebrow repeat the same word twice above the fold
+- pass: 35 (commit 5d9e1b21)
+- viewport: desktop
+- category: voice
+- observation: `NewsPage` renders `PillarHero` (which shows a "PILLAR · NEWS" kicker) immediately above the lead `ArticleCard` in `variant="hero"`, and `ArticleCard`'s own `eyebrow` (`apps/web/src/components/home/ArticleCard.tsx:84-87`) unconditionally renders `pillarLabel(fm.pillar)` — "NEWS" again — regardless of whether it's already sitting inside that pillar's own page. The two "NEWS" labels land within ~350px of each other, above the fold, reading as a copy-paste artifact (the same pattern already flagged for `/group-buys`'s "recently ended" repetition).
+- evidence: `apps/web/src/app/news/page.tsx:71-83` (`PillarHero` then `ArticleCard variant="hero"` with no prop to suppress the eyebrow); `apps/web/src/components/home/ArticleCard.tsx:84-87` (eyebrow always renders `pillarLabel(fm.pillar)`); walk screenshot `url--desktop--news.png` (`.nexus/walk/2026-12-23T20-45-25-459Z/`, not committed — "PILLAR · NEWS" kicker near the top, a second standalone "NEWS" eyebrow just below the lede).
+- suggested fix: when `ArticleCard` renders as a pillar page's own lead article (i.e. the page already names the pillar via its own kicker), suppress or replace the card's pillar eyebrow — e.g. a prop like `showPillarEyebrow` defaulting to true, set false by `NewsPage`'s lead-article usage (and any sibling pillar page doing the same).
+- source: walk
 
 ### [MED] /tools — eyebrow renders gray instead of the orange accent every sibling pillar/tool page uses
 - pass: 34 (commit 60480731)
@@ -153,7 +171,7 @@
 - source: walk
 
 ### [MED] / and /news and /group-buys — an orphaned dot artifact recurs across unrelated card illustrations with no apparent purpose
-- pass: 23 (commit 32425c04); re-observed pass 23 (commit 32425c04), severity bumped LOW → MED (now confirmed on a third, unrelated page — a shared-component defect, not an isolated hero quirk)
+- pass: 23 (commit 32425c04); re-observed pass 23 (commit 32425c04), severity bumped LOW → MED (now confirmed on a third, unrelated page — a shared-component defect, not an isolated hero quirk); re-observed pass 35 (commit 5d9e1b21), still present unchanged on `/` and `/news` desktop and mobile (`url--desktop--home.png` ~(690,188), `url--desktop--news.png` same gap position, `.nexus/walk/2026-12-23T20-45-25-459Z/`, not committed), 12 passes unaddressed; severity held at MED since impact (cosmetic, non-blocking) hasn't changed
 - viewport: desktop and mobile
 - category: visual
 - observation: the hero-variant `ArticleCard` (`apps/web/src/components/home/ArticleCard.tsx:102-140`) lays out its image and text columns as `lg:grid-cols-[1.4fr_1fr] lg:items-center lg:gap-8`, but no JSX in that component renders a marker in the gap column. A small solid orange dot nonetheless appears vertically centered in that gap on both `/` (next to the "DEEP DIVES" eyebrow) and `/news` (next to the "NEWS" eyebrow for the Gateron Magnetic Jade article) — same relative position on both pages despite otherwise-unrelated hero illustrations (hand-drawn stem-runway diagram vs. magnet-sensor cross-section), so it isn't image content. Pass 23's mobile walk shows the same motif a third time, on the "GMK Just Beachy" group-buy card: a small orange dot top-right of the card art plus a red/pink dot bottom-center, both floating outside the keycap-grid illustration with no legend. Reads as leftover/unstyled markup shared by multiple card components, not an intentional design element confined to one page.
