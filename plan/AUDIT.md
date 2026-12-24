@@ -2819,3 +2819,15 @@
 - updatedAt: 2026-12-13
 - lastContentCommitAt: 2026-12-17
 - action: bump updatedAt in group-buy-calendar-goes-quiet-2026.mdx's frontmatter to 2026-12-17 (or later)
+
+### [HOT PURSUIT] [content-gap] [7] ideas pillar — 1 of ≥2 articles in last 30d
+- category: content-gaps
+- impact: 7 (Rule 1 sliding window — hot-pursuit)
+- ease: 5 (one new article per tick via /ship-content)
+- rule: Rule 1 — sliding-window freshness
+- pillar: ideas
+- window-count: 1
+- window-start: 2026-11-24
+- score: 7
+- next: /ship-content → ideas pillar article
+> Filed 2026-12-24 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
