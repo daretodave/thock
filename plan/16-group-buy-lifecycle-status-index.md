@@ -87,23 +87,9 @@ shipped | delayed | cancelled`); nothing new needs to be recorded.
 
 ## Acceptance
 
-- **A1** `/group-buys/lifecycle` renders six sections — live,
-  announced, delayed, closed, shipped, cancelled — each showing
-  every current `data/group-buys/*.json` record whose `status`
-  matches, with a per-section count.
-- **A2** An empty stage renders the standing empty-state copy
-  template, never a missing or collapsed section.
-- **A3** Each card links to `relatedArticle` when set, else the
-  record's own `url`, and carries `rel="sponsored noopener"` on
-  any outbound vendor link per `bearings.md`.
 - **A4** `/group-buys` links to `/group-buys/lifecycle`, and the
   new page links back; no existing `/group-buys` or
   `/group-buys/past` partition logic changes.
-- **A5** The route is registered in `sitemap.ts`,
-  `canonical-urls.ts`, and `page-reads.ts`, and ships a sibling
-  `opengraph-image.tsx`.
-- **A6** No schema change in `packages/data/src/schemas/
-  group-buy.ts`; no new or edited `data/group-buys/*.json` record.
 
 ## Open questions
 
@@ -111,10 +97,7 @@ None.
 
 ## Chunks
 
-Measure: 6 open · 0 closed · next A7
+Measure: 1 open · 5 closed · next A7
 
-- [ ] **16.1** build `/group-buys/lifecycle`: six-stage sections,
-  counts, cards, empty-state, OG image, route registration · M ·
-  closes A1, A2, A3, A5, A6 · needs —
 - [ ] **16.2** cross-link `/group-buys` ↔ `/group-buys/lifecycle`
-  · S · closes A4 · needs 16.1
+  · S · closes A4 · needs —

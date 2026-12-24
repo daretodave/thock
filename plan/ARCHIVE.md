@@ -112,3 +112,4 @@
 - 2026-12-02 · 12.2 · 9 board records verified against vendor sources; kbd75v3 mount corrected · f69c0e68..f69c0e68
 - 2026-12-02 · 12.3 · 9 keycap-set records verified against vendor sources; 7 corrections, 3 follow-ups filed · 29b068fb..29b068fb
 - 2026-12-02 · 12 · spec complete: Catalog primary-source verification pass · absorbed into identity/footguns.md · deleted in this commit
+- 2026-12-24 · 16.1 · /group-buys/lifecycle shows all six status buckets · d3b464cf..d3b464cf
