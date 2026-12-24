@@ -3,7 +3,7 @@
 > Last pass: 2026-12-18 at commit afb656f1
 > Pass count: 448
 > Posture: bold
-> Last field research: 2026-12-16
+> Last field research: 2026-12-24
 
 ## Pending
 
@@ -103,6 +103,7 @@
   - 2026-12-03 · field · +0 · independent switch-comparison tools and quiz-style finders now treat an interactive force-versus-travel curve, not a static table, as the default comparison view, often layering a short preference qu…
   - 2026-12-06 · field · +0 · Independent comparison and recommender sites for switches converge on the same tooling shape: a side-by-side compare view, a filterable spec table, and a force or travel graph, with at least one site…
   - 2026-12-16 · field · +0 · independent switch databases and test sites are converging on overlay and side-by-side force-curve charts, often letting a reader select several switches at once to compare depth-versus-force lines.
+  - 2026-12-24 · field · +0 · Switch comparison databases let readers pick several switches and overlay their force curves on one graph, treating curve shape and peak tactile force as the main differentiator shown.
 
 ### [ ] [score 4.2] `SMOKE_SAMPLE` nightly-breadth split was never wired — per-commit `pnpm e2e` already runs the full 1770-canonical-URL set every tick
 - kind: guard
@@ -157,6 +158,7 @@
 - generator: research · filed 2026-12-06
 - re-evidence:
   - 2026-12-16 · field · +0 · adjustable, software-tuned actuation depth is now marketed as the default switch feature in new releases, though independent testing finds boards often miss the exact depth selected in software.
+  - 2026-12-24 · field · +0 · Gaming keyboard vendor listings increasingly market magnetic switches with adjustable, rapid-trigger actuation as the main switch direction for new 2026 releases, with silent linear switches' monthly…
 
 ## Considered (below threshold)
 
