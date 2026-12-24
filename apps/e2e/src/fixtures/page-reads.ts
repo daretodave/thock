@@ -154,6 +154,17 @@ export const pageReads: Record<string, PageRead> = {
       },
     ]),
   },
+  '/group-buys/lifecycle': {
+    pattern: '/group-buys/lifecycle',
+    ...html([
+      { kind: 'h1-matches', pattern: /lifecycle/i },
+      {
+        kind: 'min-link-count',
+        selector: '[data-testid="group-buy-lifecycle-card"]',
+        min: 12,
+      },
+    ]),
+  },
   '/about': {
     pattern: '/about',
     ...html([{ kind: 'h1-matches', pattern: /who we are/i }]),

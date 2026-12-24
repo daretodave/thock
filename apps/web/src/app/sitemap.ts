@@ -104,6 +104,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.5,
     },
     {
+      url: canonicalUrl('/group-buys/lifecycle'),
+      lastModified: latestOf(groupBuys.map((g) => g.updatedAt)),
+      priority: 0.5,
+    },
+    {
       url: canonicalUrl('/quiz/switch'),
       lastModified: latestOf(switches.map((s) => s.updatedAt)),
       priority: 0.7,

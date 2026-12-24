@@ -34,6 +34,7 @@ const STATIC: CanonicalUrl[] = [
   { path: '/guides', pattern: '/guides', kind: 'html' },
   { path: '/group-buys', pattern: '/group-buys', kind: 'html' },
   { path: '/group-buys/past', pattern: '/group-buys/past', kind: 'html' },
+  { path: '/group-buys/lifecycle', pattern: '/group-buys/lifecycle', kind: 'html' },
   { path: '/quiz/switch', pattern: '/quiz/switch', kind: 'html' },
   { path: '/quiz/keycap-set', pattern: '/quiz/keycap-set', kind: 'html' },
   { path: '/quiz/board', pattern: '/quiz/board', kind: 'html' },

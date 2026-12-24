@@ -190,6 +190,10 @@ test.describe('a11y — desktop', () => {
     await runAxe(page, '/group-buys/past')
   })
 
+  test('group buys lifecycle (/group-buys/lifecycle)', async ({ page }) => {
+    await runAxe(page, '/group-buys/lifecycle')
+  })
+
   test('newsletter (/newsletter)', async ({ page }) => {
     await runAxe(page, '/newsletter')
   })
@@ -369,6 +373,10 @@ test.describe('a11y — mobile (375px)', () => {
   // 9 more routes closing the coverage gap (issue #385)
   test('group buys past — mobile', async ({ page }) => {
     await runAxe(page, '/group-buys/past')
+  })
+
+  test('group buys lifecycle — mobile', async ({ page }) => {
+    await runAxe(page, '/group-buys/lifecycle')
   })
 
   test('newsletter — mobile', async ({ page }) => {
