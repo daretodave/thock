@@ -2921,3 +2921,14 @@
 - score: 7
 - next: /ship-content → deep-dives pillar article
 > Filed 2026-12-24 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
+
+### [ ] [seo] [5.4] spring-ping-cause-and-fix frontmatter updatedAt is stale
+- category: seo
+- filed: 2026-12-24 by stale-updated-at-check.mjs — spring-ping-cause-and-fix
+- impact: 6 (dateModified JSON-LD and article:modified_time OG meta both source solely from updatedAt — crawlers are told nothing changed since 2026-12-18 even though the content last changed 2026-12-24)
+- ease: 9 (single frontmatter date bump, no code or schema change)
+- score: 5.4 (impact × ease / 10)
+- article: apps/web/src/content/articles/spring-ping-cause-and-fix.mdx
+- updatedAt: 2026-12-18
+- lastContentCommitAt: 2026-12-24
+- action: bump updatedAt in spring-ping-cause-and-fix.mdx's frontmatter to 2026-12-24 (or later)
