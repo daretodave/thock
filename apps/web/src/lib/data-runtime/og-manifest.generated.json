@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "slug": "spring-ping-cause-and-fix",
+      "readTime": 6,
+      "frontmatter": {
+        "title": "Spring ping: what's actually ringing, and the smallest fix that works",
+        "lede": "That thin metallic ring trailing a keystroke isn't the switch failing. It's a spring vibrating against plastic it was never quite sized for, and the fix is almost always smaller than builders reach for first.",
+        "pillar": "ideas",
+        "author": "thock"
+      }
+    },
+    {
       "slug": "group-buy-calendar-goes-quiet-2026",
       "readTime": 6,
       "frontmatter": {
@@ -12484,5 +12494,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-18T13:42:23.264Z"
+  "generatedAt": "2026-12-24T16:32:32.174Z"
 }

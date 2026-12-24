@@ -1,0 +1,23 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-18T00:00:00.000Z",
+  "commit": "13349785",
+  "kind": "inline-viz",
+  "article_slug": "spring-ping-cause-and-fix",
+  "article_pillar": "ideas",
+  "section_anchor": "whats-actually-ringing",
+  "brief_summary": "Cross-section of a switch's lower housing with the coil spring drawn drifting off-axis toward the left wall. A dotted amber line traces the coil's wire, a filled amber dot marks the single point where the coil touches the housing wall, and a vibration squiggle radiates outward from that contact point. Three annotation call-outs label the three causes named in the article: off-axis drift from manufacturing tolerance, the dry metal-on-plastic contact point, and thin wire gauge.",
+  "target": "apps/web/public/article-viz/spring-ping-cause-and-fix/ping-mechanism.svg",
+  "splash_color": { "name": "amber", "oklch": "oklch(0.78 0.10 80)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader"],
+  "data_sources": [
+    "spring-ping-cause-and-fix.mdx § 'What's actually ringing' — 'If any part of that flexing brings the coil into contact with the housing wall or the underside of the stem, the contact point rings for an instant before the vibration damps out. That ring is the ping.'",
+    "spring-ping-cause-and-fix.mdx § 'What's actually ringing' — 'The first is wire gauge: thinner wire is more flexible and resonates more readily ... The second is manufacturing tolerance. A coil wound slightly off-axis ... The third is simply whether the spring is dry.'"
+  ],
+  "outputs": ["apps/web/public/article-viz/spring-ping-cause-and-fix/ping-mechanism.svg"],
+  "warnings": []
+}

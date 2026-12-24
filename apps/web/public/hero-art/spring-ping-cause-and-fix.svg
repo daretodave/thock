@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>thock hero — spring ping, switch lower-housing cross-section with the coil spring's single ringing contact point picked out in amber</title>
+
+  <!-- Splash: warm-amber wash centered on the spring well -->
+  <ellipse cx="600" cy="470" rx="230" ry="180" fill="oklch(0.78 0.10 80 / 0.13)" stroke="none"/>
+
+  <!-- Faint baseline, family rhythm anchor -->
+  <line x1="90" y1="690" x2="1110" y2="690" stroke-opacity="0.55"/>
+  <g stroke-opacity="0.35">
+    <line x1="90"   y1="690" x2="90"   y2="698"/>
+    <line x1="236"  y1="690" x2="236"  y2="698"/>
+    <line x1="381"  y1="690" x2="381"  y2="698"/>
+    <line x1="527"  y1="690" x2="527"  y2="698"/>
+    <line x1="673"  y1="690" x2="673"  y2="698"/>
+    <line x1="818"  y1="690" x2="818"  y2="698"/>
+    <line x1="964"  y1="690" x2="964"  y2="698"/>
+    <line x1="1110" y1="690" x2="1110" y2="698"/>
+  </g>
+
+  <!-- ── TOP HOUSING (abbreviated — context only, not the focal element) ──── -->
+  <g stroke-opacity="0.5">
+    <path d="
+      M 470 230
+      L 730 230
+      L 730 255
+      L 760 345
+      L 440 345
+      L 470 255
+      Z"/>
+    <path d="
+      M 565 230
+      L 635 230
+      L 635 250
+      L 565 250
+      Z" stroke-opacity="0.5"/>
+  </g>
+
+  <!-- ── STEM (abbreviated, riding inside the housing) ───────────────────── -->
+  <g stroke-opacity="0.55">
+    <path d="
+      M 565 250
+      L 635 250
+      L 635 470
+      L 565 470
+      Z"/>
+    <path d="
+      M 565 450
+      L 545 478
+      L 545 510
+      L 655 510
+      L 655 478
+      L 635 450"/>
+  </g>
+
+  <!-- ── LOWER HOUSING ────────────────────────────────────────────────────── -->
+  <g>
+    <path d="
+      M 420 510
+      L 780 510
+      L 760 660
+      L 440 660
+      Z"/>
+    <path d="
+      M 535 510
+      L 665 510
+      L 658 615
+      L 542 615
+      Z" stroke-opacity="0.5"/>
+    <line x1="480" y1="660" x2="480" y2="692" stroke-opacity="0.6"/>
+    <line x1="720" y1="660" x2="720" y2="692" stroke-opacity="0.6"/>
+    <line x1="600" y1="660" x2="600" y2="696" stroke-opacity="0.6"/>
+  </g>
+
+  <!-- ── SPRING — the focal element. Coil cross-section, drawn larger and
+       more deliberately than a context diagram would, with its full wire
+       length traced in a dotted amber outline. One edge of the coil sits
+       close enough to the housing wall to touch — that contact point is
+       marked and rung. ──────────────────────────────────────────────── -->
+  <g stroke-opacity="0.85">
+    <ellipse cx="600" cy="528" rx="46" ry="9"/>
+    <ellipse cx="600" cy="546" rx="46" ry="9"/>
+    <ellipse cx="600" cy="564" rx="46" ry="9"/>
+    <ellipse cx="600" cy="582" rx="46" ry="9"/>
+    <ellipse cx="600" cy="600" rx="46" ry="9"/>
+    <ellipse cx="600" cy="618" rx="46" ry="9"/>
+  </g>
+
+  <!-- Dotted amber outline tracing the coil's wire length, drifting slightly
+       off-axis toward the left wall — the manufacturing-tolerance artifact -->
+  <path d="
+    M 556 528
+    C 548 546, 548 564, 554 582
+    C 558 600, 556 610, 552 618"
+    stroke="oklch(0.78 0.10 80)" stroke-width="2.5" stroke-dasharray="1 4" stroke-opacity="0.95" fill="none"/>
+
+  <!-- The ringing contact point — where the coil's drifted edge meets the
+       housing wall. Filled amber dot, with a vibration squiggle radiating
+       outward across the wall. -->
+  <circle cx="548" cy="600" r="7" fill="oklch(0.78 0.10 80 / 0.9)" stroke="oklch(0.78 0.10 80)"/>
+  <path d="
+    M 530 600
+    C 520 592, 510 608, 500 600
+    C 492 594, 484 606, 476 600"
+    stroke="oklch(0.78 0.10 80)" stroke-width="2" stroke-opacity="0.75" fill="none"/>
+  <path d="
+    M 520 580
+    C 510 572, 500 588, 490 580"
+    stroke="oklch(0.78 0.10 80)" stroke-width="1.5" stroke-opacity="0.5" fill="none"/>
+  <path d="
+    M 522 622
+    C 512 614, 502 630, 492 622"
+    stroke="oklch(0.78 0.10 80)" stroke-width="1.5" stroke-opacity="0.5" fill="none"/>
+
+  <!-- Quiet didactic guide ticks -->
+  <g stroke-opacity="0.3">
+    <line x1="390" y1="230" x2="405" y2="230"/>
+    <line x1="390" y1="345" x2="405" y2="345"/>
+    <line x1="390" y1="510" x2="405" y2="510"/>
+    <line x1="390" y1="660" x2="405" y2="660"/>
+  </g>
+
+  <!-- Focal accent dot above the ring, same convention as the family -->
+  <circle cx="548" cy="555" r="9"  fill="oklch(0.78 0.10 80 / 0.95)" stroke="oklch(0.78 0.10 80)"/>
+  <circle cx="548" cy="555" r="16" stroke="oklch(0.78 0.10 80)" stroke-opacity="0.45" fill="none"/>
+
+  <!-- Brass-bronze theme dot, upper-right margin -->
+  <circle cx="1148" cy="184" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

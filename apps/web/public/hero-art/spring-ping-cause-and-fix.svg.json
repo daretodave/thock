@@ -1,0 +1,27 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-18T00:00:00.000Z",
+  "commit": "13349785",
+  "kind": "article-hero",
+  "articleSlug": "spring-ping-cause-and-fix",
+  "slug": "spring-ping-cause-and-fix",
+  "pillar": "ideas",
+  "subject": "switch lower-housing cross-section with the coil spring's single ringing contact point against the wall",
+  "motif": "switch-cross-section-spring-focal",
+  "splashHue": "amber",
+  "splash_color": { "name": "amber", "oklch": "oklch(0.78 0.10 80)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "canvas": "1200x750",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader"],
+  "data_sources": [
+    "spring-ping-cause-and-fix.mdx § 'What's actually ringing' — 'If any part of that flexing brings the coil into contact with the housing wall or the underside of the stem, the contact point rings for an instant before the vibration damps out.'",
+    "spring-ping-cause-and-fix.mdx § 'What's actually ringing' — 'A coil wound slightly off-axis, or with uneven pitch between windings, has more opportunity to brush against the housing somewhere along its length than a tightly toleranced one'"
+  ],
+  "outputs": [
+    "apps/web/public/hero-art/spring-ping-cause-and-fix.svg"
+  ],
+  "warnings": []
+}
