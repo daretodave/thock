@@ -2820,7 +2820,7 @@
 - lastContentCommitAt: 2026-12-17
 - action: bump updatedAt in group-buy-calendar-goes-quiet-2026.mdx's frontmatter to 2026-12-17 (or later)
 
-### [HOT PURSUIT] [content-gap] [7] ideas pillar — 1 of ≥2 articles in last 30d
+### [x] [HOT PURSUIT] [content-gap] [7] ideas pillar — 1 of ≥2 articles in last 30d — addressed in 01a6d69b, closes #1129
 - category: content-gaps
 - impact: 7 (Rule 1 sliding window — hot-pursuit)
 - ease: 5 (one new article per tick via /ship-content)
@@ -2831,4 +2831,93 @@
 - score: 7
 - next: /ship-content → ideas pillar article
 - issue: #1129
+> Filed 2026-12-24 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
+
+### [ ] [cross-links] [4.5] spring-ping-cause-and-fix ↔ brass-weight-mod — no prose cross-link (same pillar, ≥2 shared tags: acoustic, modding)
+- category: cross-links
+- filed: 2026-12-24 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: acoustic, modding
+- article-a: apps/web/src/content/articles/spring-ping-cause-and-fix.mdx
+- article-b: apps/web/src/content/articles/brass-weight-mod.mdx
+- action: add [brass-weight-mod](/article/brass-weight-mod) to spring-ping-cause-and-fix body, or vice versa
+
+### [ ] [cross-links] [4.5] spring-ping-cause-and-fix ↔ clip-mod-vs-band-aid-mod — no prose cross-link (same pillar, ≥2 shared tags: acoustic, modding)
+- category: cross-links
+- filed: 2026-12-24 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: acoustic, modding
+- article-a: apps/web/src/content/articles/spring-ping-cause-and-fix.mdx
+- article-b: apps/web/src/content/articles/clip-mod-vs-band-aid-mod.mdx
+- action: add [clip-mod-vs-band-aid-mod](/article/clip-mod-vs-band-aid-mod) to spring-ping-cause-and-fix body, or vice versa
+
+### [ ] [cross-links] [4.5] spring-ping-cause-and-fix ↔ gasket-mount-reality — no prose cross-link (same pillar, ≥2 shared tags: acoustic, modding)
+- category: cross-links
+- filed: 2026-12-24 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: acoustic, modding
+- article-a: apps/web/src/content/articles/spring-ping-cause-and-fix.mdx
+- article-b: apps/web/src/content/articles/gasket-mount-reality.mdx
+- action: add [gasket-mount-reality](/article/gasket-mount-reality) to spring-ping-cause-and-fix body, or vice versa
+
+### [ ] [cross-links] [4.5] spring-ping-cause-and-fix ↔ holee-mod-explained — no prose cross-link (same pillar, ≥2 shared tags: acoustic, modding)
+- category: cross-links
+- filed: 2026-12-24 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: acoustic, modding
+- article-a: apps/web/src/content/articles/spring-ping-cause-and-fix.mdx
+- article-b: apps/web/src/content/articles/holee-mod-explained.mdx
+- action: add [holee-mod-explained](/article/holee-mod-explained) to spring-ping-cause-and-fix body, or vice versa
+
+### [ ] [cross-links] [4.5] spring-ping-cause-and-fix ↔ o-ring-mod — no prose cross-link (same pillar, ≥2 shared tags: acoustic, modding)
+- category: cross-links
+- filed: 2026-12-24 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: acoustic, modding
+- article-a: apps/web/src/content/articles/spring-ping-cause-and-fix.mdx
+- article-b: apps/web/src/content/articles/o-ring-mod.mdx
+- action: add [o-ring-mod](/article/o-ring-mod) to spring-ping-cause-and-fix body, or vice versa
+
+### [ ] [cross-links] [4.5] spring-ping-cause-and-fix ↔ pe-foam-mod — no prose cross-link (same pillar, ≥2 shared tags: acoustic, modding)
+- category: cross-links
+- filed: 2026-12-24 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: acoustic, modding
+- article-a: apps/web/src/content/articles/spring-ping-cause-and-fix.mdx
+- article-b: apps/web/src/content/articles/pe-foam-mod.mdx
+- action: add [pe-foam-mod](/article/pe-foam-mod) to spring-ping-cause-and-fix body, or vice versa
+
+### [ ] [cross-links] [4.5] spring-ping-cause-and-fix ↔ tape-mod — no prose cross-link (same pillar, ≥2 shared tags: acoustic, modding)
+- category: cross-links
+- filed: 2026-12-24 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: acoustic, modding
+- article-a: apps/web/src/content/articles/spring-ping-cause-and-fix.mdx
+- article-b: apps/web/src/content/articles/tape-mod.mdx
+- action: add [tape-mod](/article/tape-mod) to spring-ping-cause-and-fix body, or vice versa
+
+### [HOT PURSUIT] [content-gap] [7] deep-dives pillar — 1 of ≥2 articles in last 30d
+- category: content-gaps
+- impact: 6 (Rule 1 sliding window — hot-pursuit)
+- ease: 5 (one new article per tick via /ship-content)
+- rule: Rule 1 — sliding-window freshness
+- pillar: deep-dives
+- window-count: 1
+- window-start: 2026-11-24
+- score: 7
+- next: /ship-content → deep-dives pillar article
 > Filed 2026-12-24 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
