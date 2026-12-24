@@ -1,7 +1,8 @@
 # Critique log
 
-> Last pass: 2026-12-23T20:49:40Z at commit 5d9e1b21
-> Pass count: 35
+> Last pass: 2026-12-24T22:07:00Z at commit 6a0828dc
+> Pass count: 36
+> Pass 35 last pass: 2026-12-23T20:49:40Z at commit 5d9e1b21
 > Pass 34 last pass: 2026-12-17T16:20:00Z at commit 60480731
 > Pass 33 last pass: 2026-12-16T15:51:00Z at commit b9c61ada
 > Pass 32 last pass: 2026-12-15T08:31:03Z at commit 6717db3c
@@ -16,6 +17,15 @@
 > drained by `/iterate`. See `skills/critique.md` for the contract.
 
 ## Pending
+
+### [MED] /trends/tracker — the hero heading claims "what's actually rising this week" even on weeks the summary row has no Riser card
+- pass: 36 (commit 6a0828dc)
+- viewport: desktop
+- category: comprehension
+- observation: `TrackerHeader` (`apps/web/src/components/tracker/TrackerHeader.tsx:36-40`) hardcodes the heading "What's actually rising this week" for every current-week view (the `isLatest` branch), with no check on whether a riser was actually found. `pickSummarySlots`'s `pickRiser` (`apps/web/src/lib/tracker/index.ts:94-101`) deliberately drops the riser slot entirely — "the caller hides empty cards instead of rendering placeholders" — whenever no row has `direction: 'up'` with a positive `sparkSlope`. The current snapshot (`data/trends/2026-W51.json`) has zero of its 18 rows at `direction: 'up'` (all `flat` or `down`), so the page renders the "rising" headline directly above a glance row containing only "BIGGEST FALLER" and "SLEEPER" cards — no riser, no breakout. This isn't a one-off: checking every snapshot in `data/trends/`, `2026-W44` also had zero `up` rows and `2026-W47` had exactly one, so the hardcoded "rising" framing periodically contradicts the very row beneath it.
+- evidence: `apps/web/src/components/tracker/TrackerHeader.tsx:36-40`; `apps/web/src/lib/tracker/index.ts:94-101` (`pickRiser`, slot dropped not placeholdered); `data/trends/2026-W51.json` (0/18 rows `direction: "up"`); walk screenshot `url--desktop--trends-tracker.png` (`.nexus/walk/2026-12-24T22-02-39-722Z/`, not committed) shows the "rising" heading directly above a glance row with only Faller and Sleeper cards.
+- suggested fix: make the heading state-aware — when `pickSummarySlots` finds no riser slot for the snapshot, swap in copy that doesn't claim "rising" (e.g. "What's actually moving this week"), keeping the current "actually rising" framing only for weeks a riser card renders.
+- source: walk
 
 ### [MED] /trends/tracker — the "Biggest Faller" and "Sleeper" summary cards use incompatible delta notation for adjacent numbers
 - pass: 35 (commit 5d9e1b21)
@@ -171,7 +181,7 @@
 - source: walk
 
 ### [MED] / and /news and /group-buys — an orphaned dot artifact recurs across unrelated card illustrations with no apparent purpose
-- pass: 23 (commit 32425c04); re-observed pass 23 (commit 32425c04), severity bumped LOW → MED (now confirmed on a third, unrelated page — a shared-component defect, not an isolated hero quirk); re-observed pass 35 (commit 5d9e1b21), still present unchanged on `/` and `/news` desktop and mobile (`url--desktop--home.png` ~(690,188), `url--desktop--news.png` same gap position, `.nexus/walk/2026-12-23T20-45-25-459Z/`, not committed), 12 passes unaddressed; severity held at MED since impact (cosmetic, non-blocking) hasn't changed
+- pass: 23 (commit 32425c04); re-observed pass 23 (commit 32425c04), severity bumped LOW → MED (now confirmed on a third, unrelated page — a shared-component defect, not an isolated hero quirk); re-observed pass 35 (commit 5d9e1b21), still present unchanged on `/` and `/news` desktop and mobile (`url--desktop--home.png` ~(690,188), `url--desktop--news.png` same gap position, `.nexus/walk/2026-12-23T20-45-25-459Z/`, not committed), 12 passes unaddressed; re-observed pass 36 (commit 6a0828dc), confirmed again on `/group-buys` mobile — the "GMK Just Beachy" card thumbnail still shows the orange dot top-right plus a second red/maroon dot on the illustration's bottom border (`url--mobile--group-buys.png`, `.nexus/walk/2026-12-24T22-02-39-722Z/`, not committed), 13 passes unaddressed; severity held at MED since impact (cosmetic, non-blocking) hasn't changed
 - viewport: desktop and mobile
 - category: visual
 - observation: the hero-variant `ArticleCard` (`apps/web/src/components/home/ArticleCard.tsx:102-140`) lays out its image and text columns as `lg:grid-cols-[1.4fr_1fr] lg:items-center lg:gap-8`, but no JSX in that component renders a marker in the gap column. A small solid orange dot nonetheless appears vertically centered in that gap on both `/` (next to the "DEEP DIVES" eyebrow) and `/news` (next to the "NEWS" eyebrow for the Gateron Magnetic Jade article) — same relative position on both pages despite otherwise-unrelated hero illustrations (hand-drawn stem-runway diagram vs. magnet-sensor cross-section), so it isn't image content. Pass 23's mobile walk shows the same motif a third time, on the "GMK Just Beachy" group-buy card: a small orange dot top-right of the card art plus a red/pink dot bottom-center, both floating outside the keycap-grid illustration with no legend. Reads as leftover/unstyled markup shared by multiple card components, not an intentional design element confined to one page.
