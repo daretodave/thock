@@ -2830,4 +2830,5 @@
 - window-start: 2026-11-24
 - score: 7
 - next: /ship-content → ideas pillar article
+- issue: #1129
 > Filed 2026-12-24 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
