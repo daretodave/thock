@@ -872,6 +872,21 @@ time you encounter a recurring class of design ambiguity.)
   corpus was already confirmed clean by a dedicated audit sweep
   (pass 322) before this spec shipped, so there's no backlog to
   drain.
+- **Group-buy lifecycle status index (spec 16, absorbed
+  2026-12-24):** `/group-buys/lifecycle` (`apps/web/src/app/
+  group-buys/lifecycle/`) is a pure re-partition of the existing
+  `GroupBuy[]` by `status` — no new schema field, no new data
+  record. Six fixed sections, always rendered in this editorial
+  order: `live`, `announced`, `delayed`, `closed`, `shipped`,
+  `cancelled`; an empty stage still renders ("No `<stage>` group
+  buys yet — check back soon.") rather than being hidden, so the
+  six-stage shape stays visible. Dates render absolute (matching
+  Spec 04's rule), never countdown-flavored. `/group-buys` and
+  `/group-buys/lifecycle` cross-link each other
+  (`data-testid="group-buys-lifecycle-link"` /
+  `data-testid="group-buys-lifecycle-back-link"`); neither page's
+  existing partition helpers (`partitionGroupBuys`,
+  `splitLiveByUrgency`) changed.
 
 ## Hard rules
 
