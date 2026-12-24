@@ -120,6 +120,13 @@ export default function GroupBuysPage(): ReactElement {
           >
             Browse vendors →
           </Link>
+          <Link
+            href="/group-buys/lifecycle"
+            data-testid="group-buys-lifecycle-link"
+            className="font-mono text-small uppercase tracking-[0.08em] text-text-2 hover:text-text rounded-xs focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-accent-mu"
+          >
+            View lifecycle status →
+          </Link>
         </Stack>
       </Container>
 

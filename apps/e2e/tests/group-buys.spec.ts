@@ -62,6 +62,24 @@ test.describe('group-buys index — phase 13', () => {
   })
 })
 
+test.describe('group-buys ↔ lifecycle cross-link — phase 16.2', () => {
+  test('links forward to the lifecycle status page', async ({ page }) => {
+    await page.goto('/group-buys')
+    const link = page.locator('[data-testid="group-buys-lifecycle-link"]')
+    await expect(link).toHaveAttribute('href', '/group-buys/lifecycle')
+  })
+
+  test('lifecycle page links back to the group-buys index', async ({
+    page,
+  }) => {
+    await page.goto('/group-buys/lifecycle')
+    const link = page.locator(
+      '[data-testid="group-buys-lifecycle-back-link"]',
+    )
+    await expect(link).toHaveAttribute('href', '/group-buys')
+  })
+})
+
 test.describe('group-buys relatedArticle — phase 37', () => {
   test('shows "read our coverage" link on at least one card where relatedArticle is set', async ({
     page,

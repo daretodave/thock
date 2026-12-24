@@ -97,6 +97,7 @@ export default function GroupBuyLifecyclePage(): ReactElement {
           <p className="max-w-60ch font-serif text-h3 text-text-2">{LEDE}</p>
           <Link
             href="/group-buys"
+            data-testid="group-buys-lifecycle-back-link"
             className="font-mono text-micro uppercase tracking-[0.08em] text-text-2 hover:text-text rounded-xs focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-accent-mu"
           >
             ← back to live group buys
