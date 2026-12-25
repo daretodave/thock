@@ -1,14 +1,15 @@
 # Phase candidates
 
-> Last pass: 2026-12-18 at commit afb656f1
-> Pass count: 448
+> Last pass: 2026-12-25 at commit 5bd0cf04
+> Pass count: 449
 > Posture: bold
 > Last field research: 2026-12-24
 
 ## Pending
 
-### [ ] [score 5.6] Stale-`updatedAt` backlog has no cluster-drain path — 97 rows filed in one commit the day the check first ran, 101 Pending now, none drained since
+### [ ] [score 6.1] Stale-`updatedAt` backlog has no cluster-drain path — 97 rows filed in one commit the day the check first ran, 101 Pending now, none drained since
 - proposed: 2026-11-21, expand pass 446
+- filed score: 5.6
 - source signals:
   - **Audit signal (A — 101 Pending `[seo]` rows, all one category, one mechanism, one fix shape)**: `plan/AUDIT.md` currently carries 101 Pending `[seo]` rows; a hand count of the `frontmatter updatedAt is stale` title shape alone (`grep -c "frontmatter updatedAt is stale"` against non-`[x]` headers) returns 98. Every row's fix is identical: set `updatedAt` to the date `scripts/stale-updated-at-check.mjs` already computed as `lastContentCommitAt` for that article.
   - **Commit-pattern signal (G — one-shot flood, not a trickle)**: spec 10 shipped the check itself on 2026-11-20 (`feat: stale-updated-at-check script + fixture tests`, then `plan: wire stale-updated-at-check into survey chain + digest`); the very next commit in the same window (`audit: survey chain — newsletter cadence + stale-updatedAt corpus sweep`) ran the check's first full-corpus `--write` pass and filed 97 of these rows at once (per this file's own 2026-11-20 digest note above). A 98th has since joined from newer content. Zero have been drained in the 24+ hours since the first filing (this pass's own `git log` shows no bump-`updatedAt` commit after it).
@@ -21,6 +22,8 @@
 - **update (2026-12-17, digest pass (nightly))**: cluster keeps growing by ordinary operation, not drift — tonight's `stale-updated-at-check.mjs --write` filed 2 more rows (`cherry-illuma-emerald-reef-adoption-gap`, `group-buy-calendar-goes-quiet-2026`), both fresh content-gap ships from this window whose `updatedAt` the cross-link survey's own edits immediately staled. `grep -c "frontmatter updatedAt is stale" plan/AUDIT.md` is now **108**, up from 106 at the last reproduction. Not re-scoring: same mechanism, same fix, now 26 days unpromoted since filing (2026-11-21).
 - **update (2026-12-23, digest pass (nightly), after a 4-day digest gap)**: cluster holds flat at 108 rows (106 open, 2 `[x]`) — tonight's `stale-updated-at-check.mjs --write` filed zero new rows, every mismatch already pending, consistent with the fully quiet window this tick's `plan/DIGEST.md` headline describes (0 commits shipped anywhere in the gap, 4 `march` and 3 `night` ticks crashed on a model-API error). Not re-scoring: same mechanism, same fix, now 32 days unpromoted since filing (2026-11-21).
 - **update (2026-12-24, digest pass (nightly))**: cluster grows again, ordinary operation. Tonight's `stale-updated-at-check.mjs --write` filed 1 more row (`spring-ping-cause-and-fix`, shipped this window's own `/ship-content` ideas-pillar drain then immediately staled by a same-day follow-up commit). `grep -c "frontmatter updatedAt is stale" plan/AUDIT.md` is now **109** (107 open, 2 `[x]`), up from 108 last digest. Not re-scoring: same mechanism, same fix, now 33 days unpromoted since filing (2026-11-21).
+- re-evidence:
+  - 2026-12-25 · A 5bd0cf04 · independent, +0.5 · stale-updated-at-check.mjs --write filed 2 more rows this tick (razer-reclusa-mini-flagship, wireless-latency-deep-dive) — same mechanism, cluster now larger, still unpromoted
 
 
 ### [ ] [score 4.0] `pulse.mjs`'s `pendingSection()` silently stops counting `plan/AUDIT.md` once the file carries a second heading — tonight's digest pull read "1 pending" against a real 15
@@ -48,19 +51,6 @@
 > **Update (2026-12-17), digest pass (nightly) — gap now 240 rows (40x off), driven by two content-ship windows since the last update.** Tonight's `node scripts/pulse.mjs` reports `audit  6 pending` (the `## Pending` heading's 6 rows, unchanged in shape). Hand count (`grep -E '^### \[' plan/AUDIT.md | grep -vic '^### \[x\]'`) is now **240**, up from 204 three digests ago — growth traces to two `/ship-content` drains in the gap (a news article and a trends article, both this tick's own `While you were out` window) each pulling an `article-crosslink-survey.mjs` cluster plus a `stale-updated-at-check.mjs` row, on top of tonight's own breadth pass filing 2 more stale-`updatedAt` rows for those same two fresh articles. `pendingSection()` is unchanged. Not re-scoring: same mechanism, same fix, now 38 days unpromoted since filing (2026-11-09).
 > **Update (2026-12-23), digest pass (nightly), after a 4-day digest gap — gap holds at 238 rows (34x off).** Tonight's `node scripts/pulse.mjs` reports `audit  7 pending` (the `## Pending` heading's 7 rows — 6 carried over plus this tick's own new API-403 crash finding). Hand count across both `## Pending` and `## Open findings` (`grep -c '^### \[' plan/AUDIT.md` minus `[x]` rows) is **238** — down from 240 at the last digest (two single-row stale-`updatedAt` fixes landed before that gap closed) and up by exactly 1 since (this tick's own new row), net flat otherwise since nothing else shipped in the 4-day gap. `pendingSection()` is unchanged: it still reports only the `## Pending` count (7), not the real 238. Not re-scoring: same mechanism, same fix, now 44 days unpromoted since filing (2026-11-09).
 > **Update (2026-12-24), digest pass (nightly) — gap now 239 rows (34x off), a fully productive window.** Tonight's `node scripts/pulse.mjs` still reports `audit  7 pending` (the same 7 `## Pending` rows, unchanged in shape). Hand count (`grep -c '^### \[ \]' plan/AUDIT.md`) is **239**, up from 238 last digest (this tick's own new `stale-updatedAt` row for `spring-ping-cause-and-fix`; spec 16's two chunks and a full content-gap ship landed this window without adding any `## Pending`-section rows). `pendingSection()` is unchanged: still reports only the `## Pending` count (7), not the real 239. Not re-scoring: same mechanism, same fix, now 45 days unpromoted since filing (2026-11-09).
-
-### [ ] [score 6.0] Recurring reader-questions column
-- proposed: 2026-11-12 (research)
-- source signals: field (2026-11-12): community discussion spaces sustain a recurring megathread that channels first-timer and budget-tier buyer questions into a durable, searchable format rather than one-off posts
-- rationale: recurring buyer confusion over budget tiers and first-board picks could become evergreen explainer content, reinforcing editorial voice without new data or schema
-- proposed scope: a recurring editorial content format drawing from genuinely repeated reader questions; no schema change, just a new content pattern for the content-gap generator to consider
-- estimated chunks: unknown until specced
-- conflicts: none known.
-- generator: research · filed 2026-11-12
-- re-evidence:
-  - 2026-11-18 · field · +0 · Community buyer questions repeatedly stack the same narrow constraints together (noise level, a budget band, and a compatibility requirement) rather than asking about one spec in isolation.
-  - 2026-11-24 · field · +0 · forum buyer questions cluster on a few recurring themes: hot-swap support as a near-default expectation, long-term firmware and replacement-part support, and matching a switch or layout to a stated u…
-  - 2026-12-03 · field · +0 · guides answering first-time buyer questions now treat hot-swappable sockets and open firmware remapping support as baseline expectations rather than selling points, reflecting a shift in what a recur…
 
 ### [ ] [score 3.2] `pulse.mjs`'s held-line counter only matches the bold human-authored format — tonight's auto-promoted Held line for spec 09 reads "0 held" against a real 1
 - kind: guard
@@ -182,6 +172,22 @@
 
 
 ## Promoted
+### [promoted 2026-12-25 → spec 17] [score 6.0] Recurring reader-questions column
+- promoted: 2026-12-25, auto (expand pass 449, aged), veto #1132
+- kind: null (untagged at filing)
+- proposed: 2026-11-12 (research)
+- source signals: field (2026-11-12): community discussion spaces sustain a recurring megathread that channels first-timer and budget-tier buyer questions into a durable, searchable format rather than one-off posts
+- rationale: recurring buyer confusion over budget tiers and first-board picks could become evergreen explainer content, reinforcing editorial voice without new data or schema
+- proposed scope: a recurring editorial content format drawing from genuinely repeated reader questions; no schema change, just a new content pattern for the content-gap generator to consider
+- estimated chunks: unknown until specced
+- conflicts: none known.
+- generator: research · filed 2026-11-12
+- re-evidence:
+  - 2026-11-18 · field · +0 · Community buyer questions repeatedly stack the same narrow constraints together (noise level, a budget band, and a compatibility requirement) rather than asking about one spec in isolation.
+  - 2026-11-24 · field · +0 · forum buyer questions cluster on a few recurring themes: hot-swap support as a near-default expectation, long-term firmware and replacement-part support, and matching a switch or layout to a stated u…
+  - 2026-12-03 · field · +0 · guides answering first-time buyer questions now treat hot-swappable sockets and open firmware remapping support as baseline expectations rather than selling points, reflecting a shift in what a recur…
+- promotion note: scoped to an ordinary guides-pillar MDX content format (no new route, no schema change) bundling 4-8 genuinely repeated reader questions per installment, each attested by ≥2 independent signals (field research, GH issue, or critique finding), riding the existing guides-pillar Rule 1 cadence rather than a new SLA. See `plan/17-recurring-reader-questions-column.md`.
+
 ### [promoted 2026-12-18 → spec 16] [score 6.0] Group-buy lifecycle status index
 - promoted: 2026-12-18, auto (expand pass 448, aged), veto #1119
 - kind: product
