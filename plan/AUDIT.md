@@ -2920,6 +2920,7 @@
 - window-start: 2026-11-24
 - score: 7
 - next: /ship-content → deep-dives pillar article
+- issue: #1130
 > Filed 2026-12-24 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
 
 ### [ ] [seo] [5.4] spring-ping-cause-and-fix frontmatter updatedAt is stale
