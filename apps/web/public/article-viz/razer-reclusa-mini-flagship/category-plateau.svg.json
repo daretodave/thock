@@ -1,0 +1,23 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-15T14:00:00.000Z",
+  "commit": "pending",
+  "kind": "inline-viz",
+  "article_slug": "razer-reclusa-mini-flagship",
+  "article_pillar": "news",
+  "section_anchor": "A category that stopped needing introductions",
+  "brief_summary": "Coral line chart plotting the Hall Effect/Rapid Trigger category's tracker score across its most recent eight-week spark, hovering in a narrow band between 90 and 95 near the top of the 0-100 scale, ending at 95 in the 2026-W51 snapshot. Visualizes the article's claim that the category has plateaued near its ceiling rather than behaving like a novelty still climbing.",
+  "target": "apps/web/public/article-viz/razer-reclusa-mini-flagship/category-plateau.svg",
+  "splash_color": { "name": "coral", "oklch": "oklch(0.68 0.165 28)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader"],
+  "data_sources": [
+    "data/trends/2026-W51.json: Hall Effect/Rapid Trigger row — score 95, direction flat, spark [95, 90, 93, 93, 92, 92, 94, 95]",
+    "apps/web/src/content/articles/razer-reclusa-mini-flagship.mdx: 'A category that stopped needing introductions' — 'it's one of the highest-scoring rows thock tracks, sitting at 95 on the most recent snapshot, near the top of the entire tracked field'"
+  ],
+  "outputs": ["apps/web/public/article-viz/razer-reclusa-mini-flagship/category-plateau.svg"],
+  "warnings": []
+}

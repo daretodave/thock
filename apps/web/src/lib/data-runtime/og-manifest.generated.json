@@ -1,12 +1,32 @@
 {
   "articles": [
     {
+      "slug": "wireless-latency-deep-dive",
+      "readTime": 10,
+      "frontmatter": {
+        "title": "Wireless keyboard latency, mechanism by mechanism",
+        "lede": "A wireless keyboard adds a radio hop a wired one never needs, and that hop gets blamed for almost all of its latency. The hop is real. It is rarely the biggest number in the budget.",
+        "pillar": "deep-dives",
+        "author": "thock"
+      }
+    },
+    {
       "slug": "spring-ping-cause-and-fix",
       "readTime": 6,
       "frontmatter": {
         "title": "Spring ping: what's actually ringing, and the smallest fix that works",
         "lede": "That thin metallic ring trailing a keystroke isn't the switch failing. It's a spring vibrating against plastic it was never quite sized for, and the fix is almost always smaller than builders reach for first.",
         "pillar": "ideas",
+        "author": "thock"
+      }
+    },
+    {
+      "slug": "razer-reclusa-mini-flagship",
+      "readTime": 5,
+      "frontmatter": {
+        "title": "Razer's Reclusa Mini 65% settles into a Hall-effect field that stopped being new",
+        "lede": "No new Razer keyboard news landed this week, and that's the whole story. The Reclusa Mini 65%, Razer's Hall-effect flagship since its October 2026 launch, is still on sale, still holding a brand score of 72 on thock's tracker — and still competing in a field where one more OEM shipping a magnetic-switch board isn't headline material anymore.",
+        "pillar": "news",
         "author": "thock"
       }
     },
@@ -1686,6 +1706,11 @@
       "slug": "rapid-trigger",
       "name": "Rapid Trigger",
       "category": "switch"
+    },
+    {
+      "slug": "razer",
+      "name": "Razer",
+      "category": "brand"
     },
     {
       "slug": "restock",
@@ -12494,5 +12519,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-24T16:32:32.174Z"
+  "generatedAt": "2026-12-25T10:07:38.627Z"
 }

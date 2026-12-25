@@ -79,8 +79,8 @@ describe('searchArticles', () => {
       // No article covers this product; MiniSearch's default OR-combine still
       // returns hits purely off a body-only mention of a short, generic term
       // ("one"), which reads as a confidently wrong "did you mean" suggestion.
-      const loose = searchArticles('razer huntsman v3')
-      const strong = searchArticles('razer huntsman v3', undefined, {
+      const loose = searchArticles('corsair k100')
+      const strong = searchArticles('corsair k100', undefined, {
         requireStrongMatch: true,
       })
       expect(loose.length).toBeGreaterThanOrEqual(1)

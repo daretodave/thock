@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three-panel horizontal timeline. Panel one, labelled early 2026, shows a full-size board icon labelled V3 Pro line, Razer's prior Hall-effect standard-bearer, full-size and TKL. Panel two, labelled October 2026 and highlighted in coral, shows a compact 65% board icon labelled Reclusa Mini 65%, hot-swap, tri-mode, third-party magnetic switches. Panel three, labelled December 2026, shows the same compact board icon in muted warm-grey labelled still on sale, no new launch this week, brand score 72.</title>
+
+  <!-- Bronze theme dot -->
+  <circle cx="1170" cy="30" r="6" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+
+  <text x="600" y="40" font-family="Newsreader, serif" font-style="italic" font-size="19" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.65">Razer's Hall-effect line, one flagship at a time</text>
+
+  <!-- Panel dividers -->
+  <line x1="410" y1="90" x2="410" y2="330" stroke-dasharray="5 5" opacity="0.20"/>
+  <line x1="800" y1="90" x2="800" y2="330" stroke-dasharray="5 5" opacity="0.20"/>
+
+  <!-- Panel 1: V3 Pro line, early 2026 -->
+  <text x="205" y="108" font-family="JetBrains Mono, monospace" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">EARLY 2026</text>
+  <rect x="115" y="130" width="180" height="56" rx="8" opacity="0.75"/>
+  <line x1="130" y1="150" x2="280" y2="150" opacity="0.5"/>
+  <line x1="130" y1="166" x2="280" y2="166" opacity="0.5"/>
+  <text x="205" y="212" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.8">V3 Pro line</text>
+  <text x="205" y="232" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.6">full-size and TKL</text>
+  <text x="205" y="250" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.6">prior HE standard-bearer</text>
+
+  <!-- Panel 2: Reclusa Mini 65%, October 2026 — the news hook, coral -->
+  <text x="600" y="108" font-family="JetBrains Mono, monospace" font-size="13" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.85">OCTOBER 2026</text>
+  <rect x="525" y="132" width="150" height="56" rx="8" stroke="oklch(0.68 0.165 28)" stroke-width="2.4" fill="oklch(0.68 0.165 28 / 0.10)"/>
+  <line x1="538" y1="150" x2="662" y2="150" stroke="oklch(0.68 0.165 28)" opacity="0.6"/>
+  <line x1="538" y1="166" x2="662" y2="166" stroke="oklch(0.68 0.165 28)" opacity="0.6"/>
+  <text x="600" y="212" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.95">Reclusa Mini 65%</text>
+  <text x="600" y="232" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.85">hot-swap, tri-mode</text>
+  <text x="600" y="250" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.85">3rd-party magnetic switches</text>
+
+  <!-- Panel 3: still on sale, December 2026 -->
+  <text x="995" y="108" font-family="JetBrains Mono, monospace" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">DECEMBER 2026</text>
+  <rect x="920" y="132" width="150" height="56" rx="8" opacity="0.5"/>
+  <line x1="933" y1="150" x2="1057" y2="150" opacity="0.4"/>
+  <line x1="933" y1="166" x2="1057" y2="166" opacity="0.4"/>
+  <text x="995" y="212" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.75">still on sale</text>
+  <text x="995" y="232" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.6">no new launch this week</text>
+  <text x="995" y="250" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.6">brand score 72, flat</text>
+
+  <!-- Arrow beneath all three panels -->
+  <line x1="100" y1="300" x2="1100" y2="300" stroke-width="2"/>
+  <path d="M 1088 292 L 1100 300 L 1088 308" stroke-width="2"/>
+
+  <text x="600" y="335" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.75">One downsize in layout, one step toward hot-swap openness, then a quiet two months</text>
+</svg>

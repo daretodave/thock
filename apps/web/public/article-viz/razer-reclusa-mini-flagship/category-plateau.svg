@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Coral line chart plotting the Hall Effect/Rapid Trigger category's tracker score across eight recent weeks: 95, 90, 93, 93, 92, 92, 94, 95, hovering in a narrow band near the top of the tracker's 0 to 100 scale rather than climbing or falling sharply.</title>
+
+  <text x="600" y="48" font-family="Newsreader, serif" font-size="18" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.85">Hall Effect / Rapid Trigger — category score, eight-week band</text>
+
+  <!-- Chart area: x 180-1150, y 100 (score 100) to 360 (score 0) -->
+  <line x1="180" y1="360" x2="1150" y2="360" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.35" stroke-width="1.5"/>
+  <line x1="180" y1="308" x2="1150" y2="308" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.10"/>
+  <line x1="180" y1="256" x2="1150" y2="256" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.10"/>
+  <line x1="180" y1="204" x2="1150" y2="204" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.10"/>
+  <line x1="180" y1="152" x2="1150" y2="152" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.10"/>
+  <line x1="180" y1="100" x2="1150" y2="100" stroke="oklch(0.78 0.005 90)" stroke-opacity="0.10"/>
+
+  <!-- Y-axis labels -->
+  <text x="168" y="364" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="end" opacity="0.40">0</text>
+  <text x="168" y="312" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="end" opacity="0.40">20</text>
+  <text x="168" y="260" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="end" opacity="0.40">40</text>
+  <text x="168" y="208" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="end" opacity="0.40">60</text>
+  <text x="168" y="156" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="end" opacity="0.40">80</text>
+  <text x="168" y="104" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="end" opacity="0.40">100</text>
+
+  <!-- Data points: scores 95,90,93,93,92,92,94,95 across x 220..1110, scale 2.6px/pt, y = 360 - score*2.6 -->
+  <!-- 95 -> 113; 90 -> 126; 93 -> 118.2; 93 -> 118.2; 92 -> 120.8; 92 -> 120.8; 94 -> 115.6; 95 -> 113 -->
+
+  <polygon
+    points="220,113 347,126 474,118 601,118 728,121 855,121 982,116 1110,113 1110,360 220,360"
+    fill="oklch(0.68 0.165 28 / 0.07)"
+    stroke="none"
+  />
+
+  <polyline
+    points="220,113 347,126 474,118 601,118 728,121 855,121 982,116 1110,113"
+    stroke="oklch(0.68 0.165 28)"
+    stroke-width="3"
+    stroke-opacity="0.9"
+    fill="none"
+  />
+
+  <circle cx="220" cy="113" r="5" fill="oklch(0.68 0.165 28 / 0.5)" stroke="oklch(0.68 0.165 28)" opacity="0.8"/>
+  <circle cx="347" cy="126" r="5" fill="oklch(0.78 0.005 90)" stroke="oklch(0.78 0.005 90)" opacity="0.5"/>
+  <circle cx="474" cy="118" r="5" fill="oklch(0.78 0.005 90)" stroke="oklch(0.78 0.005 90)" opacity="0.5"/>
+  <circle cx="601" cy="118" r="5" fill="oklch(0.78 0.005 90)" stroke="oklch(0.78 0.005 90)" opacity="0.5"/>
+  <circle cx="728" cy="121" r="5" fill="oklch(0.78 0.005 90)" stroke="oklch(0.78 0.005 90)" opacity="0.5"/>
+  <circle cx="855" cy="121" r="5" fill="oklch(0.78 0.005 90)" stroke="oklch(0.78 0.005 90)" opacity="0.5"/>
+  <circle cx="982" cy="116" r="5" fill="oklch(0.78 0.005 90)" stroke="oklch(0.78 0.005 90)" opacity="0.5"/>
+  <circle cx="1110" cy="113" r="8" fill="oklch(0.68 0.165 28)" stroke="oklch(0.68 0.165 28)" opacity="0.95"/>
+
+  <text x="220" y="100" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.6">95</text>
+  <text x="347" y="145" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">90</text>
+  <text x="1110" y="95" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="700" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.95">95</text>
+
+  <text x="220" y="385" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.5">8 wks ago</text>
+  <text x="1110" y="385" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle" opacity="0.9">2026-W51</text>
+
+  <text x="600" y="412" font-family="Newsreader, serif" font-size="14" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.55">a narrow band near the ceiling — not a novelty category's climb, a mainstream one's cruise</text>
+
+  <circle cx="1170" cy="36" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

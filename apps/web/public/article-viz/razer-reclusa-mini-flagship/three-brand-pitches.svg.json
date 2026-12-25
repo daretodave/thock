@@ -1,0 +1,24 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-15T14:00:00.000Z",
+  "commit": "pending",
+  "kind": "inline-viz",
+  "article_slug": "razer-reclusa-mini-flagship",
+  "article_pillar": "news",
+  "section_anchor": "Three brands, three different pitches on the same sensor",
+  "brief_summary": "Three coral-bordered cards naming Wooting (analog-purist pioneer, 60HE/80HE+), Keychron (enthusiast-prebuilt premium, Q16 HE 8K ceramic-TMR), and Razer (gaming-first ecosystem, Reclusa Mini 65%, hot-swap and tri-mode), the third card emphasized as the article's subject. Visualizes the article's claim that the three brands share sensing technology but differ in audience and positioning.",
+  "target": "apps/web/public/article-viz/razer-reclusa-mini-flagship/three-brand-pitches.svg",
+  "splash_color": { "name": "coral", "oklch": "oklch(0.68 0.165 28)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader"],
+  "data_sources": [
+    "apps/web/src/content/articles/razer-reclusa-mini-flagship.mdx: 'Three brands, three different pitches on the same sensor' — 'Wooting still owns the analog-purist lane: the 60HE and the 80HE+ ... Keychron has pushed the category into prebuilt-premium territory, with ... the ceramic-housed, TMR-based Q16 HE 8K ... Razer's pitch with the Reclusa Mini 65% is ... a gaming-first ecosystem play'",
+    "apps/web/src/content/articles/keychron-q16-he-8k-ceramic-tmr.mdx: launch details for the ceramic-TMR Q16 HE 8K",
+    "apps/web/src/content/articles/wooting-80he-plus-shipping-update.mdx: 60HE/80HE+ as Wooting's reviewer reference boards"
+  ],
+  "outputs": ["apps/web/public/article-viz/razer-reclusa-mini-flagship/three-brand-pitches.svg"],
+  "warnings": []
+}

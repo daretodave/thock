@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>thock hero, Razer Reclusa Mini 65% Hall-effect flagship. A bold, sharply chamfered 65% keyboard silhouette rendered larger than two faint generic competitor silhouettes tucked in the background upper-left and lower-right, a coral racing-stripe accent along the top bezel, and a small coral angular badge mark at the top-center bezel standing in for the brand glyph, with a coral crosshair reticle accent floating in the right margin</title>
+
+  <!-- Coral wash, broad, behind the flagship case — the "standout in a crowded field" focal region -->
+  <ellipse cx="645" cy="400" rx="430" ry="240" fill="oklch(0.68 0.165 28 / 0.07)" stroke="none"/>
+  <!-- Tighter coral wash behind the top-bezel badge, the brand-mark focal point -->
+  <ellipse cx="645" cy="288" rx="150" ry="70" fill="oklch(0.68 0.165 28 / 0.14)" stroke="none"/>
+
+  <!-- ============================================================
+       BACKGROUND COMPETITOR SILHOUETTES — deliberately generic,
+       smaller, soft-rounded (no chamfer), low opacity, thin stroke.
+       Stand in for the already-crowded HE/rapid-trigger field
+       (Wooting, Keychron et al already covered elsewhere on site)
+       without depicting any specific product.
+       ============================================================ -->
+  <g opacity="0.85">
+    <rect x="120" y="175" width="260" height="150" rx="10" stroke-width="1.3" stroke-opacity="0.35"/>
+    <rect x="140" y="205" width="220" height="18" rx="3" stroke-width="1.1" stroke-opacity="0.2"/>
+    <rect x="140" y="235" width="220" height="18" rx="3" stroke-width="1.1" stroke-opacity="0.18"/>
+    <rect x="140" y="265" width="220" height="18" rx="3" stroke-width="1.1" stroke-opacity="0.15"/>
+  </g>
+  <g opacity="0.85">
+    <rect x="860" y="560" width="260" height="130" rx="8" stroke-width="1.3" stroke-opacity="0.32"/>
+    <rect x="880" y="585" width="220" height="16" rx="3" stroke-width="1.1" stroke-opacity="0.18"/>
+    <rect x="880" y="608" width="220" height="16" rx="3" stroke-width="1.1" stroke-opacity="0.16"/>
+    <rect x="880" y="631" width="220" height="16" rx="3" stroke-width="1.1" stroke-opacity="0.13"/>
+  </g>
+  <rect x="980" y="150" width="160" height="90" rx="6" stroke-width="1.1" stroke-opacity="0.22"/>
+
+  <!-- ============================================================
+       RECLUSA MINI 65% — the flagship. Bold stroke, sharp 45-degree
+       angular chamfers (not the soft double-line gasket chamfer used
+       for the enthusiast-build family elsewhere on site), rendered
+       larger and in front of the background silhouettes above.
+       ============================================================ -->
+  <g>
+    <path d="
+      M 328 250
+      L 952 250
+      L 980 278
+      L 980 532
+      L 952 560
+      L 328 560
+      L 300 532
+      L 300 278
+      Z" stroke-width="2.6"/>
+    <path d="
+      M 328 264
+      L 952 264
+      L 966 278
+      L 966 532
+      L 952 546
+      L 328 546
+      L 314 532
+      L 314 278
+      Z" stroke-opacity="0.5"/>
+    <line x1="328" y1="552" x2="952" y2="552" stroke-opacity="0.4"/>
+    <line x1="328" y1="558" x2="952" y2="558" stroke-opacity="0.3"/>
+  </g>
+
+  <!-- Coral top-bezel racing stripe — the gaming-flagship accent cue -->
+  <line x1="342" y1="278" x2="938" y2="278" stroke="oklch(0.68 0.165 28)" stroke-width="4" stroke-opacity="0.85"/>
+
+  <!-- ============================================================
+       TOP-CENTER BEZEL BADGE — an abstract angular glyph standing
+       in for a brand mark, not a literal logo. A coral diamond
+       frame with an angular stroke mark inside (a stylized, geometric
+       nod to "R" — two straight legs meeting at a hard corner plus
+       a diagonal kick, never rendered as actual letterform).
+       ============================================================ -->
+  <path d="M 645 274 L 661 290 L 645 306 L 629 290 Z" fill="oklch(0.68 0.165 28 / 0.18)" stroke="oklch(0.68 0.165 28)" stroke-width="2"/>
+  <path d="M 639 299 L 639 281 L 651 281" stroke="oklch(0.68 0.165 28)" stroke-width="2.2" fill="none"/>
+  <path d="M 639 291 L 653 299" stroke="oklch(0.68 0.165 28)" stroke-width="2.2" fill="none"/>
+
+  <!-- ============================================================
+       KEY GRID — abstract, no legends. 65% layout: four alpha rows
+       plus a combined mod/space bottom row, a narrow nav/arrow
+       cluster set apart to the right with a gap row above the
+       arrows, matching the family's layout-silhouette convention.
+       ============================================================ -->
+  <g opacity="0.85">
+    <rect x="344" y="300" width="32" height="28" rx="3"/>
+    <rect x="380" y="300" width="32" height="28" rx="3"/>
+    <rect x="416" y="300" width="32" height="28" rx="3"/>
+    <rect x="452" y="300" width="32" height="28" rx="3"/>
+    <rect x="488" y="300" width="32" height="28" rx="3"/>
+    <rect x="524" y="300" width="32" height="28" rx="3"/>
+    <rect x="560" y="300" width="32" height="28" rx="3"/>
+    <rect x="596" y="300" width="32" height="28" rx="3"/>
+    <rect x="632" y="300" width="32" height="28" rx="3"/>
+    <rect x="668" y="300" width="32" height="28" rx="3"/>
+    <rect x="704" y="300" width="32" height="28" rx="3"/>
+    <rect x="740" y="300" width="32" height="28" rx="3"/>
+    <rect x="776" y="300" width="32" height="28" rx="3"/>
+  </g>
+  <g opacity="0.85">
+    <rect x="344" y="336" width="32" height="28" rx="3"/>
+    <rect x="380" y="336" width="32" height="28" rx="3"/>
+    <rect x="416" y="336" width="32" height="28" rx="3"/>
+    <rect x="452" y="336" width="32" height="28" rx="3"/>
+    <rect x="488" y="336" width="32" height="28" rx="3"/>
+    <rect x="524" y="336" width="32" height="28" rx="3"/>
+    <rect x="560" y="336" width="32" height="28" rx="3"/>
+    <rect x="596" y="336" width="32" height="28" rx="3"/>
+    <rect x="632" y="336" width="32" height="28" rx="3"/>
+    <rect x="668" y="336" width="32" height="28" rx="3"/>
+    <rect x="704" y="336" width="32" height="28" rx="3"/>
+    <rect x="740" y="336" width="32" height="28" rx="3"/>
+    <rect x="776" y="336" width="32" height="28" rx="3"/>
+  </g>
+  <g opacity="0.85">
+    <rect x="344" y="372" width="32" height="28" rx="3"/>
+    <rect x="380" y="372" width="32" height="28" rx="3"/>
+    <rect x="416" y="372" width="32" height="28" rx="3"/>
+    <rect x="452" y="372" width="32" height="28" rx="3"/>
+    <rect x="488" y="372" width="32" height="28" rx="3"/>
+    <rect x="524" y="372" width="32" height="28" rx="3"/>
+    <rect x="560" y="372" width="32" height="28" rx="3"/>
+    <rect x="596" y="372" width="32" height="28" rx="3"/>
+    <rect x="632" y="372" width="32" height="28" rx="3"/>
+    <rect x="668" y="372" width="32" height="28" rx="3"/>
+    <rect x="704" y="372" width="32" height="28" rx="3"/>
+    <rect x="740" y="372" width="32" height="28" rx="3"/>
+    <rect x="776" y="372" width="32" height="28" rx="3"/>
+  </g>
+  <g opacity="0.85">
+    <rect x="344" y="408" width="32" height="28" rx="3"/>
+    <rect x="380" y="408" width="32" height="28" rx="3"/>
+    <rect x="416" y="408" width="32" height="28" rx="3"/>
+    <rect x="452" y="408" width="32" height="28" rx="3"/>
+    <rect x="488" y="408" width="32" height="28" rx="3"/>
+    <rect x="524" y="408" width="32" height="28" rx="3"/>
+    <rect x="560" y="408" width="32" height="28" rx="3"/>
+    <rect x="596" y="408" width="32" height="28" rx="3"/>
+    <rect x="632" y="408" width="32" height="28" rx="3"/>
+    <rect x="668" y="408" width="32" height="28" rx="3"/>
+    <rect x="704" y="408" width="32" height="28" rx="3"/>
+    <rect x="740" y="408" width="32" height="28" rx="3"/>
+    <rect x="776" y="408" width="32" height="28" rx="3"/>
+  </g>
+  <!-- Bottom row — mods flanking a wide spacebar -->
+  <g opacity="0.85">
+    <rect x="344" y="444" width="32" height="28" rx="3"/>
+    <rect x="380" y="444" width="32" height="28" rx="3"/>
+    <rect x="416" y="444" width="32" height="28" rx="3"/>
+    <rect x="452" y="444" width="256" height="28" rx="3"/>
+    <rect x="712" y="444" width="32" height="28" rx="3"/>
+    <rect x="748" y="444" width="32" height="28" rx="3"/>
+    <rect x="784" y="444" width="32" height="28" rx="3"/>
+  </g>
+
+  <!-- Nav / arrow cluster — set apart with a gap, compact 65%-style column -->
+  <g opacity="0.85">
+    <rect x="850" y="300" width="32" height="28" rx="3"/>
+    <rect x="886" y="300" width="32" height="28" rx="3"/>
+    <rect x="850" y="336" width="32" height="28" rx="3"/>
+    <rect x="886" y="336" width="32" height="28" rx="3"/>
+    <rect x="886" y="408" width="32" height="28" rx="3"/>
+    <rect x="850" y="444" width="32" height="28" rx="3"/>
+    <rect x="886" y="444" width="32" height="28" rx="3"/>
+    <rect x="922" y="444" width="32" height="28" rx="3"/>
+  </g>
+
+  <!-- ============================================================
+       CROSSHAIR RETICLE — secondary gaming-precision accent,
+       floating in the right margin, away from the case.
+       ============================================================ -->
+  <g stroke="oklch(0.68 0.165 28)">
+    <circle cx="1080" cy="420" r="22" stroke-width="1.4" stroke-opacity="0.35" fill="none"/>
+    <line x1="1080" y1="388" x2="1080" y2="402" stroke-width="1.4" stroke-opacity="0.45"/>
+    <line x1="1080" y1="438" x2="1080" y2="452" stroke-width="1.4" stroke-opacity="0.45"/>
+    <line x1="1048" y1="420" x2="1062" y2="420" stroke-width="1.4" stroke-opacity="0.45"/>
+    <line x1="1098" y1="420" x2="1112" y2="420" stroke-width="1.4" stroke-opacity="0.45"/>
+    <circle cx="1080" cy="420" r="3" fill="oklch(0.68 0.165 28)" stroke="none"/>
+  </g>
+
+  <!-- Bronze theme dot — family ornamental anchor, upper-right margin -->
+  <circle cx="1148" cy="62" r="7" fill="oklch(0.80 0.135 75)" opacity="0.9"/>
+</svg>

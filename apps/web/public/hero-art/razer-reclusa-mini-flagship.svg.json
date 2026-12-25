@@ -1,0 +1,33 @@
+{
+  "generated_by": "brander",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-25T00:00:00Z",
+  "commit": "f8ef4b372b80ed4cd5fb2246c93bad997a9bd1cb",
+  "kind": "hero-art",
+  "article_slug": "razer-reclusa-mini-flagship",
+  "article_pillar": "news",
+  "brief_summary": "Hero art for the news/vendor pillar piece on Razer's Reclusa Mini 65% Hall-effect keyboard, positioned as the brand's HE flagship in a now-crowded HE/rapid-trigger category (Wooting, Keychron already covered elsewhere on site). A bold, sharply angular-chamfered 65% keyboard-layout silhouette (larger, 2.6px outline) sits in front of two smaller, soft-rounded, low-opacity generic competitor silhouettes in the upper-left and lower-right background, visually staging 'flagship standing out among a crowded field' without depicting any specific rival product. A coral racing-stripe accent runs along the top bezel and a small coral diamond badge with an abstract angular mark (two straight legs plus a diagonal kick, evoking but never rendering a literal R letterform or logo) sits at top-center bezel. A coral crosshair reticle floats in the right margin as a secondary gaming-precision accent.",
+  "target": "apps/web/public/hero-art/razer-reclusa-mini-flagship.svg",
+  "source": "plan/bearings.md § Article hero art — colorful keyboard SVGs (locked 2026-05-09), news/vendor piece → layout silhouette or vendor glyph motif directive",
+  "template": "directive: simple line drawing + single splash of color illustrative of subject; angular/aggressive chamfer language distinct from the softer symmetric gasket-mount chamfer used for the enthusiast-build family elsewhere on site (e.g. keychron-q16-he-8k-ceramic-tmr, wooting-80he-plus-shipping-update)",
+  "size": [1200, 750],
+  "subject": "Bold 65%-layout keyboard silhouette (four alpha rows, a mod/space bottom row, and a set-apart nav/arrow cluster) with sharp 45-degree corner chamfers and a 2.6px outline, rendered larger than two smaller, soft-rounded, low-opacity generic competitor silhouettes tucked in the background upper-left and lower-right. A coral top-bezel racing stripe and a top-center coral diamond badge containing an abstract angular glyph (not a literal letterform or logo) stand in for the brand's visual identity. A coral crosshair reticle floats in the right margin as a secondary precision/gaming accent.",
+  "splash_color": {
+    "name": "coral",
+    "oklch": "oklch(0.68 0.165 28)"
+  },
+  "accent_color": {
+    "name": "warm-bronze (theme accent)",
+    "oklch": "oklch(0.80 0.135 75)"
+  },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "2fc8f9a4d018f5163f5c24cfec035ccd29f23cef214f6caa36c77ab69985c15b",
+  "fonts": [],
+  "outputs": [
+    "apps/web/public/hero-art/razer-reclusa-mini-flagship.svg"
+  ],
+  "warnings": [
+    "No local Playwright/resvg preview render was available in this session to visually QA the composition; geometry was hand-verified (chamfer coordinates, key-grid/nav alignment, badge/crosshair placement) and the file was checked for XML well-formedness (and scanned/fixed for stray '--' runs inside comments, replaced with em dashes) before delivery, per the svg-validity.test.ts regression guard.",
+    "Splash color chosen as coral (matching the Wooting/Keychron competitor pieces already on site) rather than terracotta — intentional, since the brief's own framing ('flagship in a crowded field already covered by Wooting, Keychron') reads more strongly when the flagship shares the family's coral news-accent with the rivals it's being contrasted against."
+  ]
+}

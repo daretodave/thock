@@ -101,6 +101,7 @@
     { "slug": "stem-geometry", "name": "Stem geometry", "category": "switch" },
     { "slug": "restock", "name": "Restock", "category": "misc" },
     { "slug": "rgb", "name": "RGB", "category": "misc" },
-    { "slug": "backlit", "name": "Backlit", "category": "misc" }
+    { "slug": "backlit", "name": "Backlit", "category": "misc" },
+    { "slug": "razer", "name": "Razer", "category": "brand" }
   ]
 }

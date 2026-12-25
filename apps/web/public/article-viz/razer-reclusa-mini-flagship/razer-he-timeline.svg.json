@@ -1,0 +1,24 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-15T14:00:00.000Z",
+  "commit": "pending",
+  "kind": "inline-viz",
+  "article_slug": "razer-reclusa-mini-flagship",
+  "article_pillar": "news",
+  "section_anchor": "What launched in October",
+  "brief_summary": "Three-panel horizontal timeline showing Razer's Hall-effect product sequence: the V3 Pro line (full-size and TKL, early 2026, Razer's prior HE standard-bearer), the Reclusa Mini 65% (October 2026 launch, hot-swap, tri-mode, third-party magnetic switch support), and the current December 2026 state (still on sale, no new launch this week, brand score 72). Highlighted panel (coral) is the October launch, the article's subject.",
+  "target": "apps/web/public/article-viz/razer-reclusa-mini-flagship/razer-he-timeline.svg",
+  "splash_color": { "name": "coral", "oklch": "oklch(0.68 0.165 28)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader", "JetBrains Mono"],
+  "data_sources": [
+    "data/trends/2026-W51.json: Razer brand row — 'No new Razer keyboard news this week; the Reclusa Mini 65% (launched in October) remains available and continues as the brand's HE flagship in a now-crowded field.' score 72, direction flat, spark [60, 70, 72]",
+    "apps/web/src/content/articles/razer-reclusa-mini-flagship.mdx: 'What launched in October' — 'The Reclusa Mini 65% is Razer's first dedicated 65% board built around Hall-effect sensing, and it replaced the brand's prior magnetic-switch standard-bearer, the V3 Pro line'",
+    "apps/web/src/content/articles/hall-effect-mainstream.mdx: 'Who's driving it — and who's not' — 'Razer carries the gaming-peripheral tier through the V3 Pro line'"
+  ],
+  "outputs": ["apps/web/public/article-viz/razer-reclusa-mini-flagship/razer-he-timeline.svg"],
+  "warnings": []
+}
