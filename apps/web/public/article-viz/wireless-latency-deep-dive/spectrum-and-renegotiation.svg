@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two side-by-side panels. Left panel, crowded 2.4GHz spectrum, shows a row of evenly spaced coral ticks representing a dongle's polling schedule, interrupted by a warm-red collision marker where a Wi-Fi interferer overlaps the band, followed by a wider warm-red bracketed gap labeled retransmission adds a full round trip. Right panel, Bluetooth connection-interval renegotiation, shows a row of evenly spaced coral ticks at a steady interval, interrupted by a warm-red bracketed gap labeled renegotiation window, reports queue, after which ticks resume at a new interval.</title>
+
+  <!-- Divider -->
+  <line x1="600" y1="80" x2="600" y2="440" stroke-opacity="0.25"/>
+
+  <!-- Panel A: crowded spectrum -->
+  <text x="330" y="60" font-family="Newsreader, serif" font-style="italic" font-size="21" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">Crowded 2.4GHz spectrum</text>
+  <line x1="90" y1="220" x2="530" y2="220" stroke-opacity="0.45"/>
+
+  <circle cx="130" cy="220" r="5" fill="oklch(0.68 0.165 28 / 0.4)" stroke="oklch(0.68 0.165 28)"/>
+  <circle cx="190" cy="220" r="5" fill="oklch(0.68 0.165 28 / 0.4)" stroke="oklch(0.68 0.165 28)"/>
+  <circle cx="250" cy="220" r="5" fill="oklch(0.68 0.165 28 / 0.4)" stroke="oklch(0.68 0.165 28)"/>
+  <circle cx="310" cy="220" r="5" fill="oklch(0.68 0.165 28 / 0.4)" stroke="oklch(0.68 0.165 28)"/>
+
+  <path d="M 350 205 L 365 220 L 350 235 L 335 220 Z" fill="oklch(0.62 0.13 25 / 0.35)" stroke="oklch(0.62 0.13 25)"/>
+  <text x="350" y="185" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.62 0.13 25)" stroke="none" text-anchor="middle">Wi&#8209;Fi collision</text>
+
+  <line x1="365" y1="250" x2="470" y2="250" stroke="oklch(0.62 0.13 25)" stroke-opacity="0.8"/>
+  <line x1="365" y1="240" x2="365" y2="258" stroke="oklch(0.62 0.13 25)" stroke-opacity="0.8"/>
+  <line x1="470" y1="240" x2="470" y2="258" stroke="oklch(0.62 0.13 25)" stroke-opacity="0.8"/>
+  <text x="417" y="278" font-family="JetBrains Mono, monospace" font-size="12" fill="oklch(0.62 0.13 25)" stroke="none" text-anchor="middle">retransmission adds a</text>
+  <text x="417" y="294" font-family="JetBrains Mono, monospace" font-size="12" fill="oklch(0.62 0.13 25)" stroke="none" text-anchor="middle">full round trip</text>
+
+  <circle cx="500" cy="220" r="5" fill="oklch(0.68 0.165 28 / 0.4)" stroke="oklch(0.68 0.165 28)"/>
+
+  <!-- Panel B: BLE renegotiation -->
+  <text x="870" y="60" font-family="Newsreader, serif" font-style="italic" font-size="21" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">Bluetooth connection-interval renegotiation</text>
+  <line x1="670" y1="220" x2="1110" y2="220" stroke-opacity="0.45"/>
+
+  <circle cx="700" cy="220" r="5" fill="oklch(0.68 0.165 28 / 0.4)" stroke="oklch(0.68 0.165 28)"/>
+  <circle cx="750" cy="220" r="5" fill="oklch(0.68 0.165 28 / 0.4)" stroke="oklch(0.68 0.165 28)"/>
+  <circle cx="800" cy="220" r="5" fill="oklch(0.68 0.165 28 / 0.4)" stroke="oklch(0.68 0.165 28)"/>
+
+  <line x1="820" y1="250" x2="950" y2="250" stroke="oklch(0.62 0.13 25)" stroke-opacity="0.8"/>
+  <line x1="820" y1="240" x2="820" y2="258" stroke="oklch(0.62 0.13 25)" stroke-opacity="0.8"/>
+  <line x1="950" y1="240" x2="950" y2="258" stroke="oklch(0.62 0.13 25)" stroke-opacity="0.8"/>
+  <text x="885" y="278" font-family="JetBrains Mono, monospace" font-size="12" fill="oklch(0.62 0.13 25)" stroke="none" text-anchor="middle">renegotiation window &#8212;</text>
+  <text x="885" y="294" font-family="JetBrains Mono, monospace" font-size="12" fill="oklch(0.62 0.13 25)" stroke="none" text-anchor="middle">reports queue</text>
+
+  <circle cx="980" cy="220" r="5" fill="oklch(0.68 0.165 28 / 0.4)" stroke="oklch(0.68 0.165 28)"/>
+  <circle cx="1045" cy="220" r="5" fill="oklch(0.68 0.165 28 / 0.4)" stroke="oklch(0.68 0.165 28)"/>
+  <text x="1012" y="200" font-family="IBM Plex Sans, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.75">new interval</text>
+
+  <!-- Brass theme dot -->
+  <circle cx="1170" cy="42" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

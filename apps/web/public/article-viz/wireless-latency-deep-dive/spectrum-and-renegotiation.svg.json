@@ -1,0 +1,23 @@
+{
+  "generated_by": "content-curator-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-21T14:00:00.000Z",
+  "commit": "6b4c458a",
+  "kind": "inline-viz",
+  "article_slug": "wireless-latency-deep-dive",
+  "article_pillar": "deep-dives",
+  "section_anchor": "where-the-stack-still-loses",
+  "brief_summary": "Two side-by-side failure-mode panels: crowded 2.4GHz spectrum showing a dongle's steady polling ticks interrupted by a Wi-Fi collision and the retransmission it forces, and Bluetooth connection-interval renegotiation showing steady ticks interrupted by a renegotiation window where reports queue before resuming at a new interval.",
+  "target": "apps/web/public/article-viz/wireless-latency-deep-dive/spectrum-and-renegotiation.svg",
+  "splash_color": { "name": "coral", "oklch": "oklch(0.68 0.165 28)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader", "JetBrains Mono"],
+  "data_sources": [
+    "wireless-latency-deep-dive.mdx § 'Where the stack still loses' — 'A collision means a dropped or corrupted packet, which means a retransmission ... a retransmission doesn't just add the one missed interval, it adds a full extra round trip on top of it'",
+    "wireless-latency-deep-dive.mdx § 'Where the stack still loses' — 'the host or peripheral can request a new connection interval mid-session ... During that renegotiation window, reports queue rather than flowing on the prior schedule, producing a brief, perceptible stutter'"
+  ],
+  "outputs": ["apps/web/public/article-viz/wireless-latency-deep-dive/spectrum-and-renegotiation.svg"],
+  "warnings": []
+}

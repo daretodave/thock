@@ -1,0 +1,24 @@
+{
+  "generated_by": "content-curator-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-21T14:00:00.000Z",
+  "commit": "6b4c458a",
+  "kind": "inline-viz",
+  "article_slug": "wireless-latency-deep-dive",
+  "article_pillar": "deep-dives",
+  "section_anchor": "two-radios-two-different-handshakes",
+  "brief_summary": "Three vertical bar stacks (wired, 2.4GHz dongle, Bluetooth LE) sharing an identical firmware-side base segment (debounce plus matrix scan), with a coral radio-hop segment stacked on top that grows from negligible on wired, to a short ~1-5ms segment on the 2.4GHz dongle, to a much taller ~7.5-50ms segment on Bluetooth LE.",
+  "target": "apps/web/public/article-viz/wireless-latency-deep-dive/latency-budget-stack.svg",
+  "splash_color": { "name": "coral", "oklch": "oklch(0.68 0.165 28)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader", "JetBrains Mono"],
+  "data_sources": [
+    "wireless-latency-deep-dive.mdx § 'Two radios, two different handshakes' — 'RTINGS's keyboard latency testing finds well-implemented 2.4GHz dongles landing close behind wired boards, commonly in the same single-digit-millisecond range'",
+    "wireless-latency-deep-dive.mdx § 'Two radios, two different handshakes' — 'A standard BLE connection interval is bounded between 7.5ms and 4 seconds, and the HID-over-GATT profile most keyboards implement further narrows that to a practical range of roughly 7.5ms to 50ms'",
+    "wireless-latency-deep-dive.mdx § 'What firmware does with the signal before the radio ever sees it' — 'the default debounce window (DEBOUNCE) is 5ms regardless of which algorithm runs'"
+  ],
+  "outputs": ["apps/web/public/article-viz/wireless-latency-deep-dive/latency-budget-stack.svg"],
+  "warnings": []
+}

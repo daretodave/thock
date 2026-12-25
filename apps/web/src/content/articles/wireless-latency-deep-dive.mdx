@@ -1,0 +1,84 @@
+---
+slug: wireless-latency-deep-dive
+title: "Wireless keyboard latency, mechanism by mechanism"
+description: "Polling interval, radio handshake, and debounce algorithm — the three layers that decide how long a keypress takes to reach the host, wired or not."
+lede: "A wireless keyboard adds a radio hop a wired one never needs, and that hop gets blamed for almost all of its latency. The hop is real. It is rarely the biggest number in the budget."
+author: thock
+pillar: deep-dives
+tags: [deep-dive, firmware, wireless]
+publishedAt: '2026-12-21T14:00:00.000Z'
+updatedAt: '2026-12-21T14:00:00.000Z'
+heroImage: /hero-art/wireless-latency-deep-dive.svg
+heroImageAlt: "A warm-grey stroke diagram of a keyboard silhouette sending a signal toward a host icon along three parallel paths — a short solid line for a wired connection, a short dashed arc through a small dongle shape for a 2.4GHz link, and a longer dashed arc direct to the host for Bluetooth — with repeating tick marks along each path representing polling intervals, and a coral splash marking the Bluetooth path's wider tick spacing against the other two."
+featured: false
+popularityScore: 0
+guideSection: null
+mentionedParts: []
+---
+
+A wireless keyboard adds a hop a wired one never needs: switch, firmware, radio, host, instead of switch, firmware, host. That hop is real and measurable. It is also, on a well-built board, rarely the largest number in the latency budget — and when a wireless board does lose to a wired one, the cause is usually not the hop itself but one of two specific mechanisms sitting on either side of it: how the radio negotiates its own timing, and what the firmware does with a signal before it ever reaches that radio.
+
+## The floor polling rate sets
+
+Every USB human-interface device, wired or not, reports its state to the host at a fixed interval rather than the instant something changes. That interval is the polling rate, expressed as a frequency, with the number everyone quotes — 1000Hz — meaning a report every 1ms. <Source href="https://deskthority.net/wiki/Polling_rate">Deskthority's polling-rate reference</Source> notes that 1ms is the shortest interval a standard USB interrupt transfer can express; a board claiming anything faster is describing something other than the USB report itself. Older boards and many stock OS defaults sit at 125Hz, an 8ms interval, which was fine for typing and noticeably slower for anything latency-sensitive.
+
+The mechanism that matters here is simple and often skipped past: a key event doesn't travel to the host the instant it happens. It waits in a buffer until the next scheduled poll. At 1000Hz that wait averages half a millisecond and tops out at one; at 125Hz it averages 4ms and tops out at 8. Polling interval sets a hard ceiling on how fast any report can possibly arrive, independent of how the bits get there — a wired cable, a 2.4GHz dongle, and a Bluetooth radio all have a polling or reporting interval, and all three are bound by the same arithmetic. The interesting question, and the one that actually separates wireless connection types, is what interval each one can sustain in practice.
+
+## Two radios, two different handshakes
+
+"Wireless" on a spec sheet covers two genuinely different radio architectures, and the gap between them is not about signal strength or build quality. It's about who owns the protocol.
+
+A 2.4GHz keyboard dongle is a dedicated receiver running a protocol the board's own manufacturer wrote, talking only to that one board. Because it never touches the host operating system's Bluetooth stack — no pairing negotiation, no shared radio time-sliced across every other Bluetooth accessory on the machine — it can poll on a tight, fixed, proprietary schedule that looks a lot like a wired connection from the firmware's point of view. <Source href="https://www.rtings.com/keyboard/tests/latency">RTINGS's keyboard latency testing</Source> finds well-implemented 2.4GHz dongles landing close behind wired boards, commonly in the same single-digit-millisecond range, precisely because the receiver is built to answer only one question — what did this one board's matrix report — on a schedule its own firmware controls end to end.
+
+Bluetooth Low Energy answers a different question: how does a battery-powered accessory talk to a shared radio that's also managing a phone call, a pair of earbuds, and a mouse, without draining its battery in an afternoon. The two sides of a BLE link negotiate a connection interval — how often the peripheral and host radio actually check in with each other — rather than running a fixed receiver schedule. That interval has a spec-defined floor. A standard BLE connection interval is bounded between 7.5ms and 4 seconds, and the HID-over-GATT profile most keyboards implement further narrows that to a practical range of roughly 7.5ms to 50ms. The Bluetooth Core Specification's 6.2 revision introduces shorter connection intervals down to 375 microseconds, but <Source href="https://www.bluetooth.com/blog/how-bluetooth-shorter-connection-intervals-will-impact-the-next-generation-of-wireless-innovations/">Bluetooth SIG's own explanation of the change</Source> notes that a new connection always starts in the older 7.5ms-or-higher range before the two sides can negotiate anything shorter, and that negotiation depends on both the host's and the peripheral's radio chips supporting the newer timing — a dependency most shipped keyboard hardware does not carry yet. The honest state of BLE keyboards is still bound by that 7.5ms floor as the fastest realistic connection interval, with most boards running well above it to save battery.
+
+That's the real split: a 2.4GHz dongle polls on its own schedule because it owns the whole stack from receiver to firmware. A Bluetooth keyboard checks in on a schedule it negotiated with a radio it's sharing, and the floor on that schedule is roughly an order of magnitude slower than a dongle's typical interval.
+
+<InlineViz
+  src="/article-viz/wireless-latency-deep-dive/latency-budget-stack.svg"
+  alt="Three vertical bar stacks labeled wired, 2.4GHz dongle, and Bluetooth LE. Each stack has an identical warm-grey base segment labeled debounce plus matrix scan, roughly 0 to 5 milliseconds. On top, a coral segment labeled radio hop: near zero for wired, a short coral segment labeled roughly 1 to 5 milliseconds for the 2.4GHz dongle, and a much taller coral segment labeled roughly 7.5 to 50 milliseconds for Bluetooth LE."
+  caption="Same firmware floor under all three. The radio segment is where the budgets actually diverge."
+  accent="coral"
+/>
+
+## What firmware does with the signal before the radio ever sees it
+
+The radio hop isn't the only place latency gets added or avoided — the firmware debounce step sitting between the switch and the report does its own work, on every connection type, wired included. A mechanical switch's contacts don't close cleanly; they bounce for a short window before settling, and a controller needs to decide how long to wait before trusting a state change as real rather than bounce noise.
+
+QMK's own documentation on the subject lays out the two competing strategies plainly. A defer algorithm, the framework's own default (<Mono>sym_defer_g</Mono>), waits for a quiet period with no further changes before reporting anything — noise-resistant, but every keypress sits in that wait by definition. An eager algorithm (<Mono>sym_eager_pk</Mono>), run per key instead of across the whole board, does the opposite: it reports the very first state change immediately, then ignores further input from that same key for the configured debounce window, trading some noise resistance for a report that goes out as soon as the first signal arrives. Per <Source href="https://docs.qmk.fm/feature_debounce_type">QMK's debounce documentation</Source>, the default debounce window (<Mono>DEBOUNCE</Mono>) is 5ms regardless of which algorithm runs — a defer algorithm spends that whole 5ms before the host ever learns anything happened; an eager algorithm spends none of it on the report that matters, only on suppressing the bounce that follows.
+
+<InlineViz
+  src="/article-viz/wireless-latency-deep-dive/debounce-eager-vs-defer.svg"
+  alt="Two horizontal timelines. Top timeline, labeled defer, sym underscore defer underscore g, default: a dashed event marker at time zero, a bracket spanning five milliseconds labeled quiet window, then a solid coral marker at the end of the bracket labeled reported. Bottom timeline, labeled eager, sym underscore eager underscore pk: a solid coral marker at time zero labeled reported immediately, then a bracket spanning five milliseconds labeled further changes on this key ignored."
+  caption="Same five-millisecond window, spent in opposite places — before the report, or after it."
+  accent="coral"
+/>
+
+This matters for wireless specifically because the debounce window and the radio's polling or connection interval stack rather than overlap. A defer algorithm's 5ms sits in front of whatever the radio adds; an eager algorithm's cost is paid after the report already shipped, which is why most latency-tuned boards — wired or wireless — default to an eager, per-key debounce scheme rather than the global defer default, and why the debounce choice matters more, not less, once a slower radio interval is already in the budget.
+
+## Why a wireless board can still match a wired one
+
+Stack the numbers and the practical result holds up: a 2.4GHz dongle running a low-latency eager debounce scheme adds perhaps a millisecond or two of radio overhead on top of a firmware budget that was already going to include a few milliseconds of debounce and matrix-scan time on a wired board. Total input latency on a well-implemented 2.4GHz board commonly lands within a millisecond or two of its wired counterpart — a gap that sits far below the roughly 150–250ms window most people need to consciously register a delay, and well below the single-digit-millisecond thresholds where even trained competitive players start to notice anything at all.
+
+The mechanism explanation is the same point made structurally: once a connection type's radio hop is small relative to the firmware's own debounce-and-scan floor, the radio stops being the bottleneck and the firmware becomes the limiting factor again — the same firmware question a wired board answers. A 2.4GHz dongle built to behave like a fast, dedicated peripheral bus genuinely can get there. That's the entire reason the category exists rather than every gaming-oriented wireless board simply shipping Bluetooth.
+
+## Where the stack still loses
+
+Two mechanisms break that parity, and both are structural rather than a quality-control problem any one vendor can simply engineer away.
+
+The first is spectrum crowding. 2.4GHz is an unlicensed band shared by Wi-Fi, Bluetooth, USB 3.0 port noise, and every other 2.4GHz peripheral on a desk. A proprietary dongle protocol's fixed, tight polling schedule assumes a clear channel; a collision means a dropped or corrupted packet, which means a retransmission — and a retransmission doesn't just add the one missed interval, it adds a full extra round trip on top of it. A dongle sitting directly next to a USB 3.0 port, or on a desk saturated with 2.4GHz Wi-Fi traffic, can see latency spikes well beyond its advertised best case, intermittently rather than constantly, which is part of why these spikes are easy to miss in a short review and real in day-to-day use on a crowded desk.
+
+The second is Bluetooth's own connection-interval renegotiation. A BLE link isn't static once established — the host or peripheral can request a new connection interval mid-session, for reasons as mundane as the host deciding to conserve power or the peripheral waking from an idle state. During that renegotiation window, reports queue rather than flowing on the prior schedule, producing a brief, perceptible stutter that has nothing to do with the steady-state connection-interval number quoted on a spec sheet. A board that otherwise reports a tidy, consistent interval can still produce one bad stutter exactly at the moment it renegotiates — a failure mode a steady-state latency benchmark won't surface at all, because the benchmark measures the connection once it's already settled.
+
+<InlineViz
+  src="/article-viz/wireless-latency-deep-dive/spectrum-and-renegotiation.svg"
+  alt="Two side-by-side panels. Left panel, labeled crowded 2.4GHz spectrum: a row of evenly spaced coral ticks representing a dongle's polling schedule, interrupted by a warm-red marked collision where a Wi-Fi interferer overlaps the band, followed by a wider gap labeled retransmission adds a full round trip. Right panel, labeled Bluetooth connection-interval renegotiation: a row of evenly spaced coral ticks at a steady interval, interrupted by a warm-red bracketed gap labeled renegotiation window, reports queue, after which the ticks resume at a new, unlabeled interval."
+  caption="Neither failure shows up in a steady-state benchmark. Both show up on a real desk."
+  accent="coral"
+/>
+
+Neither failure mode is evenly distributed. A desk with one Wi-Fi router on an uncongested channel and no other 2.4GHz peripherals may never see a dongle collision; a desk running several wireless mice, headsets, and a congested router channel will see them regularly. A Bluetooth keyboard left connected and idle for hours is more likely to hit a power-saving renegotiation than one in continuous active use. The honest framing is that both mechanisms are real, occasional, and desk-dependent rather than a constant tax — which is also why they're easy for a vendor to understate and easy for a reviewer running a short, clean benchmark to miss entirely.
+
+## What to watch
+
+The 2.4GHz-versus-Bluetooth gap closes from the Bluetooth side, not the 2.4GHz side, because Bluetooth's floor is the one with a published path downward: Bluetooth Core 6.2's shorter connection intervals give the standard itself room to drop toward the low-millisecond range dongles already occupy, once host radios, peripheral radios, and operating-system Bluetooth stacks all support the newer negotiation — three separate adoption curves that have to clear before a keyboard buyer sees the difference rather than a chipset datasheet. On the firmware side, the open question is whether per-key eager debounce becomes a shipped default on more boards rather than a configuration a user has to discover, since it's the one lever in this entire chain that costs nothing in hardware and only ever subtracts milliseconds rather than adding them. Until the radio side catches up, the practical read stays mechanism-shaped rather than marketing-shaped: ask what polls the radio, how it negotiates its interval, and what the firmware does with a signal before any of that even starts — the cable is the smallest part of the question.

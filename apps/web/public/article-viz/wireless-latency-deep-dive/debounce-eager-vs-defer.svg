@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two horizontal timelines comparing QMK's defer and eager debounce algorithms. The defer timeline shows a dashed event marker, a five-millisecond quiet window, then a coral marker where the change is finally reported. The eager timeline shows a coral marker reporting the change immediately, followed by a five-millisecond window where further changes on that key are ignored.</title>
+
+  <!-- Row 1: defer -->
+  <text x="600" y="88" font-family="Newsreader, serif" font-style="italic" font-size="22" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">Defer &#8212; sym_defer_g (default)</text>
+  <line x1="150" y1="140" x2="1050" y2="140" stroke-opacity="0.5"/>
+
+  <circle cx="250" cy="140" r="8" stroke-dasharray="3 4" stroke-opacity="0.8"/>
+  <text x="250" y="110" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.8">key event</text>
+  <text x="250" y="126" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.8">(bounce begins)</text>
+
+  <line x1="250" y1="160" x2="550" y2="160" stroke-opacity="0.7"/>
+  <line x1="250" y1="150" x2="250" y2="168" stroke-opacity="0.7"/>
+  <line x1="550" y1="150" x2="550" y2="168" stroke-opacity="0.7"/>
+  <text x="400" y="188" font-family="JetBrains Mono, monospace" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.85">quiet window &#8212; DEBOUNCE 5ms</text>
+
+  <circle cx="550" cy="140" r="8" fill="oklch(0.68 0.165 28 / 0.3)" stroke="oklch(0.68 0.165 28)"/>
+  <text x="550" y="110" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle">reported</text>
+
+  <!-- Row 2: eager -->
+  <text x="600" y="268" font-family="Newsreader, serif" font-style="italic" font-size="22" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">Eager &#8212; sym_eager_pk</text>
+  <line x1="150" y1="320" x2="1050" y2="320" stroke-opacity="0.5"/>
+
+  <circle cx="250" cy="320" r="8" fill="oklch(0.68 0.165 28 / 0.3)" stroke="oklch(0.68 0.165 28)"/>
+  <text x="250" y="294" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle">reported</text>
+  <text x="250" y="310" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle">immediately</text>
+
+  <line x1="250" y1="340" x2="550" y2="340" stroke-opacity="0.7"/>
+  <line x1="250" y1="330" x2="250" y2="348" stroke-opacity="0.7"/>
+  <line x1="550" y1="330" x2="550" y2="348" stroke-opacity="0.7"/>
+  <text x="400" y="368" font-family="JetBrains Mono, monospace" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.85">further changes on this key ignored &#8212; 5ms</text>
+
+  <!-- Brass theme dot -->
+  <circle cx="1170" cy="42" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

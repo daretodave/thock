@@ -1,0 +1,33 @@
+{
+  "generated_by": "brander",
+  "engine": "hand-authored SVG (no raster pipeline)",
+  "at": "2026-12-25T02:12:48Z",
+  "commit": "6b4c458a53c798c23270d3beef0fdaf8b4cdd5c4",
+  "kind": "hero-art",
+  "article_pillar": "deep-dives",
+  "source": null,
+  "tokens_snapshot": "51fdae8368c1eee844850352ec620acd2f822555",
+  "fonts": [
+    "IBM Plex Sans",
+    "JetBrains Mono",
+    "Newsreader"
+  ],
+  "slug": "wireless-latency-deep-dive",
+  "subject": "A keyboard-side radio glyph (keycap silhouette, radio dot, three rightward-opening signal arcs) on the left and a receiver-side radio glyph (USB dongle silhouette, radio dot, three leftward-opening signal arcs) on the right, bridged by two parallel horizontal polling-track lanes. The top lane is densely ticked (every 24px) standing in for a 2.4GHz RF link's frequent polls; the bottom lane is sparsely ticked (every ~103px) standing in for a Bluetooth LE link gated by its connection interval. The widest visible gap on the BLE lane is bracketed in coral with a focal dot at its midpoint and a coral measurement label. A small square-pulse diagram near the bottom shows a switch contact bouncing several times before settling, boxed in a dashed coral debounce-window highlight, illustrating firmware debounce. A Newsreader italic coral callout states the piece's thesis in one line, and a JetBrains Mono caption names all three latency mechanisms along the bottom margin.",
+  "motif": "radio link with dual polling-interval tick lanes (dense 2.4GHz vs sparse Bluetooth LE) bracketed at the widest gap, plus a firmware contact-bounce pulse inset",
+  "splashHue": "coral",
+  "splashColor": "oklch(0.68 0.165 28)",
+  "canvas": "1200x750",
+  "strokeWeight": "2px",
+  "strokeColor": "oklch(0.78 0.005 90)",
+  "background": "transparent (light-mode safe; warm-grey stroke family consistent with sibling deep-dive heroes, legible on both charcoal oklch(0.175 0.006 250) and light paper)",
+  "notes": "Transmitter keycap at (140,430) 64x64 rounded rect with an inset keytop rect, leader line up to a radio dot at (210,390). Receiver dongle at (996,448) 70x32 rounded rect with a small plug-nub rect at (1060,458), leader line up to a radio dot at (990,390). Both radio dots carry three concentric arcs (r 20/34/48) opening toward the lane bridge, all in coral oklch(0.68 0.165 28), plus a stroked ring and filled core at the dot itself. Four opacity-0.4 connector lines run from each radio dot to the two lane endpoints at x=280 and x=920, forming a lens shape. Lane A (2.4GHz) baseline at y=300, solid, with an entry chevron and 26 dense ticks at 24px spacing (x 292 to 892); labeled in JetBrains Mono. Lane B (Bluetooth LE) baseline at y=480, dashed, with an entry chevron and 7 sparse ticks at roughly 103px spacing (x 290/393/496/599/702/805/908); labeled in JetBrains Mono. A coral wash ellipse (cx 650, cy 480, rx 112, ry 72, opacity 0.08) sits behind the widest BLE gap (599 to 702); a coral bracket path at y 505 to 517 spans that gap with a focal dot at its midpoint (650,517) and a coral mono label stating the standard BLE connection-interval range. A debounce inset near the bottom center draws a square-pulse path from (520,650) through several short bounces to a settled high line at (700,601), boxed by a dashed coral rect (556,598,28x55) labeled DEBOUNCE WINDOW in coral mono, with a sans caption below reading CONTACT BOUNCE to HELD VALUE. A Newsreader italic coral line at y=697 states the piece's thesis. A JetBrains Mono caption at y=726 names polling interval, radio protocol, and firmware debounce together as the three mechanisms that stack into felt input lag. Bronze theme dot at (1148,70) matching the family anchor. All stated figures (about 1ms per 2.4GHz poll, about 7.5 to 15ms BLE connection interval) are standard, widely documented protocol characteristics used for conceptual framing, not numbers claimed as specific to this article's body data (hero-art is decorative/diagrammatic per house style, not subject to the inline-viz data-grounding rule). Verified XML well-formedness and the no-double-hyphen-in-comments rule (svg-validity.test.ts) with a python xml.dom.minidom parse and a direct regex scan before delivery.",
+  "outputs": [
+    "apps/web/public/hero-art/wireless-latency-deep-dive.svg",
+    "apps/web/public/hero-art/wireless-latency-deep-dive.svg.json"
+  ],
+  "warnings": [
+    "Labels reference IBM Plex Sans / JetBrains Mono / Newsreader by family name with system/serif fallbacks; the SVG does not embed font files (family convention, matches prior hero-art).",
+    "No local Playwright/resvg preview render was available in this session to visually QA the composition; geometry was hand-verified (tick counts, bracket span, arc sweep direction, dash patterns, label placement) and the file was checked for XML well-formedness and the double-hyphen comment rule before delivery."
+  ]
+}

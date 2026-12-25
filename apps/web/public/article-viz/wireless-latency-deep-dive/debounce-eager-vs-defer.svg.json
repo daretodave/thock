@@ -1,0 +1,24 @@
+{
+  "generated_by": "content-curator-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-21T14:00:00.000Z",
+  "commit": "6b4c458a",
+  "kind": "inline-viz",
+  "article_slug": "wireless-latency-deep-dive",
+  "article_pillar": "deep-dives",
+  "section_anchor": "what-firmware-does-with-the-signal-before-the-radio-ever-sees-it",
+  "brief_summary": "Two horizontal timelines contrasting QMK's two debounce strategies: defer (sym_defer_g, the framework default) waits out a quiet window before reporting a change; eager (sym_eager_pk) reports the change immediately and spends the same window afterward ignoring further changes on that key.",
+  "target": "apps/web/public/article-viz/wireless-latency-deep-dive/debounce-eager-vs-defer.svg",
+  "splash_color": { "name": "coral", "oklch": "oklch(0.68 0.165 28)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader", "JetBrains Mono"],
+  "data_sources": [
+    "wireless-latency-deep-dive.mdx § 'What firmware does with the signal before the radio ever sees it' — 'A defer algorithm, the framework's own default (sym_defer_g), waits for a quiet period with no further changes before reporting anything ... An eager algorithm (sym_eager_pk) ... reports the very first state change immediately, then ignores further input from that same key for the configured debounce window'",
+    "wireless-latency-deep-dive.mdx § 'What firmware does with the signal before the radio ever sees it' — 'the default debounce window (DEBOUNCE) is 5ms regardless of which algorithm runs'",
+    "https://docs.qmk.fm/feature_debounce_type — QMK's debounce documentation describing eager vs. defer and the DEBOUNCE default of 5ms"
+  ],
+  "outputs": ["apps/web/public/article-viz/wireless-latency-deep-dive/debounce-eager-vs-defer.svg"],
+  "warnings": []
+}

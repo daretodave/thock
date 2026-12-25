@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three vertical bar stacks comparing wired, 2.4GHz dongle, and Bluetooth LE latency budgets. Each stack shares an identical base segment for debounce plus matrix scan. Stacked on top, a radio-hop segment grows from negligible on wired, to a short coral segment around 1 to 5 milliseconds for the 2.4GHz dongle, to a much taller coral segment around 7.5 to 50 milliseconds for Bluetooth LE.</title>
+
+  <!-- Legend -->
+  <rect x="60" y="34" width="18" height="14" fill="oklch(0.78 0.005 90 / 0.18)" stroke-opacity="0.6"/>
+  <text x="86" y="46" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" opacity="0.8">Debounce + matrix scan — firmware, ~0&#8211;5ms</text>
+  <rect x="60" y="60" width="18" height="14" fill="oklch(0.68 0.165 28 / 0.22)" stroke="oklch(0.68 0.165 28)" stroke-opacity="0.9"/>
+  <text x="86" y="72" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.68 0.165 28)" stroke="none" opacity="0.9">Radio hop — protocol-bound</text>
+
+  <!-- Baseline -->
+  <line x1="100" y1="520" x2="1100" y2="520" stroke-opacity="0.4"/>
+
+  <!-- Column 1: Wired -->
+  <rect x="160" y="440" width="200" height="80" fill="oklch(0.78 0.005 90 / 0.14)" stroke-opacity="0.6"/>
+  <line x1="160" y1="436" x2="360" y2="436" stroke-dasharray="4 5" stroke-opacity="0.6"/>
+  <text x="260" y="420" font-family="JetBrains Mono, monospace" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.8">no radio hop</text>
+  <text x="260" y="560" font-family="IBM Plex Sans, sans-serif" font-size="16" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">Wired</text>
+
+  <!-- Column 2: 2.4GHz dongle -->
+  <rect x="500" y="440" width="200" height="80" fill="oklch(0.78 0.005 90 / 0.14)" stroke-opacity="0.6"/>
+  <rect x="500" y="408" width="200" height="32" fill="oklch(0.68 0.165 28 / 0.22)" stroke="oklch(0.68 0.165 28)" stroke-opacity="0.9"/>
+  <text x="600" y="395" font-family="JetBrains Mono, monospace" font-size="15" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle">~1&#8211;5ms</text>
+  <text x="600" y="560" font-family="IBM Plex Sans, sans-serif" font-size="16" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">2.4GHz dongle</text>
+
+  <!-- Column 3: Bluetooth LE -->
+  <rect x="840" y="440" width="200" height="80" fill="oklch(0.78 0.005 90 / 0.14)" stroke-opacity="0.6"/>
+  <rect x="840" y="220" width="200" height="220" fill="oklch(0.68 0.165 28 / 0.22)" stroke="oklch(0.68 0.165 28)" stroke-opacity="0.9"/>
+  <text x="940" y="205" font-family="JetBrains Mono, monospace" font-size="15" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle">~7.5&#8211;50ms</text>
+  <text x="940" y="560" font-family="IBM Plex Sans, sans-serif" font-size="16" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">Bluetooth LE</text>
+
+  <!-- Brass theme dot -->
+  <circle cx="1170" cy="42" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>thock hero — wireless latency mechanics: a keyboard-side radio glyph and a receiver-side radio glyph bridged by two parallel polling tracks, a densely ticked 2.4GHz lane and a sparsely ticked Bluetooth LE lane, with the wide gap between two BLE ticks bracketed and measured in coral as the connection-interval latency cost, plus a small firmware contact-bounce pulse diagram near the bottom, picked out in coral</title>
+
+  <!-- ==========================================================
+       Canvas 1200x750. Subject: two radio glyphs (keyboard
+       transmitter, left; receiver dongle, right) bridged by two
+       parallel schematic "polling track" lanes rendered as tick
+       trains along a baseline: a dense lane standing in for a
+       2.4GHz RF link (fast, frequent polls) and a sparse lane
+       standing in for a Bluetooth LE link (connection-interval
+       gated, far fewer polls per second). The widest visible gap
+       on the BLE lane is bracketed and called out in coral as the
+       latency the protocol choice costs you. A small square-pulse
+       diagram near the bottom shows a switch contact bouncing
+       before firmware settles on a value, the third mechanism
+       named in the brief. Palette: warm-grey structural stroke
+       oklch(0.78 0.005 90), coral splash oklch(0.68 0.165 28) for
+       every radio / latency / debounce highlight, bronze theme
+       dot oklch(0.80 0.135 75) upper right. Background transparent,
+       light-mode safe.
+       ========================================================== -->
+
+  <!-- Coral wash behind the BLE gap bracket, the focal latency zone -->
+  <ellipse cx="650" cy="480" rx="112" ry="72" fill="oklch(0.68 0.165 28 / 0.08)" stroke="none"/>
+
+  <!-- ==========================================================
+       TRANSMITTER — keycap glyph (literal anchor) with a radio
+       dot and three rightward-opening arcs above it, signal
+       radiating toward the lanes.
+       ========================================================== -->
+  <rect x="140" y="430" width="64" height="64" rx="8" ry="8" stroke-opacity="0.75"/>
+  <rect x="152" y="442" width="40" height="40" rx="4" ry="4" stroke-opacity="0.35"/>
+  <line x1="172" y1="430" x2="210" y2="390" stroke-opacity="0.4"/>
+  <g stroke="oklch(0.68 0.165 28)">
+    <path d="M 210 370 A 20 20 0 0 1 210 410" fill="none"/>
+    <path d="M 210 356 A 34 34 0 0 1 210 424" fill="none" stroke-opacity="0.7"/>
+    <path d="M 210 342 A 48 48 0 0 1 210 438" fill="none" stroke-opacity="0.45"/>
+  </g>
+  <circle cx="210" cy="390" r="9" fill="none" stroke="oklch(0.68 0.165 28)" stroke-opacity="0.5"/>
+  <circle cx="210" cy="390" r="5" fill="oklch(0.68 0.165 28)" stroke="none"/>
+  <text x="172" y="515" font-family="'IBM Plex Sans', system-ui, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" fill-opacity="0.55" stroke="none" text-anchor="middle" letter-spacing="0.05em">KEYBOARD (TX)</text>
+
+  <!-- ==========================================================
+       RECEIVER — dongle glyph (rectangle + plug nub) with a
+       mirrored radio dot and three leftward-opening arcs, signal
+       arriving from the lanes.
+       ========================================================== -->
+  <rect x="996" y="448" width="70" height="32" rx="4" ry="4" stroke-opacity="0.75"/>
+  <rect x="1060" y="458" width="14" height="12" rx="2" ry="2" stroke-opacity="0.75"/>
+  <line x1="1031" y1="448" x2="990" y2="390" stroke-opacity="0.4"/>
+  <g stroke="oklch(0.68 0.165 28)">
+    <path d="M 990 370 A 20 20 0 0 0 990 410" fill="none"/>
+    <path d="M 990 356 A 34 34 0 0 0 990 424" fill="none" stroke-opacity="0.7"/>
+    <path d="M 990 342 A 48 48 0 0 0 990 438" fill="none" stroke-opacity="0.45"/>
+  </g>
+  <circle cx="990" cy="390" r="9" fill="none" stroke="oklch(0.68 0.165 28)" stroke-opacity="0.5"/>
+  <circle cx="990" cy="390" r="5" fill="oklch(0.68 0.165 28)" stroke="none"/>
+  <text x="1031" y="505" font-family="'IBM Plex Sans', system-ui, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" fill-opacity="0.55" stroke="none" text-anchor="middle" letter-spacing="0.05em">RECEIVER (RX)</text>
+
+  <!-- ==========================================================
+       CONNECTORS — from each radio dot to the two lane endpoints,
+       forming the lens shape the two protocol paths share.
+       ========================================================== -->
+  <g stroke-opacity="0.4">
+    <line x1="210" y1="390" x2="280" y2="300"/>
+    <line x1="210" y1="390" x2="280" y2="480"/>
+    <line x1="920" y1="300" x2="990" y2="390"/>
+    <line x1="920" y1="480" x2="990" y2="390"/>
+  </g>
+
+  <!-- ==========================================================
+       LANE A — 2.4GHz RF polling track. Dense ticks, a short
+       interval between polls.
+       ========================================================== -->
+  <line x1="280" y1="300" x2="920" y2="300" stroke-opacity="0.5"/>
+  <path d="M 272 294 L 280 300 L 272 306" stroke-opacity="0.5"/>
+  <g stroke-opacity="0.45">
+    <path d="M 292 292 L 292 308 M 316 292 L 316 308 M 340 292 L 340 308 M 364 292 L 364 308 M 388 292 L 388 308 M 412 292 L 412 308 M 436 292 L 436 308 M 460 292 L 460 308 M 484 292 L 484 308 M 508 292 L 508 308 M 532 292 L 532 308 M 556 292 L 556 308 M 580 292 L 580 308 M 604 292 L 604 308 M 628 292 L 628 308 M 652 292 L 652 308 M 676 292 L 676 308 M 700 292 L 700 308 M 724 292 L 724 308 M 748 292 L 748 308 M 772 292 L 772 308 M 796 292 L 796 308 M 820 292 L 820 308 M 844 292 L 844 308 M 868 292 L 868 308 M 892 292 L 892 308"/>
+  </g>
+  <text x="285" y="275" font-family="'JetBrains Mono', 'IBM Plex Mono', ui-monospace, monospace" font-size="11" fill="oklch(0.78 0.005 90)" fill-opacity="0.55" stroke="none" letter-spacing="0.03em">2.4GHz RF — ABOUT 1ms PER POLL</text>
+
+  <!-- ==========================================================
+       LANE B — Bluetooth LE polling track. Sparse ticks, a long
+       interval between polls, gated by the connection interval.
+       ========================================================== -->
+  <line x1="280" y1="480" x2="920" y2="480" stroke-opacity="0.5" stroke-dasharray="4 6"/>
+  <path d="M 272 474 L 280 480 L 272 486" stroke-opacity="0.5"/>
+  <g stroke-opacity="0.55">
+    <path d="M 290 470 L 290 490 M 393 470 L 393 490 M 496 470 L 496 490 M 599 470 L 599 490 M 702 470 L 702 490 M 805 470 L 805 490 M 908 470 L 908 490"/>
+  </g>
+  <text x="285" y="460" font-family="'JetBrains Mono', 'IBM Plex Mono', ui-monospace, monospace" font-size="11" fill="oklch(0.78 0.005 90)" fill-opacity="0.55" stroke="none" letter-spacing="0.03em">BLUETOOTH LE — CONNECTION-INTERVAL GATED</text>
+
+  <!-- Coral bracket measuring the widest visible BLE gap, with a
+       focal dot at its midpoint — the visual anchor of the piece. -->
+  <path d="M 599 505 L 599 517 L 702 517 L 702 505" stroke="oklch(0.68 0.165 28)" stroke-opacity="0.85" fill="none"/>
+  <circle cx="650" cy="517" r="4" fill="oklch(0.68 0.165 28)" stroke="none"/>
+  <text x="650" y="536" font-family="'JetBrains Mono', 'IBM Plex Mono', ui-monospace, monospace" font-size="11" fill="oklch(0.68 0.165 28)" fill-opacity="0.9" stroke="none" text-anchor="middle" letter-spacing="0.03em">ABOUT 7.5 TO 15ms CONNECTION INTERVAL</text>
+
+  <!-- ==========================================================
+       DEBOUNCE INSET — a contact bounces a few times before
+       firmware holds a settled value.
+       ========================================================== -->
+  <path d="M 520 650 L 560 650 L 564 605 L 568 648 L 572 603 L 576 647 L 580 601 L 700 601"/>
+  <rect x="556" y="598" width="28" height="55" rx="2" ry="2" fill="oklch(0.68 0.165 28 / 0.1)" stroke="oklch(0.68 0.165 28)" stroke-opacity="0.8" stroke-dasharray="3 4"/>
+  <text x="570" y="585" font-family="'JetBrains Mono', 'IBM Plex Mono', ui-monospace, monospace" font-size="10" fill="oklch(0.68 0.165 28)" fill-opacity="0.9" stroke="none" text-anchor="middle" letter-spacing="0.03em">DEBOUNCE WINDOW</text>
+  <text x="610" y="672" font-family="'IBM Plex Sans', system-ui, sans-serif" font-size="11" fill="oklch(0.78 0.005 90)" fill-opacity="0.55" stroke="none" text-anchor="middle" letter-spacing="0.02em">CONTACT BOUNCE &#8594; HELD VALUE</text>
+
+  <!-- Serif callout, the thesis of the piece in one line -->
+  <text x="600" y="697" font-family="Newsreader, serif" font-size="22" font-style="italic" fill="oklch(0.68 0.165 28)" fill-opacity="0.85" stroke="none" text-anchor="middle">the gap between ticks is the lag you feel</text>
+
+  <!-- Bottom technical caption -->
+  <text x="140" y="726" font-family="'JetBrains Mono', 'IBM Plex Mono', ui-monospace, monospace" font-size="10" fill="oklch(0.78 0.005 90)" fill-opacity="0.38" stroke="none" letter-spacing="0.03em">WIRELESS LATENCY — POLLING INTERVAL, RADIO PROTOCOL, AND FIRMWARE DEBOUNCE STACK INTO WHAT YOU FEEL AS INPUT LAG</text>
+
+  <!-- ==========================================================
+       BRONZE THEME DOT — upper right margin, family ornamental
+       anchor present in every thock hero.
+       ========================================================== -->
+  <circle cx="1148" cy="70" r="3.5" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>
