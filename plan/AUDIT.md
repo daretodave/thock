@@ -2979,3 +2979,37 @@
 - article-a: apps/web/src/content/articles/razer-reclusa-mini-flagship.mdx
 - article-b: apps/web/src/content/articles/wooting-80he-plus-shipping-update.mdx
 - action: add [wooting-80he-plus-shipping-update](/article/wooting-80he-plus-shipping-update) to razer-reclusa-mini-flagship body, or vice versa
+
+### [ ] [newsletter] [4.0] Weekly digest — issue 018 due (8 days since issue 17)
+- category: content-gaps
+- filed: 2026-12-25 by newsletter-gap-survey.mjs
+- impact: 5 (newsletter archive going stale reduces /newsletter value and reader trust in cadence)
+- ease: 8 (content-curator weekly round-up: 5 pillar picks + tracker insight)
+- score: 4.0 (impact × ease / 10)
+- next: /ship-content → newsletter type (weekly round-up, 5 pillar picks, tracker insight)
+- last-issue: 2026-12-17 (thock-weekly-017)
+- days-since: 8
+- issue: [mirror-failed: 2026-12-25]
+> Filed 2026-12-25 by newsletter-gap-survey.mjs. 8 days since issue 17. Threshold: ≥7 calendar days.
+
+### [ ] [seo] [5.4] razer-reclusa-mini-flagship frontmatter updatedAt is stale
+- category: seo
+- filed: 2026-12-25 by stale-updated-at-check.mjs — razer-reclusa-mini-flagship
+- impact: 6 (dateModified JSON-LD and article:modified_time OG meta both source solely from updatedAt — crawlers are told nothing changed since 2026-12-15 even though the content last changed 2026-12-25)
+- ease: 9 (single frontmatter date bump, no code or schema change)
+- score: 5.4 (impact × ease / 10)
+- article: apps/web/src/content/articles/razer-reclusa-mini-flagship.mdx
+- updatedAt: 2026-12-15
+- lastContentCommitAt: 2026-12-25
+- action: bump updatedAt in razer-reclusa-mini-flagship.mdx's frontmatter to 2026-12-25 (or later)
+
+### [ ] [seo] [5.4] wireless-latency-deep-dive frontmatter updatedAt is stale
+- category: seo
+- filed: 2026-12-25 by stale-updated-at-check.mjs — wireless-latency-deep-dive
+- impact: 6 (dateModified JSON-LD and article:modified_time OG meta both source solely from updatedAt — crawlers are told nothing changed since 2026-12-21 even though the content last changed 2026-12-25)
+- ease: 9 (single frontmatter date bump, no code or schema change)
+- score: 5.4 (impact × ease / 10)
+- article: apps/web/src/content/articles/wireless-latency-deep-dive.mdx
+- updatedAt: 2026-12-21
+- lastContentCommitAt: 2026-12-25
+- action: bump updatedAt in wireless-latency-deep-dive.mdx's frontmatter to 2026-12-25 (or later)
