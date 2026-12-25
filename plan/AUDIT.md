@@ -2910,7 +2910,7 @@
 - article-b: apps/web/src/content/articles/tape-mod.mdx
 - action: add [tape-mod](/article/tape-mod) to spring-ping-cause-and-fix body, or vice versa
 
-### [HOT PURSUIT] [content-gap] [7] deep-dives pillar — 1 of ≥2 articles in last 30d
+### [x] [HOT PURSUIT] [content-gap] [7] deep-dives pillar — 1 of ≥2 articles in last 30d — addressed in 74f5a9a5, closes #1130
 - category: content-gaps
 - impact: 6 (Rule 1 sliding window — hot-pursuit)
 - ease: 5 (one new article per tick via /ship-content)
@@ -2921,7 +2921,7 @@
 - score: 7
 - next: /ship-content → deep-dives pillar article
 - issue: #1130
-> Filed 2026-12-24 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
+> Filed 2026-12-24 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar. Addressed 2026-12-25: "Wireless keyboard latency, mechanism by mechanism" (commit 74f5a9a5).
 
 ### [ ] [seo] [5.4] spring-ping-cause-and-fix frontmatter updatedAt is stale
 - category: seo
@@ -2933,3 +2933,37 @@
 - updatedAt: 2026-12-18
 - lastContentCommitAt: 2026-12-24
 - action: bump updatedAt in spring-ping-cause-and-fix.mdx's frontmatter to 2026-12-24 (or later)
+
+### [ ] [cross-links] [4.5] wireless-latency-deep-dive ↔ key-matrix-ghosting-deep-dive — no prose cross-link (same pillar, ≥2 shared tags: deep-dive, firmware)
+- category: cross-links
+- filed: 2026-12-25 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: deep-dive, firmware
+- article-a: apps/web/src/content/articles/wireless-latency-deep-dive.mdx
+- article-b: apps/web/src/content/articles/key-matrix-ghosting-deep-dive.mdx
+- action: add [key-matrix-ghosting-deep-dive](/article/key-matrix-ghosting-deep-dive) to wireless-latency-deep-dive body, or vice versa
+
+### [ ] [cross-links] [4.5] wireless-latency-deep-dive ↔ rapid-trigger-firmware-deep-dive — no prose cross-link (same pillar, ≥2 shared tags: deep-dive, firmware)
+- category: cross-links
+- filed: 2026-12-25 by article-crosslink-survey.mjs
+- impact: 5 (same-pillar articles sharing ≥2 tags with no cross-link; reader has no path to sibling)
+- ease: 9 (add one inline markdown link to either article body)
+- score: 4.5 (impact × ease / 10)
+- shared-tags: deep-dive, firmware
+- article-a: apps/web/src/content/articles/wireless-latency-deep-dive.mdx
+- article-b: apps/web/src/content/articles/rapid-trigger-firmware-deep-dive.mdx
+- action: add [rapid-trigger-firmware-deep-dive](/article/rapid-trigger-firmware-deep-dive) to wireless-latency-deep-dive body, or vice versa
+
+### [HOT PURSUIT] [content-gap] [7] news pillar — 1 of ≥2 articles in last 30d
+- category: content-gaps
+- impact: 7 (Rule 1 sliding window — hot-pursuit)
+- ease: 5 (one new article per tick via /ship-content)
+- rule: Rule 1 — sliding-window freshness
+- pillar: news
+- window-count: 1
+- window-start: 2026-11-25
+- score: 7
+- next: /ship-content → news pillar article
+> Filed 2026-12-25 by content-gap-survey.mjs (auto-refill). One article published in the last 30 days — hot pursuit (score 7.0). Next /march tick dispatches /ship-content for this pillar.
