@@ -582,6 +582,41 @@ separate `/iterate` data-edit tick that user-jots or the audit
 surfaces if the gap on /  By-pillar persists past 5 new articles
 shipped.
 
+### Reader-questions column — selection criterion
+
+The recurring reader-questions column (spec
+`plan/17-recurring-reader-questions-column.md`) is an ordinary
+`guides`-pillar article, not a new pillar or route. It bundles
+4-8 distinct reader questions under one FAQ-style installment.
+This subsection documents the mechanical rule `content-curator`
+applies when a guides-pillar pick comes up under Rule 1, not a
+new numbered rule of its own.
+
+**Qualifying criterion:** a question counts once it is attested
+by **≥2 independent signals** — the weekly field-research pass
+(`scripts/generators/research.mjs`, topic "keyboard enthusiast
+community discussion and buyer questions"), a GH issue, or a
+`/critique` comprehension finding. A single-signal question does
+not count yet; it waits for a second, independent signal rather
+than filling a slot early.
+
+**Threshold:** when a `/ship-content` guides-pillar pick is due
+(Rule 1) and **≥4 qualifying questions have accumulated** since
+the last reader-questions installment shipped, `content-curator`
+may choose the reader-questions format for that pick instead of
+a single-topic guide. Below 4, the pick defaults to a normal
+single-topic guide.
+
+**Where the running list lives:** `plan/READER-QUESTIONS.md` is
+the source of truth. It tracks every candidate question, the
+signals attesting it (with type, date, and source), and whether
+it has been used in a published installment. `content-curator`
+reads that file to count currently-accumulated qualifying
+questions and to pick the 4+ to use when the threshold is met.
+Spent questions stay in the file marked "used," not deleted, so
+a future count never double-counts a question across
+installments.
+
 ### How `/iterate` audit consumes these rules
 
 `skills/iterate.md` §4.A (content gaps) is amended to include:
