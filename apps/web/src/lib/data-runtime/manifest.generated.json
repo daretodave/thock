@@ -18564,6 +18564,11 @@
       "category": "brand"
     },
     {
+      "slug": "reader-questions",
+      "name": "Reader questions",
+      "category": "misc"
+    },
+    {
       "slug": "restock",
       "name": "Restock",
       "category": "misc"
@@ -18704,5 +18709,5 @@
       "category": "misc"
     }
   ],
-  "generatedAt": "2026-12-28T14:28:38.650Z"
+  "generatedAt": "2026-12-28T15:09:53.297Z"
 }

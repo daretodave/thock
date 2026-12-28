@@ -47,6 +47,7 @@
     { "slug": "modding", "name": "Modding", "category": "misc" },
     { "slug": "trends-tracker", "name": "Trends Tracker", "category": "misc" },
     { "slug": "trends-2026", "name": "Trends 2026", "category": "misc" },
+    { "slug": "reader-questions", "name": "Reader questions", "category": "misc" },
     { "slug": "qwertykeys", "name": "Qwertykeys", "category": "brand" },
     { "slug": "ergo", "name": "Ergo", "category": "layout" },
     { "slug": "voyager", "name": "Voyager", "category": "brand" },
