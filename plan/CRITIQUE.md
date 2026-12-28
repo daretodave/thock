@@ -1,7 +1,7 @@
 # Critique log
 
-> Last pass: 2026-12-24T22:07:00Z at commit 6a0828dc
-> Pass count: 36
+> Last pass: 2026-12-28T14:42:53Z at commit f8e96957
+> Pass count: 37
 > Pass 35 last pass: 2026-12-23T20:49:40Z at commit 5d9e1b21
 > Pass 34 last pass: 2026-12-17T16:20:00Z at commit 60480731
 > Pass 33 last pass: 2026-12-16T15:51:00Z at commit b9c61ada
@@ -17,6 +17,15 @@
 > drained by `/iterate`. See `skills/critique.md` for the contract.
 
 ## Pending
+
+### [LOW] /trends/tracker — the glance-card criteria footnote makes a reader parse a compound clause to understand "sleeper"
+- pass: 37 (commit f8e96957)
+- viewport: desktop
+- category: comprehension
+- observation: the footnote below the four glance cards (`TrackerSummaryGrid.tsx:51-53`) reads "Riser, faller, and breakout are picked by this week's steepest move; sleeper, by how quiet its current level is — so its number can land bigger than a faller's without it having moved more." The riser/faller/breakout clause is a direct definition, but the sleeper clause tacks on a second, negatively-phrased justification ("without it having moved more") onto an already dense sentence, forcing a first-time reader to parse a compound qualifier to understand what distinguishes "sleeper" from the other three cards.
+- evidence: `apps/web/src/components/tracker/TrackerSummaryGrid.tsx:51-53`; walk screenshot `url--desktop--trends-tracker.png` (`.nexus/walk/2026-12-28T14-42-53-238Z/`, not committed), footnote below the four glance cards.
+- suggested fix: split into two short sentences and state the sleeper definition positively, e.g. "Sleeper is picked by how high its current level sits, even without a big recent move."
+- source: walk
 
 ### [MED] /trends/tracker — the hero heading claims "what's actually rising this week" even on weeks the summary row has no Riser card
 - pass: 36 (commit 6a0828dc)
