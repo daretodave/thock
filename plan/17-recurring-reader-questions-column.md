@@ -123,4 +123,19 @@ None.
 
 Measure: 4 open · 0 closed · next A5
 
-Not chunked yet.
+- [ ] **17.1** add a `reader-questions` tag to
+  `apps/web/src/content/tags.json`'s tag registry · S · closes
+  A2 · needs —
+- [ ] **17.2** document the reader-questions column's selection
+  criterion (accumulated qualifying-question threshold before a
+  column ships instead of a single-topic guide; where the
+  running list of qualifying questions lives) in
+  `plan/bearings.md`'s "Content velocity & editorial cadence"
+  section, alongside Rules 1-4 · S · closes A4 · needs —
+- [ ] **17.3** source 4+ reader questions, each attested by ≥2
+  independent signals (field research, a GH issue, or a
+  critique finding), and ship the first `guides`-pillar
+  reader-questions MDX article via `content-curator`, tagged
+  `reader-questions`, citing each question's sourcing in the
+  article or the shipping commit · M · closes A1, A3 · needs
+  17.1, 17.2

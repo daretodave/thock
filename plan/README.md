@@ -25,7 +25,7 @@ condition> · max_age: 14d`, an optional `· fallback: release`):
 |---|---|---|---|---|
 | 11 | Cloud prompt dispatch-summary lane gap | [11-march-yml-dispatch-summary-lane-gap.md](11-march-yml-dispatch-summary-lane-gap.md) |  | 1 left |
 | 15 | `march.yml` crash-issue dedupe gap | [15-march-yml-crash-issue-dedupe-gap.md](15-march-yml-crash-issue-dedupe-gap.md) |  | 1 left |
-| 17 | Recurring reader-questions column | [17-recurring-reader-questions-column.md](17-recurring-reader-questions-column.md) | not chunked | 4 left |
+| 17 | Recurring reader-questions column | [17-recurring-reader-questions-column.md](17-recurring-reader-questions-column.md) |  | 3 left |
 
 ## Layout
 
