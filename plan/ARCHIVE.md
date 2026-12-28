@@ -115,3 +115,4 @@
 - 2026-12-24 · 16.1 · /group-buys/lifecycle shows all six status buckets · d3b464cf..d3b464cf
 - 2026-12-24 · 16.2 · /group-buys and /group-buys/lifecycle now cross-link · a3aa6552..a3aa6552
 - 2026-12-24 · 16 · spec complete: Group-buy lifecycle status index · absorbed into plan/bearings.md · deleted in this commit
+- 2026-12-28 · 17.1 · tags.json now carries a reader-questions tag · e73eb237..e73eb237

@@ -104,8 +104,6 @@ is prose, through `@thock/content` like every other article.
   attested by ≥2 independent signals (field research, GH issue,
   or critique finding) cited in the article's own sourcing or
   in the shipping commit.
-- **A2** `apps/web/src/content/tags.json` carries a
-  `reader-questions` tag, applied to that article's frontmatter.
 - **A3** No new route, schema field, or data record. The article
   renders through the existing `guides` pillar page, RSS feed,
   and OG-image pipeline with no special-casing.
@@ -121,11 +119,8 @@ None.
 
 ## Chunks
 
-Measure: 4 open · 0 closed · next A5
+Measure: 3 open · 1 closed · next A5
 
-- [ ] **17.1** add a `reader-questions` tag to
-  `apps/web/src/content/tags.json`'s tag registry · S · closes
-  A2 · needs —
 - [ ] **17.2** document the reader-questions column's selection
   criterion (accumulated qualifying-question threshold before a
   column ships instead of a single-topic guide; where the
@@ -138,4 +133,4 @@ Measure: 4 open · 0 closed · next A5
   reader-questions MDX article via `content-curator`, tagged
   `reader-questions`, citing each question's sourcing in the
   article or the shipping commit · M · closes A1, A3 · needs
-  17.1, 17.2
+  17.2
