@@ -117,3 +117,5 @@
 - 2026-12-24 · 16 · spec complete: Group-buy lifecycle status index · absorbed into plan/bearings.md · deleted in this commit
 - 2026-12-28 · 17.1 · tags.json now carries a reader-questions tag · e73eb237..e73eb237
 - 2026-12-28 · 17.2 · bearings.md + plan/READER-QUESTIONS.md document the column's pick rule · 4a1c09a3..4a1c09a3
+- 2026-12-29 · 17.3 · First reader-questions column installment ships, 5 questions sourced + cited · cf4af058..cf4af058
+- 2026-12-29 · 17 · spec complete: Recurring reader-questions column · absorbed into plan/bearings.md · deleted in this commit
