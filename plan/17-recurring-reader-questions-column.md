@@ -107,11 +107,6 @@ is prose, through `@thock/content` like every other article.
 - **A3** No new route, schema field, or data record. The article
   renders through the existing `guides` pillar page, RSS feed,
   and OG-image pipeline with no special-casing.
-- **A4** The format's selection criterion (accumulated
-  qualifying-question threshold before a column ships instead of
-  a single-topic guide) is documented in `plan/bearings.md` or
-  the owning chunk's own file, so a future `/ship-content` pick
-  can apply it mechanically rather than re-deciding each time.
 
 ## Open questions
 
@@ -119,18 +114,11 @@ None.
 
 ## Chunks
 
-Measure: 3 open · 1 closed · next A5
+Measure: 2 open · 2 closed · next A5
 
-- [ ] **17.2** document the reader-questions column's selection
-  criterion (accumulated qualifying-question threshold before a
-  column ships instead of a single-topic guide; where the
-  running list of qualifying questions lives) in
-  `plan/bearings.md`'s "Content velocity & editorial cadence"
-  section, alongside Rules 1-4 · S · closes A4 · needs —
 - [ ] **17.3** source 4+ reader questions, each attested by ≥2
   independent signals (field research, a GH issue, or a
   critique finding), and ship the first `guides`-pillar
   reader-questions MDX article via `content-curator`, tagged
   `reader-questions`, citing each question's sourcing in the
-  article or the shipping commit · M · closes A1, A3 · needs
-  17.2
+  article or the shipping commit · M · closes A1, A3 · needs —

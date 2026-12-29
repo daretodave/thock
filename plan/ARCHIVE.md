@@ -116,3 +116,4 @@
 - 2026-12-24 · 16.2 · /group-buys and /group-buys/lifecycle now cross-link · a3aa6552..a3aa6552
 - 2026-12-24 · 16 · spec complete: Group-buy lifecycle status index · absorbed into plan/bearings.md · deleted in this commit
 - 2026-12-28 · 17.1 · tags.json now carries a reader-questions tag · e73eb237..e73eb237
+- 2026-12-28 · 17.2 · bearings.md + plan/READER-QUESTIONS.md document the column's pick rule · 4a1c09a3..4a1c09a3
