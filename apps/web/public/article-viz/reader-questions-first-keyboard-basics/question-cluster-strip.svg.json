@@ -1,0 +1,23 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-29T14:00:00.000Z",
+  "commit": "803e1309d16506c2a8a1fb42302b8fa5f6904848",
+  "kind": "inline-viz",
+  "article_slug": "reader-questions-first-keyboard-basics",
+  "article_pillar": "guides",
+  "section_anchor": "intro (before the first H2, 'Is hot-swap worth paying extra for')",
+  "brief_summary": "Five-glyph strip naming the five recurring reader-question themes this installment bundles: hot-swap, noise, keycap fit, layout size, firmware. A dashed loop line ties the last glyph back to the first, visualizing the lede's claim that the same cluster of constraints resurfaces across community spaces rather than one spec being asked about in isolation.",
+  "target": "apps/web/public/article-viz/reader-questions-first-keyboard-basics/question-cluster-strip.svg",
+  "splash_color": { "name": "amber", "oklch": "oklch(0.78 0.10 80)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader"],
+  "data_sources": [
+    "reader-questions-first-keyboard-basics.mdx § intro — 'Every few weeks, the same narrow cluster of questions resurfaces across keyboard-enthusiast forums and community threads ... Not \"what's the best switch,\" but \"will I actually use the thing I'm paying extra for.\"'",
+    "reader-questions-first-keyboard-basics.mdx § H2 headings — the five question titles: hot-swap, switch type/noise, keycap fit, layout size, firmware/VIA support, which name the five glyphs directly."
+  ],
+  "outputs": ["apps/web/public/article-viz/reader-questions-first-keyboard-basics/question-cluster-strip.svg"],
+  "warnings": []
+}

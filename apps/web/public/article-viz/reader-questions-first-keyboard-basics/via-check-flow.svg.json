@@ -1,0 +1,23 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-29T14:00:00.000Z",
+  "commit": "803e1309d16506c2a8a1fb42302b8fa5f6904848",
+  "kind": "inline-viz",
+  "article_slug": "reader-questions-first-keyboard-basics",
+  "article_pillar": "guides",
+  "section_anchor": "Does my keyboard support VIA/QMK remapping out of the box, or do I need to flash firmware myself?",
+  "brief_summary": "Three-panel process strip: (1) search the board's exact model name against VIA's supported-device list, branching to (2) if listed, VIA recognizes the board immediately with no flashing needed, or (3) if not listed, flash a QMK/VIAL-compatible firmware file first, then VIA recognizes it — both branches converging on a shared 'remap freely' outcome panel.",
+  "target": "apps/web/public/article-viz/reader-questions-first-keyboard-basics/via-check-flow.svg",
+  "splash_color": { "name": "amber", "oklch": "oklch(0.78 0.10 80)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader", "JetBrains Mono"],
+  "data_sources": [
+    "reader-questions-first-keyboard-basics.mdx § 'Does my keyboard support VIA/QMK remapping out of the box' — 'Direct answer: check the board by name against VIA's own supported-device list before assuming either way ... The safest move before buying is checking the board's exact model name against VIA's own device list, not the vendor's marketing copy.'",
+    "reader-questions-first-keyboard-basics.mdx § same section — 'Some boards run QMK but need a one-time firmware flash — via a web-based flashing tool, no compiler required — before VIA will recognize them; others are VIA-enabled from the first boot.'"
+  ],
+  "outputs": ["apps/web/public/article-viz/reader-questions-first-keyboard-basics/via-check-flow.svg"],
+  "warnings": []
+}

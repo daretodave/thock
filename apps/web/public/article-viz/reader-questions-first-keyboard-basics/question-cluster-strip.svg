@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Five recurring reader questions, shown as a looping cluster strip</title>
+
+  <!-- Intro line -->
+  <text x="600" y="60" font-family="Newsreader, serif" font-size="22" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.85">the same five specs, every time</text>
+
+  <!-- Five glyph panels -->
+  <g>
+    <!-- 1: hot-swap -->
+    <rect x="70" y="140" width="170" height="120" rx="10"/>
+    <path d="M 125 190 L 155 170 L 185 190 L 185 230 L 125 230 Z" stroke-opacity="0.7"/>
+    <circle cx="155" cy="205" r="6" fill="oklch(0.78 0.10 80)" stroke="oklch(0.78 0.10 80)"/>
+    <text x="155" y="290" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">hot-swap</text>
+
+    <!-- 2: noise -->
+    <rect x="280" y="140" width="170" height="120" rx="10"/>
+    <g stroke-opacity="0.75">
+      <path d="M 345 190 L 345 230"/>
+      <path d="M 358 180 L 358 240"/>
+      <path d="M 371 200 L 371 220"/>
+    </g>
+    <text x="365" y="290" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">noise</text>
+
+    <!-- 3: keycap fit -->
+    <rect x="490" y="140" width="170" height="120" rx="10"/>
+    <rect x="545" y="190" width="50" height="35" rx="4" stroke-opacity="0.75"/>
+    <path d="M 562 205 L 578 205 M 570 197 L 570 213" stroke-opacity="0.6"/>
+    <text x="575" y="290" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">keycap fit</text>
+
+    <!-- 4: layout size -->
+    <rect x="700" y="140" width="170" height="120" rx="10"/>
+    <rect x="740" y="195" width="60" height="30" rx="3" stroke-opacity="0.75"/>
+    <rect x="810" y="195" width="20" height="30" rx="3" stroke-opacity="0.4" stroke-dasharray="3 4"/>
+    <text x="785" y="290" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">layout size</text>
+
+    <!-- 5: firmware -->
+    <rect x="910" y="140" width="170" height="120" rx="10"/>
+    <path d="M 970 190 L 1010 190 L 1010 230 L 970 230 Z" stroke-opacity="0.75"/>
+    <path d="M 980 200 L 1000 200 M 980 210 L 1000 210 M 980 220 L 992 220" stroke-opacity="0.5"/>
+    <text x="995" y="290" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">firmware</text>
+  </g>
+
+  <!-- Accent dot marking the first glyph as "this installment's set" -->
+  <circle cx="155" cy="150" r="6" fill="oklch(0.78 0.10 80)" stroke="oklch(0.78 0.10 80)"/>
+
+  <!-- Dashed loop line beneath, looping back to the first glyph -->
+  <path d="M 155 340 C 400 390, 900 390, 1045 340" stroke-dasharray="5 7" stroke-opacity="0.5"/>
+  <path d="M 1045 340 C 1060 320, 1060 300, 1045 285" stroke-dasharray="5 7" stroke-opacity="0.5"/>
+  <path d="M 1037 290 L 1045 285 L 1050 294" stroke-opacity="0.5"/>
+  <text x="600" y="375" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.6">the cluster repeats, installment after installment</text>
+
+  <!-- Brass theme dot -->
+  <circle cx="1170" cy="40" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

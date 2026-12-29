@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="A warm-grey line drawing of a keyboard outline with five small question-mark glyphs arranged above it in a row, one glyph picked out in a terracotta splash with a bronze accent dot above it.">
+  <title>thock hero — keyboard outline with five question-mark glyphs, one picked out in splash color</title>
+
+  <!-- Keyboard case outline (TKL-ish silhouette) -->
+  <rect x="220" y="420" width="760" height="230" rx="18"/>
+  <!-- Key rows, suggested with horizontal rules -->
+  <line x1="260" y1="470" x2="940" y2="470" stroke-opacity="0.3"/>
+  <line x1="260" y1="520" x2="940" y2="520" stroke-opacity="0.3"/>
+  <line x1="260" y1="570" x2="940" y2="570" stroke-opacity="0.3"/>
+  <!-- Spacebar -->
+  <rect x="440" y="595" width="320" height="30" rx="6" stroke-opacity="0.5"/>
+
+  <!-- Five question-mark glyphs above the case -->
+  <g font-family="Newsreader, serif" font-size="56" font-style="italic" stroke="none" text-anchor="middle">
+    <text x="330" y="330" fill="oklch(0.78 0.005 90)" opacity="0.55">?</text>
+    <text x="465" y="300" fill="oklch(0.78 0.005 90)" opacity="0.55">?</text>
+    <text x="600" y="270" fill="oklch(0.68 0.165 28)">?</text>
+    <text x="735" y="300" fill="oklch(0.78 0.005 90)" opacity="0.55">?</text>
+    <text x="870" y="330" fill="oklch(0.78 0.005 90)" opacity="0.55">?</text>
+  </g>
+
+  <!-- Terracotta/coral splash wash behind the central glyph -->
+  <ellipse cx="600" cy="270" rx="90" ry="90" fill="oklch(0.68 0.165 28 / 0.14)" stroke="none"/>
+
+  <!-- Bronze accent dot above the central glyph -->
+  <circle cx="600" cy="175" r="7" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+
+  <!-- Quiet corner theme dot -->
+  <circle cx="1140" cy="60" r="4" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

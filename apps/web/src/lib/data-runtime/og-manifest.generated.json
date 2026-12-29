@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "slug": "reader-questions-first-keyboard-basics",
+      "readTime": 9,
+      "frontmatter": {
+        "title": "Reader questions: first keyboard basics",
+        "lede": "Five questions that keep surfacing, unprompted, across keyboard forums and community threads this year — bundled into one place instead of scattered across a dozen single-topic guides. This is the first installment of a recurring column.",
+        "pillar": "guides",
+        "author": "thock"
+      }
+    },
+    {
       "slug": "wireless-latency-deep-dive",
       "readTime": 10,
       "frontmatter": {
@@ -13115,5 +13125,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-28T15:09:53.297Z"
+  "generatedAt": "2026-12-29T00:19:34.813Z"
 }

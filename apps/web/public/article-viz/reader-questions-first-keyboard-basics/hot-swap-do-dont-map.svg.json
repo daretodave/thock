@@ -1,0 +1,23 @@
+{
+  "generated_by": "main-agent-handauthored",
+  "engine": "hand-authored-svg",
+  "at": "2026-12-29T14:00:00.000Z",
+  "commit": "803e1309d16506c2a8a1fb42302b8fa5f6904848",
+  "kind": "inline-viz",
+  "article_slug": "reader-questions-first-keyboard-basics",
+  "article_pillar": "guides",
+  "section_anchor": "Is hot-swap worth paying extra for, or will I never actually swap switches?",
+  "brief_summary": "Two-column do/don't map for the hot-swap question. Left column (amber checkmarks): 'switch family not yet chosen', 'first mechanical keyboard', 'planning a tester before committing' — conditions under which the article says hot-swap is worth paying for. Right column (warm-red caution marks): 'switch already known from experience', 'budget is the deciding factor', 'board will never be reopened' — conditions under which the article says it's fine to skip.",
+  "target": "apps/web/public/article-viz/reader-questions-first-keyboard-basics/hot-swap-do-dont-map.svg",
+  "splash_color": { "name": "coral", "oklch": "oklch(0.68 0.165 28)" },
+  "accent_color": { "name": "warm-bronze (theme accent)", "oklch": "oklch(0.80 0.135 75)" },
+  "stroke_color": "oklch(0.78 0.005 90)",
+  "tokens_snapshot": "design/tokens.css",
+  "fonts": ["IBM Plex Sans", "Newsreader"],
+  "data_sources": [
+    "reader-questions-first-keyboard-basics.mdx § 'Is hot-swap worth paying extra for' — 'Direct answer: yes, if there's any real uncertainty about which switch family is right for you ... For someone who hasn't settled on linear, tactile, or clicky yet, that premium buys the right to be wrong once.'",
+    "reader-questions-first-keyboard-basics.mdx § same section — 'Where hot-swap stops paying for itself: a buyer who has already owned a mechanical keyboard, knows their preferred switch by name, and is ordering a second or third board specifically to put that known switch in it. At that point a soldered board at a lower price is the rational choice.'"
+  ],
+  "outputs": ["apps/web/public/article-viz/reader-questions-first-keyboard-basics/hot-swap-do-dont-map.svg"],
+  "warnings": []
+}

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three-step process for checking VIA/QMK support before buying or flashing</title>
+
+  <!-- Panel 1 -->
+  <rect x="50" y="90" width="300" height="180" rx="12"/>
+  <text x="70" y="125" font-family="JetBrains Mono, monospace" font-size="20" fill="oklch(0.78 0.10 80)" stroke="none">1</text>
+  <text x="200" y="160" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">search the board's exact</text>
+  <text x="200" y="182" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">model name against VIA's</text>
+  <text x="200" y="204" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">supported-device list</text>
+
+  <!-- Arrow 1 -->
+  <path d="M 360 180 L 420 180" stroke-width="3"/>
+  <path d="M 408 170 L 420 180 L 408 190" stroke-width="3"/>
+
+  <!-- Panel 2 (listed branch) -->
+  <rect x="440" y="40" width="300" height="140" rx="12" stroke="oklch(0.78 0.10 80)"/>
+  <text x="460" y="68" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.10 80)" stroke="none" opacity="0.9">if listed</text>
+  <text x="590" y="105" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">VIA recognizes the</text>
+  <text x="590" y="127" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">board immediately —</text>
+  <text x="590" y="149" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">no flashing needed</text>
+
+  <!-- Panel 3 (not listed branch) -->
+  <rect x="440" y="200" width="300" height="140" rx="12" stroke="oklch(0.62 0.13 25)"/>
+  <text x="460" y="228" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.62 0.13 25)" stroke="none" opacity="0.9">if not listed</text>
+  <text x="590" y="265" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">flash a QMK or VIAL-</text>
+  <text x="590" y="287" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">compatible firmware file</text>
+  <text x="590" y="309" font-family="IBM Plex Sans, sans-serif" font-size="15" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">first, then VIA recognizes it</text>
+
+  <!-- Arrow 2 -->
+  <path d="M 760 110 L 820 110" stroke-width="3"/>
+  <path d="M 808 100 L 820 110 L 808 120" stroke-width="3"/>
+
+  <!-- Arrow 3 -->
+  <path d="M 760 270 L 820 270" stroke-width="3"/>
+  <path d="M 808 260 L 820 270 L 808 280" stroke-width="3"/>
+
+  <!-- Panel 4: outcome -->
+  <rect x="840" y="90" width="300" height="180" rx="12"/>
+  <text x="990" y="160" font-family="Newsreader, serif" font-size="18" font-style="italic" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle">remap freely</text>
+  <text x="990" y="185" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.65">either way, once the right</text>
+  <text x="990" y="203" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.65">branch is settled</text>
+
+  <!-- Brass theme dot -->
+  <circle cx="1170" cy="30" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid meet" fill="none" stroke="oklch(0.78 0.005 90)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Do/don't map for paying extra for hot-swap sockets</title>
+
+  <!-- Divider -->
+  <line x1="600" y1="70" x2="600" y2="420" stroke-opacity="0.2"/>
+
+  <!-- Left column: pay for hot-swap when -->
+  <text x="300" y="80" font-family="Newsreader, serif" font-size="24" font-style="italic" fill="oklch(0.68 0.165 28)" stroke="none" text-anchor="middle">pay for hot-swap when</text>
+
+  <g stroke="oklch(0.68 0.165 28)">
+    <path d="M 95 140 L 108 155 L 135 118" stroke-width="4"/>
+  </g>
+  <text x="155" y="150" font-family="IBM Plex Sans, sans-serif" font-size="16" fill="oklch(0.78 0.005 90)" stroke="none">switch family not yet chosen</text>
+
+  <g stroke="oklch(0.68 0.165 28)">
+    <path d="M 95 220 L 108 235 L 135 198" stroke-width="4"/>
+  </g>
+  <text x="155" y="230" font-family="IBM Plex Sans, sans-serif" font-size="16" fill="oklch(0.78 0.005 90)" stroke="none">this is a first mechanical keyboard</text>
+
+  <g stroke="oklch(0.68 0.165 28)">
+    <path d="M 95 300 L 108 315 L 135 278" stroke-width="4"/>
+  </g>
+  <text x="155" y="310" font-family="IBM Plex Sans, sans-serif" font-size="16" fill="oklch(0.78 0.005 90)" stroke="none">planning a tester before committing</text>
+
+  <!-- Right column: skip it when -->
+  <text x="900" y="80" font-family="Newsreader, serif" font-size="24" font-style="italic" fill="oklch(0.62 0.13 25)" stroke="none" text-anchor="middle">skip it when</text>
+
+  <g stroke="oklch(0.62 0.13 25)">
+    <path d="M 695 118 L 725 148 M 725 118 L 695 148" stroke-width="4"/>
+  </g>
+  <text x="755" y="150" font-family="IBM Plex Sans, sans-serif" font-size="16" fill="oklch(0.78 0.005 90)" stroke="none">switch already known from experience</text>
+
+  <g stroke="oklch(0.62 0.13 25)">
+    <path d="M 695 198 L 725 228 M 725 198 L 695 228" stroke-width="4"/>
+  </g>
+  <text x="755" y="230" font-family="IBM Plex Sans, sans-serif" font-size="16" fill="oklch(0.78 0.005 90)" stroke="none">budget is the deciding factor</text>
+
+  <g stroke="oklch(0.62 0.13 25)">
+    <path d="M 695 278 L 725 308 M 725 278 L 695 308" stroke-width="4"/>
+  </g>
+  <text x="755" y="310" font-family="IBM Plex Sans, sans-serif" font-size="16" fill="oklch(0.78 0.005 90)" stroke="none">board will never be reopened</text>
+
+  <!-- Caption line -->
+  <text x="600" y="400" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="oklch(0.78 0.005 90)" stroke="none" text-anchor="middle" opacity="0.65">insurance against an unknown preference, not a feature every owner exercises</text>
+
+  <!-- Brass theme dot -->
+  <circle cx="1170" cy="40" r="3" fill="oklch(0.80 0.135 75)" stroke="oklch(0.80 0.135 75)"/>
+</svg>
