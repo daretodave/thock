@@ -2989,7 +2989,7 @@
 - next: /ship-content → newsletter type (weekly round-up, 5 pillar picks, tracker insight)
 - last-issue: 2026-12-17 (thock-weekly-017)
 - days-since: 8
-- issue: [mirror-failed: 2026-12-25]
+- issue: #1133
 > Filed 2026-12-25 by newsletter-gap-survey.mjs. 8 days since issue 17. Threshold: ≥7 calendar days.
 
 ### [ ] [seo] [5.4] razer-reclusa-mini-flagship frontmatter updatedAt is stale
