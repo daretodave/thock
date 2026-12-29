@@ -1,7 +1,8 @@
 # Critique log
 
-> Last pass: 2026-12-28T14:42:53Z at commit f8e96957
-> Pass count: 37
+> Last pass: 2026-12-29T05:53:45Z at commit 82223a0b
+> Pass count: 38
+> Pass 37 last pass: 2026-12-28T14:42:53Z at commit f8e96957
 > Pass 35 last pass: 2026-12-23T20:49:40Z at commit 5d9e1b21
 > Pass 34 last pass: 2026-12-17T16:20:00Z at commit 60480731
 > Pass 33 last pass: 2026-12-16T15:51:00Z at commit b9c61ada
@@ -11,7 +12,6 @@
 > Pass 29 last pass: 2026-12-05T21:07:18Z at commit 9fa573ad
 > Pass 28 last pass: 2026-12-04T13:07:29Z at commit 1490ce68
 > Pass 27 last pass: 2026-12-02T23:55:33Z at commit a1b67c90
-> Pass 26 last pass: 2026-12-01T05:33:52Z at commit e20da212
 
 > External-observer feedback for thock. Populated by `/critique`,
 > drained by `/iterate`. See `skills/critique.md` for the contract.
