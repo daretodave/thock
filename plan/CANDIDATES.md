@@ -3,7 +3,7 @@
 > Last pass: 2026-12-25 at commit 5bd0cf04
 > Pass count: 449
 > Posture: bold
-> Last field research: 2026-12-24
+> Last field research: 2026-12-29
 
 ## Pending
 
@@ -93,6 +93,7 @@
 - generator: research · filed 2026-11-18
 - re-evidence:
   - 2026-12-16 · field · +0 · group-buy guides now cite multiple customs and duty changes, not one region's rule, as a growing reason landed costs and shipping timelines are less predictable than before.
+  - 2026-12-29 · field · +0 · A major trading bloc replaces its low-value parcel exemption with a flat per-item customs duty starting mid-2026, and a separate major market ended its own low-value import exemption in late 2025 — b…
 
 ### [ ] [score 6.0] Switch comparison tools standardize on force-curve charts
 - proposed: 2026-11-18 (research)
@@ -108,6 +109,7 @@
   - 2026-12-06 · field · +0 · Independent comparison and recommender sites for switches converge on the same tooling shape: a side-by-side compare view, a filterable spec table, and a force or travel graph, with at least one site…
   - 2026-12-16 · field · +0 · independent switch databases and test sites are converging on overlay and side-by-side force-curve charts, often letting a reader select several switches at once to compare depth-versus-force lines.
   - 2026-12-24 · field · +0 · Switch comparison databases let readers pick several switches and overlay their force curves on one graph, treating curve shape and peak tactile force as the main differentiator shown.
+  - 2026-12-29 · field · +0 · Independent switch-testing databases and review sites are standardizing their comparison UI around selecting several switches and overlaying their force-curve graphs, and adjusting their own force-me…
 
 ### [ ] [score 4.2] `SMOKE_SAMPLE` nightly-breadth split was never wired — per-commit `pnpm e2e` already runs the full 1770-canonical-URL set every tick
 - kind: guard
